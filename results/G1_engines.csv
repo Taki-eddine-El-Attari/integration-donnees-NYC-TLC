@@ -1,0 +1,3 @@
+engine,start_s,build_yellow_2022_s,build_yellow_2025_s,build_fhvhv_2022_s,build_fhvhv_2025_s,build_total_s,cpu_s,peak_memory_mib,fact_tables_mib
+duckdb,0.03,4.1,3.3,16.0,21.4,44.8,384,5345,626
+spark,8.45,23.7,15.5,63.2,64.2,166.6,2264,6189,590

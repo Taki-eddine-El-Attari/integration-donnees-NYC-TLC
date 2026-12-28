@@ -1,0 +1,1883 @@
+Python 3.13.5, DuckDB 2.0.1, Windows 11, 12 threads
+
+##### Run 1, src/download.py: exit code 0, 1.2 s
+OK trip-data/yellow_tripdata_2022-03.parquet: 3,627,882 rows, 19 columns, 53.1 MiB
+OK trip-data/yellow_tripdata_2025-03.parquet: 4,145,257 rows, 20 columns, 66.7 MiB
+OK trip-data/fhvhv_tripdata_2022-03.parquet: 18,453,548 rows, 24 columns, 449.4 MiB
+OK trip-data/fhvhv_tripdata_2025-03.parquet: 20,536,879 rows, 25 columns, 478.5 MiB
+OK misc/taxi_zone_lookup.csv: 265 rows, 4 columns, 0.0 MiB
+
+##### Run 1, tests/test_rules.py: exit code 0, 0.7 s
+19 cases passed, 14 rules covered
+
+##### Run 1, tests/test_quality.py: exit code 0, 0.4 s
+8 rows, 15 quality counts as expected
+
+##### Run 1, tests/test_ai.py: exit code 0, 8.8 s
+Test set hidden, simple estimates, model and metrics as expected
+
+##### Run 1, tests/test_discussion.py: exit code 0, 0.3 s
+Re-identification counts: 2 cases passed
+
+##### Run 1, src/audit.py: exit code 0, 71.0 s
+
+== B1_schemas
+category | column | name_2022 | name_2025 | type_2022 | type_2025 | status
+Yellow | cbd_congestion_fee |  | cbd_congestion_fee |  | DOUBLE | added or removed
+Yellow | airport_fee | airport_fee | Airport_fee | DOUBLE | DOUBLE | case changed
+Yellow | congestion_surcharge | congestion_surcharge | congestion_surcharge | DOUBLE | DOUBLE | same
+Yellow | extra | extra | extra | DOUBLE | DOUBLE | same
+Yellow | fare_amount | fare_amount | fare_amount | DOUBLE | DOUBLE | same
+Yellow | improvement_surcharge | improvement_surcharge | improvement_surcharge | DOUBLE | DOUBLE | same
+Yellow | mta_tax | mta_tax | mta_tax | DOUBLE | DOUBLE | same
+Yellow | payment_type | payment_type | payment_type | BIGINT | BIGINT | same
+Yellow | store_and_fwd_flag | store_and_fwd_flag | store_and_fwd_flag | VARCHAR | VARCHAR | same
+Yellow | tip_amount | tip_amount | tip_amount | DOUBLE | DOUBLE | same
+Yellow | tolls_amount | tolls_amount | tolls_amount | DOUBLE | DOUBLE | same
+Yellow | total_amount | total_amount | total_amount | DOUBLE | DOUBLE | same
+Yellow | tpep_dropoff_datetime | tpep_dropoff_datetime | tpep_dropoff_datetime | TIMESTAMP | TIMESTAMP | same
+Yellow | tpep_pickup_datetime | tpep_pickup_datetime | tpep_pickup_datetime | TIMESTAMP | TIMESTAMP | same
+Yellow | trip_distance | trip_distance | trip_distance | DOUBLE | DOUBLE | same
+Yellow | dolocationid | DOLocationID | DOLocationID | BIGINT | INTEGER | type changed
+Yellow | passenger_count | passenger_count | passenger_count | DOUBLE | BIGINT | type changed
+Yellow | pulocationid | PULocationID | PULocationID | BIGINT | INTEGER | type changed
+Yellow | ratecodeid | RatecodeID | RatecodeID | DOUBLE | BIGINT | type changed
+Yellow | vendorid | VendorID | VendorID | BIGINT | INTEGER | type changed
+HVFHV | cbd_congestion_fee |  | cbd_congestion_fee |  | DOUBLE | added or removed
+HVFHV | access_a_ride_flag | access_a_ride_flag | access_a_ride_flag | VARCHAR | VARCHAR | same
+HVFHV | airport_fee | airport_fee | airport_fee | DOUBLE | DOUBLE | same
+HVFHV | base_passenger_fare | base_passenger_fare | base_passenger_fare | DOUBLE | DOUBLE | same
+HVFHV | bcf | bcf | bcf | DOUBLE | DOUBLE | same
+HVFHV | congestion_surcharge | congestion_surcharge | congestion_surcharge | DOUBLE | DOUBLE | same
+HVFHV | dispatching_base_num | dispatching_base_num | dispatching_base_num | VARCHAR | VARCHAR | same
+HVFHV | driver_pay | driver_pay | driver_pay | DOUBLE | DOUBLE | same
+HVFHV | dropoff_datetime | dropoff_datetime | dropoff_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | hvfhs_license_num | hvfhs_license_num | hvfhs_license_num | VARCHAR | VARCHAR | same
+HVFHV | on_scene_datetime | on_scene_datetime | on_scene_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | originating_base_num | originating_base_num | originating_base_num | VARCHAR | VARCHAR | same
+HVFHV | pickup_datetime | pickup_datetime | pickup_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | request_datetime | request_datetime | request_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | sales_tax | sales_tax | sales_tax | DOUBLE | DOUBLE | same
+HVFHV | shared_match_flag | shared_match_flag | shared_match_flag | VARCHAR | VARCHAR | same
+HVFHV | shared_request_flag | shared_request_flag | shared_request_flag | VARCHAR | VARCHAR | same
+HVFHV | tips | tips | tips | DOUBLE | DOUBLE | same
+HVFHV | tolls | tolls | tolls | DOUBLE | DOUBLE | same
+HVFHV | trip_miles | trip_miles | trip_miles | DOUBLE | DOUBLE | same
+HVFHV | trip_time | trip_time | trip_time | BIGINT | BIGINT | same
+HVFHV | wav_match_flag | wav_match_flag | wav_match_flag | VARCHAR | VARCHAR | same
+HVFHV | wav_request_flag | wav_request_flag | wav_request_flag | VARCHAR | VARCHAR | same
+HVFHV | dolocationid | DOLocationID | DOLocationID | BIGINT | INTEGER | type changed
+HVFHV | pulocationid | PULocationID | PULocationID | BIGINT | INTEGER | type changed
+
+== B2_missing
+category | column | missing_2022 | pct_2022 | missing_2025 | pct_2025
+Yellow | airport_fee | 117814 | 3.25 | 916663 | 22.11
+Yellow | congestion_surcharge | 117814 | 3.25 | 916663 | 22.11
+Yellow | passenger_count | 117814 | 3.25 | 916663 | 22.11
+Yellow | ratecodeid | 117814 | 3.25 | 916663 | 22.11
+Yellow | store_and_fwd_flag | 117814 | 3.25 | 916663 | 22.11
+Yellow | cbd_congestion_fee |  |  | 0 | 0.0
+Yellow | dolocationid | 0 | 0.0 | 0 | 0.0
+Yellow | extra | 0 | 0.0 | 0 | 0.0
+Yellow | fare_amount | 0 | 0.0 | 0 | 0.0
+Yellow | improvement_surcharge | 0 | 0.0 | 0 | 0.0
+Yellow | mta_tax | 0 | 0.0 | 0 | 0.0
+Yellow | payment_type | 0 | 0.0 | 0 | 0.0
+Yellow | pulocationid | 0 | 0.0 | 0 | 0.0
+Yellow | tip_amount | 0 | 0.0 | 0 | 0.0
+Yellow | tolls_amount | 0 | 0.0 | 0 | 0.0
+Yellow | total_amount | 0 | 0.0 | 0 | 0.0
+Yellow | tpep_dropoff_datetime | 0 | 0.0 | 0 | 0.0
+Yellow | tpep_pickup_datetime | 0 | 0.0 | 0 | 0.0
+Yellow | trip_distance | 0 | 0.0 | 0 | 0.0
+Yellow | vendorid | 0 | 0.0 | 0 | 0.0
+HVFHV | originating_base_num | 5311859 | 28.79 | 5973083 | 29.08
+HVFHV | on_scene_datetime | 5311794 | 28.78 | 928830 | 4.52
+HVFHV | access_a_ride_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | airport_fee | 0 | 0.0 | 0 | 0.0
+HVFHV | base_passenger_fare | 0 | 0.0 | 0 | 0.0
+HVFHV | bcf | 0 | 0.0 | 0 | 0.0
+HVFHV | cbd_congestion_fee |  |  | 0 | 0.0
+HVFHV | congestion_surcharge | 0 | 0.0 | 0 | 0.0
+HVFHV | dispatching_base_num | 0 | 0.0 | 0 | 0.0
+HVFHV | dolocationid | 0 | 0.0 | 0 | 0.0
+HVFHV | driver_pay | 0 | 0.0 | 0 | 0.0
+HVFHV | dropoff_datetime | 0 | 0.0 | 0 | 0.0
+HVFHV | hvfhs_license_num | 0 | 0.0 | 0 | 0.0
+HVFHV | pickup_datetime | 0 | 0.0 | 0 | 0.0
+HVFHV | pulocationid | 0 | 0.0 | 0 | 0.0
+HVFHV | request_datetime | 0 | 0.0 | 0 | 0.0
+HVFHV | sales_tax | 0 | 0.0 | 0 | 0.0
+HVFHV | shared_match_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | shared_request_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | tips | 0 | 0.0 | 0 | 0.0
+HVFHV | tolls | 0 | 0.0 | 0 | 0.0
+HVFHV | trip_miles | 0 | 0.0 | 0 | 0.0
+HVFHV | trip_time | 0 | 0.0 | 0 | 0.0
+HVFHV | wav_match_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | wav_request_flag | 0 | 0.0 | 0 | 0.0
+
+== B2_yellow_hidden_missing
+year | rows | payment_type_0 | passenger_count_null | of_which_payment_type_0 | passenger_count_0 | ratecode_99
+2022 | 3627882 | 117814 | 117814 | 117814 | 74319 | 12878
+2025 | 4145257 | 916663 | 916663 | 916663 | 22715 | 43988
+
+== B2_hvfhv_hidden_missing
+year | license | rows | access_a_ride_blank | on_scene_null | originating_base_null
+2022 | HV0003 | 13136268 | 13136268 | 0 | 65
+2022 | HV0005 | 5317280 | 0 | 5311794 | 5311794
+2025 | HV0003 | 14547181 | 0 | 0 | 0
+2025 | HV0005 | 5989698 | 0 | 928830 | 5973083
+
+== B1_payment_codes
+payment_type | rows_2022 | rows_2025 | pct_2022 | pct_2025
+0 | 117814 | 916663 | 3.25 | 22.11
+1 | 2784966 | 2704166 | 76.77 | 65.24
+2 | 693883 | 405847 | 19.13 | 9.79
+3 | 15596 | 26924 | 0.43 | 0.65
+4 | 15622 | 91657 | 0.43 | 2.21
+5 | 1 | 0 | 0.0 | 0.0
+
+== B1_yellow_total_consistency
+year | vendor | kind | rows | pct_total_equals_sum | most_common_gap_usd
+2022 | 1 | flex fare | 25673 | 2.63 | 2.5
+2022 | 1 | metered | 1040869 | 5.17 | -2.5
+2022 | 2 | flex fare | 84036 | 6.9 | 2.5
+2022 | 2 | metered | 2469199 | 99.98 | 1.95
+2022 | 5 | flex fare | 12 | 41.67 | 2.5
+2022 | 6 | flex fare | 8093 | 99.58 | 0.75
+2025 | 1 | flex fare | 132175 | 22.02 | 2.5
+2025 | 1 | metered | 702219 | 8.78 | -3.25
+2025 | 2 | flex fare | 784154 | 20.1 | 2.5
+2025 | 2 | metered | 2504894 | 99.84 | 2.5
+2025 | 6 | flex fare | 334 | 0.0 | 12.3
+2025 | 7 | metered | 21481 | 55.49 | 1.0
+
+== B3_duplicates
+category | year | rows | groups | extra_rows | extra_pct | reversal_groups | identical_amount_groups
+Yellow | 2022 | 3627882 | 17505 | 17505 | 0.483 | 17495 | 4
+Yellow | 2025 | 4145257 | 61163 | 61163 | 1.475 | 61148 | 4
+HVFHV | 2022 | 18453548 | 23 | 23 | 0.0 | 0 | 1
+HVFHV | 2025 | 20536879 | 34 | 34 | 0.0 | 0 | 1
+
+== B3_cross_source
+year | yellow_trips | tested | matched_within_5s | per_10000
+2022 | metered (1/8 sample, chance level) | 438745 | 150 | 3.42
+2022 | payment_type 0 | 117814 | 22 | 1.87
+2025 | metered (1/8 sample, chance level) | 404419 | 128 | 3.17
+2025 | payment_type 0 | 916663 | 352 | 3.84
+   [b3_duplicates: 32.9 s]
+
+== B4_anomalies
+reason | yellow_2022 | yellow_2025 | hvfhv_2022 | hvfhv_2025 | pct_yellow_2022 | pct_yellow_2025 | pct_hvfhv_2022 | pct_hvfhv_2025
+fare_negative_amount_positive | 3 | 140444 | 18927 | 291 | 0.0001 | 3.3881 | 0.1026 | 0.0014
+distance_zero_fare_positive | 37958 | 86204 | 2809 | 2183 | 1.0463 | 2.0796 | 0.0152 | 0.0106
+amount_negative | 20025 | 68688 | 468 | 91 | 0.552 | 1.657 | 0.0025 | 0.0004
+duration_zero | 1404 | 22199 | 0 | 4 | 0.0387 | 0.5355 | 0.0 | 0.0
+duration_over_6h | 3881 | 1373 | 154 | 19 | 0.107 | 0.0331 | 0.0008 | 0.0001
+speed_over_80mph | 4471 | 1050 | 33 | 13 | 0.1232 | 0.0253 | 0.0002 | 0.0001
+duration_negative | 1783 | 81 | 0 | 0 | 0.0491 | 0.002 | 0.0 | 0.0
+pickup_outside_file_month | 89 | 33 | 0 | 0 | 0.0025 | 0.0008 | 0.0 | 0.0
+any_reason | 68392 | 319277 | 22371 | 2595 | 1.8852 | 7.7022 | 0.1212 | 0.0126
+
+== B4_speed_sensitivity
+category | year | over_65mph | over_80mph | over_100mph | median_mph | p99_mph | p999_mph
+Yellow | 2022 | 4829 | 4471 | 4263 | 10.3 | 36.9 | 198.9
+Yellow | 2025 | 1173 | 1050 | 961 | 9.7 | 34.2 | 45.9
+HVFHV | 2022 | 121 | 33 | 7 | 11.8 | 38.3 | 47.8
+HVFHV | 2025 | 59 | 13 | 9 | 11.6 | 37.8 | 47.3
+
+== B4_long_trips
+category | year | over_100_miles | with_plausible_speed | max_miles
+Yellow | 2022 | 117 | 21 | 286259.84
+Yellow | 2025 | 214 | 29 | 320136.29
+HVFHV | 2022 | 1691 | 1690 | 628.7
+HVFHV | 2025 | 1531 | 1531 | 403.24
+
+== B4_by_operator
+category | year | operator | rows | duration_zero | duration_negative | pct_not_positive
+Yellow | 2022 | 1 | 1066542 | 1146 | 3 | 0.108
+Yellow | 2022 | 2 | 2553235 | 210 | 0 | 0.008
+Yellow | 2022 | 5 | 12 | 0 | 0 | 0.0
+Yellow | 2022 | 6 | 8093 | 48 | 1780 | 22.587
+Yellow | 2025 | 1 | 834394 | 622 | 8 | 0.076
+Yellow | 2025 | 2 | 3289048 | 93 | 0 | 0.003
+Yellow | 2025 | 6 | 334 | 3 | 73 | 22.754
+Yellow | 2025 | 7 | 21481 | 21481 | 0 | 100.0
+HVFHV | 2022 | HV0003 | 13136268 | 0 | 0 | 0.0
+HVFHV | 2022 | HV0005 | 5317280 | 0 | 0 | 0.0
+HVFHV | 2025 | HV0003 | 14547181 | 4 | 0 | 0.0
+HVFHV | 2025 | HV0005 | 5989698 | 0 | 0 | 0.0
+   [b4_anomalies: 12.3 s]
+
+== B5_zones
+category | year | rows | pickup_264 | pickup_265 | dropoff_264 | dropoff_265 | either_unknown | pct_unknown | absent_from_table
+Yellow | 2022 | 3627882 | 37270 | 9886 | 28799 | 10995 | 65685 | 1.811 | 0
+Yellow | 2025 | 4145257 | 7687 | 1548 | 9987 | 14203 | 28415 | 0.685 | 0
+HVFHV | 2022 | 18453548 | 1 | 981 | 0 | 712676 | 713290 | 3.865 | 0
+HVFHV | 2025 | 20536879 | 0 | 805 | 0 | 907738 | 908216 | 4.422 | 0
+   [b5_zones: 0.9 s]
+
+== B6_format
+category | year | column | physical_type | logical_type
+Yellow | 2022 | tpep_dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+Yellow | 2022 | tpep_pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+Yellow | 2025 | tpep_dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+Yellow | 2025 | tpep_pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | on_scene_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | request_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | on_scene_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | request_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+
+== B6_clock_change
+category | year | pickups_in_missing_hour | trips_across_change | avg_min_across | avg_min_across_trip_time | avg_min_same_hour_next_week | trip_time_differs | of_which_one_hour
+Yellow | 2022 | 0 | 780 | 76.8 |  | 17.2 | 0 | 0
+Yellow | 2025 | 0 | 1385 | 76.1 |  | 17.3 | 0 | 0
+HVFHV | 2022 | 103 | 7163 | 80.9 | 20.9 | 22.2 | 8268 | 7166
+HVFHV | 2025 | 85 | 8491 | 83.0 | 23.0 | 24.0 | 10179 | 8491
+   [b6_timestamps: 1.2 s]
+
+== B6_missing_hour_requests
+year | request_hour | trips
+2022 | 1 | 102
+2022 | 3 | 1
+2025 | 1 | 85
+   [b6_missing_hour: 0.3 s]
+
+== B8_impact
+question | problem | metric | scope | raw | fixed | bias_pct
+Q1 | duplicates (reversals) | trips per day | Yellow 2025 | 133717.97 | 131744.97 | 1.5
+Q1 | duplicates (reversals) | trips per day | Yellow 2022 | 117028.45 | 116463.77 | 0.5
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | Yellow 2025 | 4279.2 | 5349.0 | -20.0
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | Yellow 2022 | 2688.25 | 3584.33 | -25.0
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | HVFHV 2025 | 19986.0 | 24961.25 | -19.9
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | HVFHV 2022 | 19354.5 | 25771.67 | -24.9
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | Yellow 2025 | 100.0 | 99.31 | 0.7
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | Yellow 2022 | 100.0 | 98.19 | 1.8
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | HVFHV 2025 | 100.0 | 95.58 | 4.6
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | HVFHV 2022 | 100.0 | 96.13 | 4.0
+Q4 | clock change | mean duration of trips across 02:00 (min) | Yellow 2025 | 76.13 | 16.13 | 371.9
+Q4 | clock change | mean duration of trips across 02:00 (min) | Yellow 2022 | 76.82 | 16.82 | 356.8
+Q4 | clock change | mean duration of trips across 02:00 (min) | HVFHV 2025 | 83.01 | 23.01 | 260.8
+Q4 | clock change | mean duration of trips across 02:00 (min) | HVFHV 2022 | 80.89 | 20.89 | 287.3
+Q4 | zero, negative or > 6 h durations | mean duration (min) | Yellow 2025 | 15.99 | 15.65 | 2.2
+Q4 | zero, negative or > 6 h durations | mean duration (min) | Yellow 2022 | 16.29 | 14.89 | 9.4
+Q4 | zero, negative or > 6 h durations | mean duration (min) | HVFHV 2025 | 19.23 | 19.23 | 0.0
+Q4 | zero, negative or > 6 h durations | mean duration (min) | HVFHV 2022 | 18.91 | 18.9 | 0.0
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | Yellow 2025 | 17.8 | 23.41 | -24.0
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | Yellow 2022 | 13.94 | 17.94 | -22.3
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | HVFHV 2025 | 27.61 | 33.42 | -17.4
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | HVFHV 2022 | 22.46 | 27.5 | -18.4
+Q5 | impossible distances | mean distance (miles) | Yellow 2025 | 6.58 | 3.26 | 102.0
+Q5 | impossible distances | mean distance (miles) | Yellow 2022 | 5.76 | 3.34 | 72.5
+Q5 | impossible distances | mean distance (miles) | HVFHV 2025 | 5.03 | 5.03 | 0.0
+Q5 | impossible distances | mean distance (miles) | HVFHV 2022 | 4.92 | 4.92 | 0.0
+Q5 | negative rows (reversals) | mean charged amount (USD) | Yellow 2025 | 23.41 | 24.28 | -3.6
+Q5 | negative rows (reversals) | mean charged amount (USD) | Yellow 2022 | 17.94 | 18.14 | -1.1
+Q6 | airport_fee missing or 0 | % of trips picked up at JFK or LGA (raw = airport_fee > 0) | Yellow 2025 | 6.27 | 6.52 | -3.9
+Q6 | airport_fee missing or 0 | % of trips picked up at JFK or LGA (raw = airport_fee > 0) | Yellow 2022 | 6.85 | 6.97 | -1.7
+   [b8_impact: 4.1 s]
+
+Audit finished in 65 s
+
+##### Run 1, src/transform.py: exit code 0, 78.8 s
+Model written in 66 s
+
+== C4_rule_effects
+rule | action | description | yellow_2022 | yellow_2025 | hvfhv_2022 | hvfhv_2025
+R1 | removed | Reversal row: negative total, a positive row has the same operator, pickup and origin | 19949 | 68668 | 0 | 0
+R2 | removed | Cancelled row replaced by another positive row of the same trip | 587 | 2587 | 0 | 0
+R3 | removed | Same key and same total as an earlier row | 2 | 2 | 0 | 1
+R4 | quarantined | Negative Yellow total without any positive row | 76 | 18 | 0 | 0
+R5 | quarantined | Pickup outside the month of the file | 88 | 33 | 0 | 0
+R6 | corrected | Trip across the clock change: Yellow duration minus 1 h, HVFHV uses trip_time | 877 | 1408 | 7166 | 8492
+R7 | corrected | HVFHV pickup in the hour that does not exist: moved back 1 h | 0 | 0 | 103 | 85
+R8 | set to null | Duration <= 0 or > 6 h | 7050 | 23643 | 154 | 22
+R9 | set to null | Distance equal to 0 | 38653 | 98577 | 3303 | 2185
+R10 | set to null | Speed > 80 mph (distance and duration), or > 100 miles without a valid duration (distance) | 4432 | 1043 | 87 | 21
+R11 | set to null | Amount of a cancelled trip that has no replacement row | 16571 | 57876 | 0 | 0
+R12 | set to null | Amount excluding tips <= 0 | 740 | 604 | 19036 | 59768
+R13 | set to null | Negative fare field | 3 | 140446 | 19395 | 382
+R14 | set to null | Yellow tip not paid by card, so not recorded reliably | 822302 | 1369839 | 0 | 0
+
+== C4_row_balance
+category | year | rows_in | removed | quarantined | rows_out
+Yellow | 2022 | 3627882 | 20538 | 164 | 3607180
+Yellow | 2025 | 4145257 | 71257 | 51 | 4073949
+HVFHV | 2022 | 18453548 | 0 | 0 | 18453548
+HVFHV | 2025 | 20536879 | 1 | 0 | 20536878
+
+== C6_geo_confidence
+category | year | geo_confidence | trips | pct
+Yellow | 2022 | high | 3542167 | 98.198
+Yellow | 2022 | low | 46068 | 1.277
+Yellow | 2022 | medium | 18945 | 0.525
+Yellow | 2025 | high | 4046457 | 99.325
+Yellow | 2025 | low | 13814 | 0.339
+Yellow | 2025 | medium | 13678 | 0.336
+HVFHV | 2022 | high | 17740258 | 96.135
+HVFHV | 2022 | low | 1 | 0.0
+HVFHV | 2022 | medium | 713289 | 3.865
+HVFHV | 2025 | high | 19628662 | 95.578
+HVFHV | 2025 | medium | 908216 | 4.422
+
+11 checks passed
+Transformation finished in 78 s
+
+##### Run 1, src/quality.py: exit code 0, 23.9 s
+
+== E4_quality
+metric | category | year | before_pct | after_pct | rows_before | failing_before | rows_after | failing_after
+completeness | Yellow | 2022 | 100.0 | 98.249 | 3627882 | 0 | 3607180 | 63156
+completeness | Yellow | 2025 | 100.0 | 95.671 | 4145257 | 0 | 4073949 | 176342
+completeness | HVFHV | 2022 | 100.0 | 99.881 | 18453548 | 0 | 18453548 | 22025
+completeness | HVFHV | 2025 | 100.0 | 99.698 | 20536879 | 0 | 20536878 | 61987
+uniqueness | Yellow | 2022 | 99.517 | 100.0 | 3627882 | 17505 | 3607180 | 8
+uniqueness | Yellow | 2025 | 98.525 | 100.0 | 4145257 | 61163 | 4073949 | 13
+uniqueness | HVFHV | 2022 | 100.0 | 100.0 | 18453548 | 23 | 18453548 | 23
+uniqueness | HVFHV | 2025 | 100.0 | 100.0 | 20536879 | 34 | 20536878 | 33
+validity | Yellow | 2022 | 98.073 | 100.0 | 3627882 | 69903 | 3607180 | 0
+validity | Yellow | 2025 | 95.344 | 100.0 | 4145257 | 193009 | 4073949 | 0
+validity | HVFHV | 2022 | 99.88 | 100.0 | 18453548 | 22128 | 18453548 | 0
+validity | HVFHV | 2025 | 99.698 | 100.0 | 20536879 | 62072 | 20536878 | 0
+price_coherence | Yellow | 2022 | 99.358 | 99.93 | 3627882 | 23286 | 3589866 | 2516
+price_coherence | Yellow | 2025 | 94.571 | 99.608 | 4145257 | 225062 | 3875026 | 15203
+price_coherence | HVFHV | 2022 | 99.886 | 100.0 | 18453548 | 20981 | 18432567 | 0
+price_coherence | HVFHV | 2025 | 99.708 | 100.0 | 20536879 | 59948 | 20476930 | 0
+referential_integrity | Yellow | 2022 | 100.0 | 100.0 | 3627882 | 0 | 3607180 | 0
+referential_integrity | Yellow | 2025 | 100.0 | 100.0 | 4145257 | 0 | 4073949 | 0
+referential_integrity | HVFHV | 2022 | 100.0 | 100.0 | 18453548 | 0 | 18453548 | 0
+referential_integrity | HVFHV | 2025 | 100.0 | 100.0 | 20536879 | 0 | 20536878 | 0
+usable_rows | Yellow | 2022 | 98.073 | 98.249 | 3627882 | 69903 | 3607180 | 63156
+usable_rows | Yellow | 2025 | 95.344 | 95.671 | 4145257 | 193009 | 4073949 | 176342
+usable_rows | HVFHV | 2022 | 99.88 | 99.881 | 18453548 | 22128 | 18453548 | 22025
+usable_rows | HVFHV | 2025 | 99.698 | 99.698 | 20536879 | 62072 | 20536878 | 61987
+
+== E3_rows_by_action
+category | year | rows_in | removed | quarantined | corrected | value_set_to_null | tip_set_to_null | unchanged | rows_out
+Yellow | 2022 | 3627882 | 20538 | 164 | 877 | 63158 | 822302 | 2757291 | 3607180
+Yellow | 2025 | 4145257 | 71257 | 51 | 1408 | 304793 | 1369839 | 2661970 | 4073949
+HVFHV | 2022 | 18453548 | 0 | 0 | 103 | 23956 | 0 | 18429489 | 18453548
+HVFHV | 2025 | 20536879 | 1 | 0 | 85 | 62164 | 0 | 20474629 | 20536878
+
+##### Run 1, src/questions.py: exit code 0, 8.1 s
+
+== E5_Q1_market_share
+category | year | mean_trips_per_day | share_pct | change_pct
+Yellow | 2022 | 115950 | 16.23 | 
+Yellow | 2025 | 131830 | 16.6 | 13.7
+HVFHV | 2022 | 598552 | 83.77 | 
+HVFHV | 2025 | 662136 | 83.4 | 10.62
+
+== E5_Q1_yellow_by_booking
+year | booking | trips_per_day | share_pct | median_miles | usd_per_mile_1_to_2_miles | mph_manhattan | airport_pct
+2022 | Flex Fare | 3798 | 3.26 | 2.97 | 8.43 | 10.59 | 6.68
+2022 | metered | 112563 | 96.74 | 1.83 | 8.24 | 9.69 | 9.22
+2025 | Flex Fare | 29569 | 22.5 | 2.45 | 10.94 | 10.06 | 1.16
+2025 | metered | 101848 | 77.5 | 1.7 | 11.59 | 8.88 | 10.2
+
+== E5_Q2_hourly_demand
+category | year | day_type | pickup_hour | mean_trips | rank
+Yellow | 2022 | weekday | 0 | 2163 | 18
+Yellow | 2022 | weekday | 1 | 1096 | 20
+Yellow | 2022 | weekday | 2 | 592 | 22
+Yellow | 2022 | weekday | 3 | 348 | 23
+Yellow | 2022 | weekday | 4 | 330 | 24
+Yellow | 2022 | weekday | 5 | 710 | 21
+Yellow | 2022 | weekday | 6 | 2112 | 19
+Yellow | 2022 | weekday | 7 | 4286 | 17
+Yellow | 2022 | weekday | 8 | 5580 | 15
+Yellow | 2022 | weekday | 9 | 5660 | 14
+Yellow | 2022 | weekday | 10 | 5735 | 13
+Yellow | 2022 | weekday | 11 | 5949 | 11
+Yellow | 2022 | weekday | 12 | 6325 | 10
+Yellow | 2022 | weekday | 13 | 6474 | 8
+Yellow | 2022 | weekday | 14 | 7143 | 6
+Yellow | 2022 | weekday | 15 | 7422 | 5
+Yellow | 2022 | weekday | 16 | 7475 | 4
+Yellow | 2022 | weekday | 17 | 8342 | 2
+Yellow | 2022 | weekday | 18 | 9000 | 1
+Yellow | 2022 | weekday | 19 | 8006 | 3
+Yellow | 2022 | weekday | 20 | 6751 | 7
+Yellow | 2022 | weekday | 21 | 6407 | 9
+Yellow | 2022 | weekday | 22 | 5827 | 12
+Yellow | 2022 | weekday | 23 | 4487 | 16
+Yellow | 2022 | weekend | 0 | 5400 | 12
+Yellow | 2022 | weekend | 1 | 4458 | 15
+Yellow | 2022 | weekend | 2 | 3495 | 17
+Yellow | 2022 | weekend | 3 | 2553 | 19
+Yellow | 2022 | weekend | 4 | 1410 | 21
+Yellow | 2022 | weekend | 5 | 651 | 24
+Yellow | 2022 | weekend | 6 | 948 | 23
+Yellow | 2022 | weekend | 7 | 1345 | 22
+Yellow | 2022 | weekend | 8 | 2093 | 20
+Yellow | 2022 | weekend | 9 | 3352 | 18
+Yellow | 2022 | weekend | 10 | 4673 | 14
+Yellow | 2022 | weekend | 11 | 5646 | 10
+Yellow | 2022 | weekend | 12 | 6356 | 8
+Yellow | 2022 | weekend | 13 | 6605 | 7
+Yellow | 2022 | weekend | 14 | 6741 | 5
+Yellow | 2022 | weekend | 15 | 6884 | 4
+Yellow | 2022 | weekend | 16 | 7075 | 3
+Yellow | 2022 | weekend | 17 | 7253 | 1
+Yellow | 2022 | weekend | 18 | 7250 | 2
+Yellow | 2022 | weekend | 19 | 6654 | 6
+Yellow | 2022 | weekend | 20 | 5723 | 9
+Yellow | 2022 | weekend | 21 | 5439 | 11
+Yellow | 2022 | weekend | 22 | 5075 | 13
+Yellow | 2022 | weekend | 23 | 4382 | 16
+Yellow | 2025 | weekday | 0 | 2178 | 19
+Yellow | 2025 | weekday | 1 | 1031 | 20
+Yellow | 2025 | weekday | 2 | 542 | 22
+Yellow | 2025 | weekday | 3 | 387 | 24
+Yellow | 2025 | weekday | 4 | 526 | 23
+Yellow | 2025 | weekday | 5 | 1003 | 21
+Yellow | 2025 | weekday | 6 | 2244 | 18
+Yellow | 2025 | weekday | 7 | 4550 | 17
+Yellow | 2025 | weekday | 8 | 6255 | 11
+Yellow | 2025 | weekday | 9 | 5949 | 13
+Yellow | 2025 | weekday | 10 | 5532 | 15
+Yellow | 2025 | weekday | 11 | 5684 | 14
+Yellow | 2025 | weekday | 12 | 6074 | 12
+Yellow | 2025 | weekday | 13 | 6406 | 10
+Yellow | 2025 | weekday | 14 | 6918 | 9
+Yellow | 2025 | weekday | 15 | 7312 | 8
+Yellow | 2025 | weekday | 16 | 7546 | 7
+Yellow | 2025 | weekday | 17 | 8805 | 5
+Yellow | 2025 | weekday | 18 | 9768 | 1
+Yellow | 2025 | weekday | 19 | 8895 | 4
+Yellow | 2025 | weekday | 20 | 8917 | 3
+Yellow | 2025 | weekday | 21 | 9007 | 2
+Yellow | 2025 | weekday | 22 | 7911 | 6
+Yellow | 2025 | weekday | 23 | 5398 | 16
+Yellow | 2025 | weekend | 0 | 8725 | 3
+Yellow | 2025 | weekend | 1 | 6528 | 13
+Yellow | 2025 | weekend | 2 | 4445 | 17
+Yellow | 2025 | weekend | 3 | 3253 | 19
+Yellow | 2025 | weekend | 4 | 2153 | 21
+Yellow | 2025 | weekend | 5 | 1159 | 24
+Yellow | 2025 | weekend | 6 | 1256 | 23
+Yellow | 2025 | weekend | 7 | 1652 | 22
+Yellow | 2025 | weekend | 8 | 2493 | 20
+Yellow | 2025 | weekend | 9 | 3736 | 18
+Yellow | 2025 | weekend | 10 | 4902 | 16
+Yellow | 2025 | weekend | 11 | 5749 | 15
+Yellow | 2025 | weekend | 12 | 6400 | 14
+Yellow | 2025 | weekend | 13 | 6818 | 12
+Yellow | 2025 | weekend | 14 | 7035 | 9
+Yellow | 2025 | weekend | 15 | 7014 | 10
+Yellow | 2025 | weekend | 16 | 7473 | 8
+Yellow | 2025 | weekend | 17 | 8192 | 4
+Yellow | 2025 | weekend | 18 | 9068 | 2
+Yellow | 2025 | weekend | 19 | 9141 | 1
+Yellow | 2025 | weekend | 20 | 8120 | 5
+Yellow | 2025 | weekend | 21 | 7518 | 6
+Yellow | 2025 | weekend | 22 | 7493 | 7
+Yellow | 2025 | weekend | 23 | 6954 | 11
+HVFHV | 2022 | weekday | 0 | 15965 | 19
+HVFHV | 2022 | weekday | 1 | 9287 | 21
+HVFHV | 2022 | weekday | 2 | 6067 | 23
+HVFHV | 2022 | weekday | 3 | 4875 | 24
+HVFHV | 2022 | weekday | 4 | 6152 | 22
+HVFHV | 2022 | weekday | 5 | 9851 | 20
+HVFHV | 2022 | weekday | 6 | 17633 | 18
+HVFHV | 2022 | weekday | 7 | 28241 | 11
+HVFHV | 2022 | weekday | 8 | 34979 | 3
+HVFHV | 2022 | weekday | 9 | 29860 | 8
+HVFHV | 2022 | weekday | 10 | 24932 | 14
+HVFHV | 2022 | weekday | 11 | 23423 | 17
+HVFHV | 2022 | weekday | 12 | 23497 | 16
+HVFHV | 2022 | weekday | 13 | 24636 | 15
+HVFHV | 2022 | weekday | 14 | 27611 | 12
+HVFHV | 2022 | weekday | 15 | 28426 | 10
+HVFHV | 2022 | weekday | 16 | 29289 | 9
+HVFHV | 2022 | weekday | 17 | 33219 | 4
+HVFHV | 2022 | weekday | 18 | 35207 | 2
+HVFHV | 2022 | weekday | 19 | 35586 | 1
+HVFHV | 2022 | weekday | 20 | 32745 | 5
+HVFHV | 2022 | weekday | 21 | 31209 | 7
+HVFHV | 2022 | weekday | 22 | 31221 | 6
+HVFHV | 2022 | weekday | 23 | 27488 | 13
+HVFHV | 2022 | weekend | 0 | 38503 | 2
+HVFHV | 2022 | weekend | 1 | 31371 | 11
+HVFHV | 2022 | weekend | 2 | 24267 | 17
+HVFHV | 2022 | weekend | 3 | 19370 | 19
+HVFHV | 2022 | weekend | 4 | 14715 | 21
+HVFHV | 2022 | weekend | 5 | 10775 | 24
+HVFHV | 2022 | weekend | 6 | 11941 | 23
+HVFHV | 2022 | weekend | 7 | 14005 | 22
+HVFHV | 2022 | weekend | 8 | 16967 | 20
+HVFHV | 2022 | weekend | 9 | 21594 | 18
+HVFHV | 2022 | weekend | 10 | 25823 | 16
+HVFHV | 2022 | weekend | 11 | 28654 | 15
+HVFHV | 2022 | weekend | 12 | 29735 | 14
+HVFHV | 2022 | weekend | 13 | 30317 | 13
+HVFHV | 2022 | weekend | 14 | 31244 | 12
+HVFHV | 2022 | weekend | 15 | 31766 | 10
+HVFHV | 2022 | weekend | 16 | 32995 | 9
+HVFHV | 2022 | weekend | 17 | 34858 | 7
+HVFHV | 2022 | weekend | 18 | 37408 | 3
+HVFHV | 2022 | weekend | 19 | 39017 | 1
+HVFHV | 2022 | weekend | 20 | 36899 | 4
+HVFHV | 2022 | weekend | 21 | 35455 | 6
+HVFHV | 2022 | weekend | 22 | 35520 | 5
+HVFHV | 2022 | weekend | 23 | 33758 | 8
+HVFHV | 2025 | weekday | 0 | 16893 | 19
+HVFHV | 2025 | weekday | 1 | 10040 | 21
+HVFHV | 2025 | weekday | 2 | 6610 | 23
+HVFHV | 2025 | weekday | 3 | 5679 | 24
+HVFHV | 2025 | weekday | 4 | 7881 | 22
+HVFHV | 2025 | weekday | 5 | 12002 | 20
+HVFHV | 2025 | weekday | 6 | 21322 | 18
+HVFHV | 2025 | weekday | 7 | 34397 | 7
+HVFHV | 2025 | weekday | 8 | 42031 | 1
+HVFHV | 2025 | weekday | 9 | 35180 | 6
+HVFHV | 2025 | weekday | 10 | 28935 | 13
+HVFHV | 2025 | weekday | 11 | 26892 | 17
+HVFHV | 2025 | weekday | 12 | 26921 | 16
+HVFHV | 2025 | weekday | 13 | 28184 | 15
+HVFHV | 2025 | weekday | 14 | 31646 | 12
+HVFHV | 2025 | weekday | 15 | 32079 | 11
+HVFHV | 2025 | weekday | 16 | 33528 | 10
+HVFHV | 2025 | weekday | 17 | 36484 | 3
+HVFHV | 2025 | weekday | 18 | 37412 | 2
+HVFHV | 2025 | weekday | 19 | 36229 | 4
+HVFHV | 2025 | weekday | 20 | 35197 | 5
+HVFHV | 2025 | weekday | 21 | 34268 | 8
+HVFHV | 2025 | weekday | 22 | 33634 | 9
+HVFHV | 2025 | weekday | 23 | 28543 | 14
+HVFHV | 2025 | weekend | 0 | 38358 | 2
+HVFHV | 2025 | weekend | 1 | 30255 | 15
+HVFHV | 2025 | weekend | 2 | 22754 | 18
+HVFHV | 2025 | weekend | 3 | 17897 | 20
+HVFHV | 2025 | weekend | 4 | 14086 | 23
+HVFHV | 2025 | weekend | 5 | 12280 | 24
+HVFHV | 2025 | weekend | 6 | 14275 | 22
+HVFHV | 2025 | weekend | 7 | 17570 | 21
+HVFHV | 2025 | weekend | 8 | 21512 | 19
+HVFHV | 2025 | weekend | 9 | 26412 | 17
+HVFHV | 2025 | weekend | 10 | 29964 | 16
+HVFHV | 2025 | weekend | 11 | 31736 | 14
+HVFHV | 2025 | weekend | 12 | 32601 | 13
+HVFHV | 2025 | weekend | 13 | 33369 | 12
+HVFHV | 2025 | weekend | 14 | 34749 | 11
+HVFHV | 2025 | weekend | 15 | 34811 | 10
+HVFHV | 2025 | weekend | 16 | 34825 | 9
+HVFHV | 2025 | weekend | 17 | 36071 | 7
+HVFHV | 2025 | weekend | 18 | 37053 | 6
+HVFHV | 2025 | weekend | 19 | 37921 | 3
+HVFHV | 2025 | weekend | 20 | 38692 | 1
+HVFHV | 2025 | weekend | 21 | 37680 | 5
+HVFHV | 2025 | weekend | 22 | 37902 | 4
+HVFHV | 2025 | weekend | 23 | 35018 | 8
+
+== E5_Q3_borough_flows
+category | year | pickup_borough | dropoff_borough | trips | share_pct | rank
+Yellow | 2022 | Manhattan | Manhattan | 3022178 | 84.87 | 1
+Yellow | 2022 | Queens | Manhattan | 169809 | 4.77 | 2
+Yellow | 2022 | Manhattan | Queens | 112102 | 3.15 | 3
+Yellow | 2022 | Manhattan | Brooklyn | 78387 | 2.2 | 4
+Yellow | 2022 | Queens | Queens | 61434 | 1.73 | 5
+Yellow | 2022 | Queens | Brooklyn | 42688 | 1.2 | 6
+Yellow | 2022 | Manhattan | Bronx | 12161 | 0.34 | 7
+Yellow | 2022 | Brooklyn | Brooklyn | 10859 | 0.3 | 8
+Yellow | 2022 | Brooklyn | Manhattan | 10106 | 0.28 | 9
+Yellow | 2022 | Manhattan | EWR | 7112 | 0.2 | 10
+Yellow | 2025 | Manhattan | Manhattan | 3327107 | 81.95 | 1
+Yellow | 2025 | Queens | Manhattan | 186005 | 4.58 | 2
+Yellow | 2025 | Queens | Queens | 108862 | 2.68 | 3
+Yellow | 2025 | Manhattan | Queens | 94493 | 2.33 | 4
+Yellow | 2025 | Brooklyn | Brooklyn | 88150 | 2.17 | 5
+Yellow | 2025 | Manhattan | Brooklyn | 72572 | 1.79 | 6
+Yellow | 2025 | Queens | Brooklyn | 53019 | 1.31 | 7
+Yellow | 2025 | Brooklyn | Manhattan | 35312 | 0.87 | 8
+Yellow | 2025 | Bronx | Bronx | 17711 | 0.44 | 9
+Yellow | 2025 | Brooklyn | Queens | 16333 | 0.4 | 10
+HVFHV | 2022 | Manhattan | Manhattan | 5545284 | 30.05 | 1
+HVFHV | 2022 | Brooklyn | Brooklyn | 3634273 | 19.69 | 2
+HVFHV | 2022 | Queens | Queens | 2221808 | 12.04 | 3
+HVFHV | 2022 | Bronx | Bronx | 1635106 | 8.86 | 4
+HVFHV | 2022 | Manhattan | Queens | 660195 | 3.58 | 5
+HVFHV | 2022 | Manhattan | Brooklyn | 656813 | 3.56 | 6
+HVFHV | 2022 | Brooklyn | Manhattan | 592437 | 3.21 | 7
+HVFHV | 2022 | Queens | Manhattan | 560413 | 3.04 | 8
+HVFHV | 2022 | Brooklyn | Queens | 465514 | 2.52 | 9
+HVFHV | 2022 | Queens | Brooklyn | 425197 | 2.3 | 10
+HVFHV | 2025 | Manhattan | Manhattan | 5153931 | 25.1 | 1
+HVFHV | 2025 | Brooklyn | Brooklyn | 4200086 | 20.45 | 2
+HVFHV | 2025 | Queens | Queens | 2824585 | 13.75 | 3
+HVFHV | 2025 | Bronx | Bronx | 1997992 | 9.73 | 4
+HVFHV | 2025 | Manhattan | Queens | 786843 | 3.83 | 5
+HVFHV | 2025 | Manhattan | Brooklyn | 685727 | 3.34 | 6
+HVFHV | 2025 | Queens | Manhattan | 642677 | 3.13 | 7
+HVFHV | 2025 | Brooklyn | Manhattan | 604422 | 2.94 | 8
+HVFHV | 2025 | Brooklyn | Queens | 568868 | 2.77 | 9
+HVFHV | 2025 | Queens | Brooklyn | 515512 | 2.51 | 10
+
+== E5_Q4_manhattan_speed
+category | pickup_hour | mph_2022 | mph_2025 | change_pct | trips_2022 | trips_2025
+Yellow | 0 | 12.9 | 10.86 | -15.8 | 68810 | 102092
+Yellow | 1 | 13.37 | 11.17 | -16.5 | 46468 | 68538
+Yellow | 2 | 13.88 | 11.81 | -14.9 | 29928 | 39641
+Yellow | 3 | 14.2 | 12.63 | -11.1 | 21769 | 29016
+Yellow | 4 | 15.08 | 13.69 | -9.2 | 12110 | 18372
+Yellow | 5 | 15.08 | 14.03 | -7.0 | 12525 | 17226
+Yellow | 6 | 13.86 | 12.77 | -7.9 | 41252 | 38960
+Yellow | 7 | 11.47 | 10.77 | -6.1 | 89873 | 83515
+Yellow | 8 | 9.45 | 9.15 | -3.2 | 124313 | 125734
+Yellow | 9 | 8.96 | 8.66 | -3.3 | 134560 | 133097
+Yellow | 10 | 8.71 | 8.37 | -3.9 | 144830 | 135584
+Yellow | 11 | 8.44 | 8.06 | -4.5 | 155719 | 147099
+Yellow | 12 | 8.47 | 7.99 | -5.7 | 167834 | 157974
+Yellow | 13 | 8.66 | 8.02 | -7.4 | 170358 | 165960
+Yellow | 14 | 8.5 | 7.87 | -7.4 | 182335 | 171449
+Yellow | 15 | 8.56 | 7.77 | -9.2 | 187830 | 178662
+Yellow | 16 | 8.8 | 8.01 | -9.0 | 190620 | 182356
+Yellow | 17 | 8.97 | 8.21 | -8.5 | 213735 | 212335
+Yellow | 18 | 9.34 | 8.68 | -7.1 | 230415 | 234138
+Yellow | 19 | 10.11 | 9.3 | -8.0 | 204126 | 217551
+Yellow | 20 | 10.88 | 9.87 | -9.3 | 168923 | 222313
+Yellow | 21 | 11.51 | 10.09 | -12.3 | 158029 | 218479
+Yellow | 22 | 11.82 | 10.18 | -13.9 | 139544 | 193946
+Yellow | 23 | 12.31 | 10.54 | -14.4 | 105371 | 141225
+Yellow | all | 9.71 | 9.1 | -6.3 | 3001277 | 3235262
+HVFHV | 0 | 11.67 | 11.02 | -5.6 | 195218 | 172962
+HVFHV | 1 | 12.05 | 11.53 | -4.3 | 138371 | 123999
+HVFHV | 2 | 12.52 | 12.06 | -3.7 | 88724 | 80193
+HVFHV | 3 | 13.01 | 12.61 | -3.1 | 65469 | 56461
+HVFHV | 4 | 13.99 | 13.41 | -4.1 | 42175 | 38631
+HVFHV | 5 | 14.48 | 13.67 | -5.6 | 45669 | 45533
+HVFHV | 6 | 13.27 | 12.42 | -6.4 | 102011 | 104212
+HVFHV | 7 | 10.82 | 10.45 | -3.4 | 185772 | 183197
+HVFHV | 8 | 9.11 | 9.11 | 0.0 | 266818 | 262012
+HVFHV | 9 | 8.84 | 8.91 | 0.8 | 266976 | 262669
+HVFHV | 10 | 8.9 | 8.86 | -0.4 | 235772 | 239031
+HVFHV | 11 | 8.66 | 8.55 | -1.3 | 238773 | 240128
+HVFHV | 12 | 8.6 | 8.39 | -2.4 | 243141 | 239621
+HVFHV | 13 | 8.65 | 8.35 | -3.5 | 243004 | 241519
+HVFHV | 14 | 8.42 | 8.16 | -3.1 | 247223 | 244084
+HVFHV | 15 | 8.29 | 8.07 | -2.7 | 254413 | 250304
+HVFHV | 16 | 8.42 | 8.14 | -3.3 | 277642 | 270715
+HVFHV | 17 | 8.57 | 8.23 | -4.0 | 341162 | 316851
+HVFHV | 18 | 8.79 | 8.61 | -2.0 | 395889 | 343842
+HVFHV | 19 | 9.3 | 9.16 | -1.5 | 399079 | 325553
+HVFHV | 20 | 9.95 | 9.54 | -4.1 | 350393 | 306409
+HVFHV | 21 | 10.53 | 9.81 | -6.8 | 328966 | 297277
+HVFHV | 22 | 10.82 | 10.06 | -7.0 | 319569 | 280648
+HVFHV | 23 | 11.19 | 10.52 | -6.0 | 271735 | 227299
+HVFHV | all | 9.58 | 9.26 | -3.3 | 5543964 | 5153150
+
+== E5_Q5_amount_per_mile
+category | miles_class | usd_per_mile_2022 | usd_per_mile_2025 | change_pct | usd_per_trip_2025 | miles_2025 | trips_2022 | trips_2025
+Yellow | 1: < 1 | 12.58 | 18.04 | 43.4 | 12.29 | 0.7 | 687322 | 816243
+Yellow | 2: 1 to 2 | 8.25 | 11.5 | 39.4 | 16.45 | 1.42 | 1194327 | 1280879
+Yellow | 3: 2 to 5 | 5.82 | 8.05 | 38.3 | 23.15 | 2.81 | 1083584 | 1155035
+Yellow | 4: 5 to 10 | 4.15 | 5.7 | 37.3 | 38.07 | 6.92 | 312054 | 390594
+Yellow | 5: 10 or more | 3.48 | 4.72 | 35.6 | 75.34 | 16.0 | 272516 | 277704
+Yellow | all | 7.12 | 9.92 | 39.3 | 18.65 | 1.85 | 3549803 | 3920455
+HVFHV | 1: < 1 | 14.0 | 15.39 | 9.9 | 10.9 | 0.77 | 1754765 | 2267339
+HVFHV | 2: 1 to 2 | 8.64 | 10.4 | 20.4 | 14.99 | 1.45 | 4562507 | 4980049
+HVFHV | 3: 2 to 5 | 6.6 | 7.71 | 16.8 | 24.16 | 3.1 | 6405441 | 6704871
+HVFHV | 4: 5 to 10 | 4.89 | 5.69 | 16.4 | 39.41 | 6.89 | 3417755 | 3821230
+HVFHV | 5: 10 or more | 3.97 | 4.8 | 20.9 | 73.13 | 14.6 | 2291150 | 2701416
+HVFHV | all | 6.71 | 8.0 | 19.2 | 24.69 | 2.95 | 18431618 | 20474905
+
+== E5_Q6_airport_share
+category | year | pickup_pct | dropoff_pct | either_pct | pickup_jfk_pct | pickup_lga_pct | dropoff_ewr_pct | airport_trips
+Yellow | 2022 | 7.03 | 2.44 | 9.14 | 4.22 | 2.79 | 0.23 | 325515
+Yellow | 2025 | 6.33 | 2.12 | 8.16 | 3.72 | 2.6 | 0.2 | 331354
+HVFHV | 2022 | 3.19 | 4.22 | 7.33 | 1.56 | 1.63 | 0.59 | 1353249
+HVFHV | 2025 | 3.75 | 4.95 | 8.62 | 1.79 | 1.96 | 0.76 | 1769596
+
+##### Run 1, src/official.py: exit code 0, 2.6 s
+
+== E6_official_comparison
+metric | category | year | official | raw | integrated | raw_gap_pct | integrated_gap_pct
+trips per day | Yellow | 2022 | 116628.0 | 117028.45 | 116360.65 | 0.343 | -0.229
+trips per day | Yellow | 2025 | 132177.0 | 133717.97 | 131417.71 | 1.166 | -0.574
+trips per day | HVFHV | 2022 | 595270.0 | 595275.74 | 595275.74 | 0.001 | 0.001
+trips per day | HVFHV | 2025 | 662479.0 | 662479.97 | 662479.94 | 0.0 | 0.0
+amount per day without tips (USD) | Yellow | 2022 | 2097319.0 | 2099960.5 | 2101550.42 | 0.126 | 0.202
+amount per day without tips (USD) | Yellow | 2025 | 3092309.0 | 3129942.09 | 3137061.11 | 1.217 | 1.447
+minutes per trip | Yellow | 2022 | 14.8 | 16.29 | 14.93 | 10.061 | 0.857
+minutes per trip | Yellow | 2025 | 15.3 | 15.99 | 15.65 | 4.504 | 2.302
+minutes per trip | HVFHV | 2022 | 18.0 | 18.89 | 18.88 | 4.917 | 4.897
+minutes per trip | HVFHV | 2025 | 19.0 | 19.21 | 19.21 | 1.082 | 1.08
+paid by card (%) | Yellow | 2022 | 79.0 | 76.77 | 77.2 | -2.828 | -2.274
+paid by card (%) | Yellow | 2025 | 87.0 | 65.24 | 66.38 | -25.017 | -23.706
+paid by card, without Flex Fare (%) | Yellow | 2022 | 79.0 | 79.34 | 79.81 | 0.433 | 1.024
+paid by card, without Flex Fare (%) | Yellow | 2025 | 87.0 | 83.76 | 85.65 | -3.728 | -1.556
+
+== E6_yellow_filters
+trips_kept | per_day_2022 | per_day_2025 | gap_pct_2022 | gap_pct_2025
+raw rows | 117028 | 133718 | 0.34 | 1.17
+total >= 0 | 116382 | 131502 | -0.21 | -0.51
+duration > 0 | 116926 | 132999 | 0.26 | 0.62
+distance > 0 | 115694 | 130372 | -0.8 | -1.37
+distinct trips (B3 key) | 116464 | 131745 | -0.14 | -0.33
+no dispute, no charge or void | 116021 | 129893 | -0.52 | -1.73
+metered only (no Flex Fare) | 113228 | 104148 | -2.92 | -21.21
+integrated model (R1 to R5) | 116361 | 131418 | -0.23 | -0.57
+
+##### Run 1, src/ai_impute.py: exit code 0, 51.1 s
+
+== F4_performance
+year | situation | trips | method | mae_min | median_error_min | bias_min | within_20_pct | gain_low_95 | gain_high_95
+2022 | hidden at random | 100000 | median of the file | 7.736 | 5.25 | -3.151 | 23.285 |  | 
+2022 | hidden at random | 100000 | median between the two zones | 4.24 | 2.625 | -1.326 | 43.277 |  | 
+2022 | hidden at random | 100000 | distance / median speed of the hour | 7.481 | 2.318 | 4.462 | 43.663 |  | 
+2022 | hidden at random | 100000 | gradient boosting | 1.181 | 0.5 | -0.17 | 93.814 | 3.029 | 3.089
+2022 | operator 1 never seen | 28714 | median of the file | 7.715 | 5.233 | -3.079 | 23.281 |  | 
+2022 | operator 1 never seen | 28714 | median between the two zones | 4.34 | 2.583 | -1.707 | 43.205 |  | 
+2022 | operator 1 never seen | 28714 | distance / median speed of the hour | 7.066 | 2.4 | 3.515 | 42.505 |  | 
+2022 | operator 1 never seen | 28714 | gradient boosting | 1.239 | 0.518 | -0.253 | 92.749 | 3.046 | 3.156
+2022 | operator 1 never seen | 28714 | gradient boosting, operator seen | 1.225 | 0.516 | -0.237 | 92.882 |  | 
+2022 | operator 2 never seen | 67988 | median of the file | 7.623 | 5.233 | -2.982 | 23.111 |  | 
+2022 | operator 2 never seen | 67988 | median between the two zones | 4.385 | 2.717 | -1.325 | 41.756 |  | 
+2022 | operator 2 never seen | 67988 | distance / median speed of the hour | 7.923 | 2.276 | 5.41 | 43.724 |  | 
+2022 | operator 2 never seen | 67988 | gradient boosting | 1.104 | 0.509 | -0.205 | 95.195 | 3.243 | 3.317
+2022 | operator 2 never seen | 67988 | gradient boosting, operator seen | 1.046 | 0.475 | -0.125 | 95.51 |  | 
+2025 | hidden at random | 100000 | median of the file | 8.041 | 5.417 | -3.279 | 23.765 |  | 
+2025 | hidden at random | 100000 | median between the two zones | 4.518 | 2.683 | -1.67 | 44.611 |  | 
+2025 | hidden at random | 100000 | distance / median speed of the hour | 8.31 | 2.647 | 4.911 | 40.967 |  | 
+2025 | hidden at random | 100000 | gradient boosting | 1.67 | 0.677 | -0.341 | 87.136 | 2.82 | 2.882
+2025 | operator 1 never seen | 17975 | median of the file | 9.451 | 5.567 | -4.716 | 22.643 |  | 
+2025 | operator 1 never seen | 17975 | median between the two zones | 6.101 | 2.758 | -3.77 | 42.559 |  | 
+2025 | operator 1 never seen | 17975 | distance / median speed of the hour | 7.97 | 2.736 | 3.276 | 39.822 |  | 
+2025 | operator 1 never seen | 17975 | gradient boosting | 3.374 | 1.225 | -2.739 | 76.033 | 2.65 | 2.807
+2025 | operator 1 never seen | 17975 | gradient boosting, operator seen | 2.561 | 1.117 | -1.524 | 81.14 |  | 
+2025 | operator 2 never seen | 62978 | median of the file | 8.104 | 5.683 | -2.507 | 22.54 |  | 
+2025 | operator 2 never seen | 62978 | median between the two zones | 4.429 | 2.792 | -1.013 | 42.099 |  | 
+2025 | operator 2 never seen | 62978 | distance / median speed of the hour | 9.42 | 2.546 | 6.755 | 40.378 |  | 
+2025 | operator 2 never seen | 62978 | gradient boosting | 1.682 | 0.908 | 1.004 | 84.269 | 2.71 | 2.788
+2025 | operator 2 never seen | 62978 | gradient boosting, operator seen | 1.153 | 0.482 | -0.002 | 94.458 |  | 
+
+== F4_by_segment
+segment | value | year | trips | mae_model_min | mae_baseline_min | bias_model_min
+distance | 0-1 mile | 2022 | 19559 | 0.46 | 2.248 | -0.088
+distance | 0-1 mile | 2025 | 21225 | 0.629 | 2.423 | -0.116
+distance | 1-3 miles | 2022 | 51292 | 0.619 | 3.16 | -0.059
+distance | 1-3 miles | 2025 | 49097 | 1.002 | 3.24 | -0.18
+distance | 10 miles and more | 2022 | 7555 | 5.457 | 12.734 | -1.153
+distance | 10 miles and more | 2025 | 7379 | 6.415 | 14.78 | -1.583
+distance | 3-10 miles | 2022 | 21594 | 1.673 | 5.638 | -0.165
+distance | 3-10 miles | 2025 | 22299 | 2.56 | 5.931 | -0.498
+operator | Creative Mobile Technologies | 2022 | 29406 | 1.234 | 4.269 | -0.261
+operator | Creative Mobile Technologies | 2025 | 21392 | 2.547 | 5.731 | -1.419
+operator | Curb Mobility | 2022 | 70458 | 1.13 | 4.179 | -0.111
+operator | Curb Mobility | 2025 | 78598 | 1.429 | 4.183 | -0.046
+operator | Myle Technologies | 2022 | 136 | 15.871 | 29.439 | -11.625
+operator | Myle Technologies | 2025 | 10 | 15.006 | 43.065 | -13.578
+payment | Flex Fare | 2022 | 3298 | 3.58 | 6.172 | -0.527
+payment | Flex Fare | 2025 | 19047 | 2.536 | 4.515 | -0.344
+payment | metered | 2022 | 96702 | 1.099 | 4.174 | -0.158
+payment | metered | 2025 | 80953 | 1.466 | 4.519 | -0.34
+rate_code | 99 (unknown) | 2022 | 291 | 14.201 | 31.482 | -6.379
+rate_code | 99 (unknown) | 2025 | 1086 | 15.411 | 37.571 | -10.558
+rate_code | known | 2022 | 96411 | 1.06 | 4.092 | -0.14
+rate_code | known | 2025 | 79867 | 1.276 | 4.07 | -0.201
+rate_code | missing | 2022 | 3298 | 3.58 | 6.172 | -0.527
+rate_code | missing | 2025 | 19047 | 2.536 | 4.515 | -0.344
+true_duration | 5 to 60 min | 2022 | 87383 | 1.098 | 4.098 | -0.022
+true_duration | 5 to 60 min | 2025 | 88758 | 1.544 | 4.202 | -0.144
+true_duration | 60 min and more | 2022 | 1067 | 16.605 | 34.452 | -15.545
+true_duration | 60 min and more | 2025 | 1442 | 17.281 | 36.683 | -16.451
+true_duration | less than 5 min | 2022 | 11550 | 0.384 | 2.524 | 0.13
+true_duration | less than 5 min | 2025 | 9800 | 0.513 | 2.652 | 0.248
+zones | airport | 2022 | 8916 | 4.191 | 8.978 | -0.606
+zones | airport | 2025 | 8560 | 4.559 | 8.801 | -0.872
+zones | other | 2022 | 91084 | 0.886 | 3.776 | -0.128
+zones | other | 2025 | 91440 | 1.399 | 4.117 | -0.291
+
+== F5_errors
+year | operator_name | payment_label | rate_code | pickup_ts | pickup_zone | dropoff_zone | miles | fare_usd | true_min | model_min | baseline_min | true_mph | source_file | source_row
+2022 | Curb Mobility | Credit card | 1 | 2022-03-06 18:17:55 | JFK Airport | Bedford | 11.71 | 38.5 | 342.1 | 40.6 | 37.5 | 2.1 | yellow_tripdata_2022-03.parquet | 664285
+2022 | Curb Mobility | Cash | 1 | 2022-03-24 08:25:30 | LaGuardia Airport | LaGuardia Airport | 6.23 | 22.5 | 239.3 | 25.3 | 3.8 | 1.6 | yellow_tripdata_2022-03.parquet | 2577821
+2022 | Curb Mobility | Credit card | 1 | 2022-03-21 11:27:55 | Maspeth | Maspeth | 0.88 | 27.0 | 227.4 | 18.6 | 11.8 | 0.2 | yellow_tripdata_2022-03.parquet | 2283235
+2022 | Curb Mobility | Cash | 1 | 2022-03-27 19:51:16 | Times Sq/Theatre District | Outside of NYC | 20.61 | 57.0 | 248.7 | 42.2 | 33.1 | 5.0 | yellow_tripdata_2022-03.parquet | 3016472
+2022 | Curb Mobility | Cash | 4 | 2022-03-25 14:22:36 | Jackson Heights | Outside of NYC | 28.43 | 288.5 | 240.7 | 68.5 | 11.8 | 7.1 | yellow_tripdata_2022-03.parquet | 2737009
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-10 11:50:55 | Bay Ridge | Jackson Heights | 12.8 | 55.2 | 229.0 | 57.6 | 11.8 | 3.4 | yellow_tripdata_2022-03.parquet | 1046149
+2022 | Curb Mobility | Credit card | 1 | 2022-03-29 10:08:34 | Manhattanville | Central Harlem | 48.43 | 127.0 | 186.7 | 66.2 | 7.8 | 15.6 | yellow_tripdata_2022-03.parquet | 3165855
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-02 07:31:09 | Arden Heights | Hammels/Arverne | 20.9 | 67.2 | 169.7 | 57.8 | 11.8 | 7.4 | yellow_tripdata_2022-03.parquet | 121470
+2022 | Curb Mobility | Cash | 1 | 2022-03-26 10:54:36 | East Village | UN/Turtle Bay South | 19.41 | 96.0 | 156.3 | 45.6 | 8.7 | 7.5 | yellow_tripdata_2022-03.parquet | 2836633
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-15 11:58:26 | Arden Heights | Hammels/Arverne | 20.9 | 67.2 | 153.5 | 54.5 | 11.8 | 8.2 | yellow_tripdata_2022-03.parquet | 1596425
+2022 | Curb Mobility | Credit card | 5 | 2022-03-10 14:50:52 | Midtown South | World Trade Center | 0.4 | 68.0 | 95.6 | 1.4 | 19.9 | 0.3 | yellow_tripdata_2022-03.parquet | 1081408
+2022 | Curb Mobility | Cash | 1 | 2022-03-27 22:30:37 | Clinton East | Bedford Park | 12.28 | 76.0 | 118.6 | 38.0 | 11.8 | 6.2 | yellow_tripdata_2022-03.parquet | 3029236
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-29 10:39:16 | Saint Albans | Spuyten Duyvil/Kingsbridge | 17.5 | 59.2 | 131.8 | 52.9 | 11.8 | 8.0 | yellow_tripdata_2022-03.parquet | 3170616
+2022 | Myle Technologies | Flex Fare |  | 2022-03-29 07:03:24 | Outside of NYC | Financial District North | 8.8 | 44.2 | 119.9 | 42.0 | 11.8 | 4.4 | yellow_tripdata_2022-03.parquet | 3616758
+2022 | Curb Mobility | Cash | 1 | 2022-03-03 06:48:52 | JFK Airport | East Concourse/Concourse Village | 19.68 | 69.0 | 119.2 | 42.8 | 39.2 | 9.9 | yellow_tripdata_2022-03.parquet | 232830
+2022 | Curb Mobility | Cash | 1 | 2022-03-18 11:18:46 | LaGuardia Airport | Central Park | 10.35 | 32.5 | 106.3 | 31.6 | 29.5 | 5.8 | yellow_tripdata_2022-03.parquet | 1934412
+2022 | Curb Mobility | Credit card | 5 | 2022-03-04 10:06:31 | JFK Airport | Outside of NYC | 110.92 | 400.0 | 124.6 | 54.1 | 32.5 | 53.4 | yellow_tripdata_2022-03.parquet | 380322
+2022 | Curb Mobility | Credit card | 1 | 2022-03-18 16:24:57 | LaGuardia Airport | Hudson Sq | 13.77 | 83.5 | 131.8 | 62.6 | 38.1 | 6.3 | yellow_tripdata_2022-03.parquet | 1966097
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-28 15:26:06 | Midtown Center | Flatlands | 4.6 | 48.2 | 97.5 | 29.0 | 11.8 | 2.8 | yellow_tripdata_2022-03.parquet | 3093326
+2022 | Curb Mobility | Credit card | 3 | 2022-03-31 15:11:27 | JFK Airport | Newark Airport | 39.56 | 128.0 | 144.4 | 76.8 | 63.9 | 16.4 | yellow_tripdata_2022-03.parquet | 3449689
+2022 | Creative Mobile Technologies | Cash | 5 | 2022-03-25 21:23:37 | Midtown South | West Farms/Bronx River | 13.5 | 0.01 | 70.0 | 2.5 | 11.8 | 11.6 | yellow_tripdata_2022-03.parquet | 2792061
+2022 | Curb Mobility | Credit card | 5 | 2022-03-06 18:20:27 | Murray Hill | East Harlem South | 0.01 | 105.0 | 67.5 | 0.4 | 15.6 | 0.0 | yellow_tripdata_2022-03.parquet | 668454
+2022 | Curb Mobility | Cash | 2 | 2022-03-20 21:05:53 | JFK Airport | Upper West Side North | 20.46 | 52.0 | 103.5 | 37.0 | 42.8 | 11.9 | yellow_tripdata_2022-03.parquet | 2232769
+2022 | Curb Mobility | Credit card | 3 | 2022-03-11 15:10:27 | JFK Airport | Newark Airport | 31.38 | 133.0 | 148.4 | 83.1 | 63.9 | 12.7 | yellow_tripdata_2022-03.parquet | 1191349
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-19 14:17:46 | Morrisania/Melrose | Arden Heights | 0.3 | 67.2 | 66.4 | 1.2 | 11.8 | 0.3 | yellow_tripdata_2022-03.parquet | 2080752
+2022 | Myle Technologies | Flex Fare |  | 2022-03-15 18:03:01 | Outside of NYC | Cypress Hills | 10.6 | 70.2 | 120.5 | 56.2 | 11.8 | 5.3 | yellow_tripdata_2022-03.parquet | 3566881
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-20 17:04:40 | Boerum Hill | Canarsie | 5.2 | 40.2 | 105.5 | 41.3 | 11.8 | 3.0 | yellow_tripdata_2022-03.parquet | 2209657
+2022 | Myle Technologies | Flex Fare |  | 2022-03-04 09:03:33 | Outside of NYC | Midtown East | 15.79 | 53.38 | 120.4 | 56.8 | 11.8 | 7.9 | yellow_tripdata_2022-03.parquet | 3522040
+2022 | Creative Mobile Technologies | Cash | 2 | 2022-03-17 07:42:32 | JFK Airport | Midtown Center | 18.5 | 52.0 | 117.1 | 53.8 | 47.1 | 9.5 | yellow_tripdata_2022-03.parquet | 1802549
+2022 | Creative Mobile Technologies | Credit card | 1 | 2022-03-17 13:49:33 | Times Sq/Theatre District | LaGuardia Airport | 11.7 | 63.5 | 98.8 | 36.5 | 31.2 | 7.1 | yellow_tripdata_2022-03.parquet | 1829621
+2022 | Curb Mobility | Cash | 1 | 2022-03-17 12:44:03 | LaGuardia Airport | Clinton East | 17.65 | 74.5 | 103.3 | 41.1 | 34.7 | 10.2 | yellow_tripdata_2022-03.parquet | 1825149
+2022 | Myle Technologies | Flex Fare |  | 2022-03-15 13:03:36 | Outside of NYC | Sheepshead Bay | 23.24 | 63.88 | 119.7 | 58.7 | 11.8 | 11.7 | yellow_tripdata_2022-03.parquet | 3566018
+2022 | Curb Mobility | Cash | 5 | 2022-03-24 01:46:24 | Outside of NYC | Unknown | 3.01 | 40.0 | 85.8 | 25.0 | 11.8 | 2.1 | yellow_tripdata_2022-03.parquet | 2568825
+2022 | Creative Mobile Technologies | Credit card | 2 | 2022-03-18 16:25:09 | JFK Airport | World Trade Center | 22.5 | 52.0 | 135.2 | 74.4 | 50.4 | 10.0 | yellow_tripdata_2022-03.parquet | 1965858
+2022 | Creative Mobile Technologies | Credit card | 1 | 2022-03-30 12:42:37 | Midtown North | JFK Airport | 21.6 | 87.0 | 114.2 | 54.7 | 51.0 | 11.3 | yellow_tripdata_2022-03.parquet | 3301514
+2022 | Curb Mobility | Credit card | 1 | 2022-03-02 16:16:03 | West Village | Sutton Place/Turtle Bay North | 3.58 | 14.5 | 76.9 | 18.1 | 17.8 | 2.8 | yellow_tripdata_2022-03.parquet | 187696
+2022 | Curb Mobility | Cash | 2 | 2022-03-13 12:41:18 | Midtown Center | Unknown | 20.78 | 52.0 | 104.8 | 46.7 | 11.2 | 11.9 | yellow_tripdata_2022-03.parquet | 1404678
+2022 | Myle Technologies | Flex Fare |  | 2022-03-18 14:03:48 | Outside of NYC | Richmond Hill | 9.89 | 38.85 | 120.0 | 63.0 | 60.1 | 4.9 | yellow_tripdata_2022-03.parquet | 3577572
+2022 | Creative Mobile Technologies | Credit card | 2 | 2022-03-21 03:40:19 | JFK Airport | East Village | 17.4 | 52.0 | 82.7 | 26.6 | 41.8 | 12.6 | yellow_tripdata_2022-03.parquet | 2242893
+2022 | Creative Mobile Technologies | Credit card | 1 | 2022-03-18 16:43:40 | LaGuardia Airport | Times Sq/Theatre District | 9.0 | 66.5 | 108.9 | 53.7 | 33.6 | 5.0 | yellow_tripdata_2022-03.parquet | 1966717
+2022 | Curb Mobility | Cash | 2 | 2022-03-18 16:29:53 | JFK Airport | Murray Hill | 16.57 | 52.0 | 113.8 | 59.3 | 38.0 | 8.7 | yellow_tripdata_2022-03.parquet | 1969152
+2022 | Creative Mobile Technologies | Credit card | 4 | 2022-03-18 12:47:07 | Midtown North | Outside of NYC | 30.1 | 93.5 | 105.5 | 51.1 | 34.9 | 17.1 | yellow_tripdata_2022-03.parquet | 1939726
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-14 14:24:31 | Crown Heights North | Old Astoria | 0.1 | 45.2 | 55.0 | 0.7 | 11.8 | 0.1 | yellow_tripdata_2022-03.parquet | 1511718
+2022 | Myle Technologies | Flex Fare |  | 2022-03-15 16:03:47 | Outside of NYC | Ocean Hill | 8.43 | 46.65 | 119.6 | 65.9 | 59.9 | 4.2 | yellow_tripdata_2022-03.parquet | 3566420
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-30 16:05:58 | Richmond Hill | Melrose South | 0.1 | 43.2 | 54.3 | 0.8 | 11.8 | 0.1 | yellow_tripdata_2022-03.parquet | 3330443
+2022 | Curb Mobility | Cash | 2 | 2022-03-22 08:59:11 | JFK Airport | Murray Hill | 16.44 | 52.0 | 103.1 | 50.3 | 38.0 | 9.6 | yellow_tripdata_2022-03.parquet | 2347398
+2022 | Myle Technologies | Flex Fare |  | 2022-03-14 15:03:43 | Outside of NYC | Rosedale | 22.88 | 94.57 | 119.4 | 66.8 | 11.8 | 11.5 | yellow_tripdata_2022-03.parquet | 3563397
+2022 | Myle Technologies | Flex Fare |  | 2022-03-11 16:03:25 | Outside of NYC | Soundview/Bruckner | 10.73 | 83.2 | 120.0 | 68.3 | 11.8 | 5.4 | yellow_tripdata_2022-03.parquet | 3550384
+2022 | Myle Technologies | Flex Fare |  | 2022-03-14 15:03:18 | Outside of NYC | Forest Hills | 10.84 | 58.2 | 119.7 | 68.2 | 59.9 | 5.4 | yellow_tripdata_2022-03.parquet | 3563374
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-08 16:28:49 | Melrose South | Central Harlem North | 1.1 | 17.2 | 67.2 | 17.4 | 11.8 | 1.0 | yellow_tripdata_2022-03.parquet | 845821
+2025 | Curb Mobility | Credit card | 1 | 2025-03-14 19:51:56 | Yorkville West | UN/Turtle Bay South | 1.84 | 11.4 | 248.1 | 9.2 | 11.0 | 0.4 | yellow_tripdata_2025-03.parquet | 1452886
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-25 14:15:18 | Crown Heights North | Flatlands | 6.5 | 22.5 | 195.2 | 29.4 | 23.0 | 2.0 | yellow_tripdata_2025-03.parquet | 2537785
+2025 | Curb Mobility | Cash | 1 | 2025-03-09 14:18:06 | JFK Airport | Schuylerville/Edgewater Park | 19.82 | 73.7 | 162.0 | 39.3 | 35.1 | 7.3 | yellow_tripdata_2025-03.parquet | 891810
+2025 | Curb Mobility | Flex Fare |  | 2025-03-06 05:47:06 | West Village | Garment District | 4.57 | 14.44 | 120.7 | 12.2 | 10.7 | 2.3 | yellow_tripdata_2025-03.parquet | 3392289
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-04 06:53:16 | Far Rockaway | Lincoln Square East | 0.5 | 61.5 | 112.0 | 14.9 | 12.5 | 0.3 | yellow_tripdata_2025-03.parquet | 306824
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-27 07:31:07 | Co-Op City | Garment District | 13.6 | 52.5 | 145.9 | 53.0 | 12.5 | 5.6 | yellow_tripdata_2025-03.parquet | 2714064
+2025 | Curb Mobility | Cash | 1 | 2025-03-28 18:50:23 | Midtown Center | Murray Hill | 1.21 | 12.8 | 105.1 | 13.7 | 8.4 | 0.7 | yellow_tripdata_2025-03.parquet | 2888218
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-19 11:45:20 | Prospect-Lefferts Gardens | Co-Op City | 3.9 | 56.5 | 121.9 | 35.9 | 12.5 | 1.9 | yellow_tripdata_2025-03.parquet | 1902607
+2025 | Curb Mobility | Credit card | 4 | 2025-03-18 10:23:23 | JFK Airport | Outside of NYC | 95.2 | 490.9 | 142.0 | 57.6 | 35.1 | 40.2 | yellow_tripdata_2025-03.parquet | 1796272
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-06 17:47:22 | Midtown Center | Jamaica Estates | 0.1 | 41.5 | 84.5 | 2.3 | 12.5 | 0.1 | yellow_tripdata_2025-03.parquet | 587900
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-06 10:27:27 | Coney Island | Woodlawn/Wakefield | 30.3 | 89.5 | 145.4 | 63.8 | 12.5 | 12.5 | yellow_tripdata_2025-03.parquet | 540510
+2025 | Curb Mobility | Credit card | 5 | 2025-03-20 08:42:36 | Upper West Side South | Steinway | 0.38 | 70.0 | 85.9 | 7.0 | 12.5 | 0.3 | yellow_tripdata_2025-03.parquet | 2004068
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-13 08:15:06 | Coney Island | Lincoln Square East | 12.2 | 51.5 | 121.6 | 43.1 | 12.5 | 6.0 | yellow_tripdata_2025-03.parquet | 1259334
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-14 13:26:30 | Park Slope | Hammels/Arverne | 3.2 | 60.5 | 104.0 | 26.1 | 12.5 | 1.8 | yellow_tripdata_2025-03.parquet | 1411556
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-06 15:54:07 | Downtown Brooklyn/MetroTech | Claremont/Bathgate | 0.1 | 48.5 | 79.4 | 2.1 | 12.5 | 0.1 | yellow_tripdata_2025-03.parquet | 570671
+2025 | Creative Mobile Technologies | Dispute | 1 | 2025-03-06 23:37:46 | JFK Airport | JFK Airport | 11.7 | 44.3 | 106.8 | 29.7 | 2.4 | 6.6 | yellow_tripdata_2025-03.parquet | 631342
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-16 16:50:44 | Crown Heights North | Outside of NYC | 14.8 | 37.5 | 139.0 | 62.7 | 12.5 | 6.4 | yellow_tripdata_2025-03.parquet | 1652685
+2025 | Curb Mobility | Credit card | 1 | 2025-03-17 09:05:33 | Penn Station/Madison Sq West | UN/Turtle Bay South | 2.59 | 66.7 | 90.3 | 14.3 | 13.9 | 1.7 | yellow_tripdata_2025-03.parquet | 1697876
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-05 16:58:22 | Seaport | Washington Heights South | 8.3 | 42.5 | 118.9 | 46.7 | 12.5 | 4.2 | yellow_tripdata_2025-03.parquet | 468694
+2025 | Curb Mobility | Credit card | 1 | 2025-03-28 14:53:35 | Murray Hill | Midtown East | 8.75 | 98.2 | 123.6 | 53.4 | 6.3 | 4.2 | yellow_tripdata_2025-03.parquet | 2865744
+2025 | Curb Mobility | Credit card | 5 | 2025-03-24 15:17:03 | JFK Airport | Outside of NYC | 26.53 | 189.0 | 137.7 | 68.9 | 35.1 | 11.6 | yellow_tripdata_2025-03.parquet | 2453808
+2025 | Curb Mobility | Credit card | 2 | 2025-03-24 16:31:12 | JFK Airport | East Harlem South | 18.4 | 70.0 | 122.5 | 54.3 | 41.9 | 9.0 | yellow_tripdata_2025-03.parquet | 2456532
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-05 07:57:10 | Flatbush/Ditmas Park | East Harlem South | 3.0 | 45.5 | 109.2 | 42.4 | 12.5 | 1.6 | yellow_tripdata_2025-03.parquet | 413295
+2025 | Curb Mobility | Credit card | 1 | 2025-03-17 15:13:11 | Times Sq/Theatre District | Sutton Place/Turtle Bay North | 6.85 | 85.6 | 111.3 | 44.7 | 10.2 | 3.7 | yellow_tripdata_2025-03.parquet | 1728284
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-20 10:01:03 | East Flatbush/Farragut | Lenox Hill East | 13.7 | 43.5 | 117.0 | 50.4 | 12.5 | 7.0 | yellow_tripdata_2025-03.parquet | 2005141
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-11 13:30:43 | Co-Op City | Bedford | 4.2 | 54.5 | 114.5 | 48.2 | 12.5 | 2.2 | yellow_tripdata_2025-03.parquet | 1064228
+2025 | Curb Mobility | Credit card | 2 | 2025-03-24 15:36:27 | JFK Airport | East Harlem South | 17.13 | 70.0 | 121.7 | 55.5 | 41.9 | 8.4 | yellow_tripdata_2025-03.parquet | 2456312
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-25 06:51:26 | Starrett City | Lincoln Square East | 13.4 | 49.5 | 120.4 | 54.5 | 12.5 | 6.7 | yellow_tripdata_2025-03.parquet | 2499035
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-26 14:36:59 | Financial District North | Saint Albans | 17.2 | 52.5 | 144.3 | 80.1 | 12.5 | 7.2 | yellow_tripdata_2025-03.parquet | 2643548
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-10 10:19:21 | East Harlem South | Flatlands | 18.5 | 70.5 | 129.3 | 66.1 | 12.5 | 8.6 | yellow_tripdata_2025-03.parquet | 957094
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-19 07:38:46 | East New York | Boerum Hill | 8.3 | 31.5 | 107.6 | 44.5 | 45.5 | 4.6 | yellow_tripdata_2025-03.parquet | 1882724
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-08 13:35:25 | Clinton East | Far Rockaway | 11.2 | 60.5 | 114.0 | 51.3 | 12.5 | 5.9 | yellow_tripdata_2025-03.parquet | 781961
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-01 13:53:38 | East New York | Clinton East | 14.0 | 53.5 | 102.0 | 40.2 | 12.5 | 8.2 | yellow_tripdata_2025-03.parquet | 42874
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-21 05:10:38 | Cambria Heights | Lincoln Square East | 20.2 | 65.5 | 112.5 | 50.9 | 12.5 | 10.8 | yellow_tripdata_2025-03.parquet | 2104698
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-31 05:57:05 | Coney Island | East Concourse/Concourse Village | 23.8 | 66.5 | 134.9 | 73.4 | 12.5 | 10.6 | yellow_tripdata_2025-03.parquet | 3140603
+2025 | Curb Mobility | Credit card | 3 | 2025-03-19 16:47:29 | Murray Hill | Newark Airport | 15.46 | 127.3 | 111.5 | 51.1 | 38.5 | 8.3 | yellow_tripdata_2025-03.parquet | 1929777
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-21 16:29:42 | Morningside Heights | East New York | 3.5 | 53.5 | 99.0 | 38.8 | 12.5 | 2.1 | yellow_tripdata_2025-03.parquet | 2156323
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-18 10:14:57 | Flatbush/Ditmas Park | Lenox Hill East | 11.3 | 41.5 | 106.6 | 47.6 | 12.5 | 6.4 | yellow_tripdata_2025-03.parquet | 1796367
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-08 11:40:34 | East New York | Highbridge | 7.8 | 58.5 | 103.4 | 44.4 | 12.5 | 4.5 | yellow_tripdata_2025-03.parquet | 770476
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-24 09:09:40 | Upper East Side North | Crown Heights South | 11.1 | 39.5 | 100.4 | 42.0 | 12.5 | 6.6 | yellow_tripdata_2025-03.parquet | 2421349
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-18 05:35:46 | Madison | East Harlem South | 36.1 | 65.5 | 120.1 | 61.9 | 12.5 | 18.0 | yellow_tripdata_2025-03.parquet | 1776310
+2025 | Curb Mobility | Flex Fare |  | 2025-03-02 19:45:09 | Manhattanville | East Harlem South | 2.26 | 18.12 | 73.0 | 15.1 | 15.9 | 1.9 | yellow_tripdata_2025-03.parquet | 3303946
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-10 16:24:31 | Lenox Hill East | Fort Greene | 8.1 | 33.5 | 105.5 | 47.7 | 12.5 | 4.6 | yellow_tripdata_2025-03.parquet | 988770
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-29 18:28:18 | Spuyten Duyvil/Kingsbridge | Hammels/Arverne | 21.3 | 76.5 | 112.6 | 55.7 | 12.5 | 11.3 | yellow_tripdata_2025-03.parquet | 3008216
+2025 | Curb Mobility | Credit card | 5 | 2025-03-12 09:29:31 | Clinton East | Battery Park City | 0.04 | 45.0 | 63.4 | 6.7 | 19.2 | 0.0 | yellow_tripdata_2025-03.parquet | 1152994
+2025 | Curb Mobility | Cash | 1 | 2025-03-19 22:46:16 | Lenox Hill East | Briarwood/Jamaica Hills | 2.28 | 14.9 | 69.4 | 13.0 | 12.5 | 2.0 | yellow_tripdata_2025-03.parquet | 1973631
+2025 | Curb Mobility | Credit card | 1 | 2025-03-11 17:01:39 | LaGuardia Airport | Upper East Side North | 8.77 | 76.5 | 90.9 | 34.5 | 21.3 | 5.8 | yellow_tripdata_2025-03.parquet | 1089304
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-13 07:44:32 | Long Island City/Hunters Point | East New York | 8.4 | 39.5 | 98.7 | 42.7 | 12.5 | 5.1 | yellow_tripdata_2025-03.parquet | 1253800
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-08 21:16:09 | Cypress Hills | Lincoln Square West | 12.6 | 68.5 | 98.8 | 42.9 | 12.5 | 7.6 | yellow_tripdata_2025-03.parquet | 835876
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-27 06:55:42 | Co-Op City | Prospect Heights | 7.2 | 56.5 | 116.3 | 60.8 | 12.5 | 3.7 | yellow_tripdata_2025-03.parquet | 2711118
+
+== F4_estimates
+year | operators | trips | missing | estimated | median_estimate_min | median_known_min | median_estimate_mph | median_known_mph | above_65_mph
+2022 | other operators | 3607180 | 11481 | 5783 | 21.0 | 11.8 | 9.82 | 10.37 | 4
+2025 | Helix | 21481 | 21481 | 21376 | 10.7 |  | 9.92 |  | 9
+2025 | other operators | 4052468 | 3196 | 1475 | 14.8 | 12.6 | 10.0 | 9.79 | 2
+
+##### Run 1, src/discussion.py: exit code 0, 31.3 s
+
+== G2_risk_by_level
+position | known | combinations | below_5 | below_5_pct | trips | trips_below_5 | trips_below_5_pct | unique_trips | unique_trips_pct
+1 | two zones, second | 46617032 | 46617032 | 100.0 | 46671555 | 46671555 | 100.0 | 46562740 | 99.77
+2 | two zones, minute | 43940109 | 43922584 | 99.96 | 46671555 | 46575092 | 99.79 | 41574833 | 89.08
+3 | pickup zone only, minute | 17082836 | 14362680 | 84.08 | 46671555 | 27779756 | 59.52 | 6502008 | 13.93
+4 | two zones, date and hour | 16763149 | 14254918 | 85.04 | 46671555 | 22907897 | 49.08 | 8922780 | 19.12
+5 | two zones, hour of the day | 2126221 | 1161648 | 54.63 | 46671555 | 2123341 | 4.55 | 600418 | 1.29
+6 | two zones, time slot and weekend | 1124599 | 535360 | 47.6 | 46671555 | 1018417 | 2.18 | 258408 | 0.55
+7 | two boroughs, date and hour | 90358 | 23464 | 25.97 | 46671555 | 45396 | 0.1 | 11168 | 0.02
+8 | two boroughs, hour of the day | 4105 | 640 | 15.59 | 46671555 | 1314 | 0.0 | 275 | 0.0
+
+== G2_risk_by_source
+category | year | combinations | below_5 | below_5_pct | trips | trips_below_5 | trips_below_5_pct | unique_trips | unique_trips_pct
+Yellow | 2022 | 1311378 | 1108399 | 84.52 | 3607180 | 1829425 | 50.72 | 670062 | 18.58
+Yellow | 2025 | 1534185 | 1311844 | 85.51 | 4073949 | 2061646 | 50.61 | 852921 | 20.94
+HVFHV | 2022 | 6768580 | 5782535 | 85.43 | 18453548 | 9277872 | 50.28 | 3623257 | 19.63
+HVFHV | 2025 | 7149006 | 6052140 | 84.66 | 20536878 | 9738954 | 47.42 | 3776540 | 18.39
+
+== G3_public_table
+category | year | rows | trips | trips_kept_pct | smallest_group
+Yellow | 2022 | 42746 | 3515065 | 97.45 | 5
+Yellow | 2025 | 55518 | 3888464 | 95.45 | 5
+HVFHV | 2022 | 237600 | 18084727 | 98.0 | 5
+HVFHV | 2025 | 253375 | 20164882 | 98.19 | 5
+
+Public table: 1.9 MiB
+
+== G4_sampling
+indicator | all_trips | sample_25_pct | gap_pct
+trips | 46671555.0 | 11667891.0 | -75.0
+hvfhv_share_2025 | 83.447 | 83.447 | 0.0
+yellow_manhattan_mph_2025 | 9.098 | 9.101 | 0.03
+yellow_usd_per_mile_2025 | 9.92 | 9.918 | -0.013
+yellow_airport_pct_2025 | 8.145 | 8.158 | 0.158
+zone_pair_date_hour_combinations | 16763149.0 | 7191707.0 | -57.098
+combinations_below_5_pct | 85.037 | 96.215 | 13.145
+
+##### Run 2, src/download.py: exit code 0, 1.0 s
+OK trip-data/yellow_tripdata_2022-03.parquet: 3,627,882 rows, 19 columns, 53.1 MiB
+OK trip-data/yellow_tripdata_2025-03.parquet: 4,145,257 rows, 20 columns, 66.7 MiB
+OK trip-data/fhvhv_tripdata_2022-03.parquet: 18,453,548 rows, 24 columns, 449.4 MiB
+OK trip-data/fhvhv_tripdata_2025-03.parquet: 20,536,879 rows, 25 columns, 478.5 MiB
+OK misc/taxi_zone_lookup.csv: 265 rows, 4 columns, 0.0 MiB
+
+##### Run 2, tests/test_rules.py: exit code 0, 0.4 s
+19 cases passed, 14 rules covered
+
+##### Run 2, tests/test_quality.py: exit code 0, 0.4 s
+8 rows, 15 quality counts as expected
+
+##### Run 2, tests/test_ai.py: exit code 0, 3.3 s
+Test set hidden, simple estimates, model and metrics as expected
+
+##### Run 2, tests/test_discussion.py: exit code 0, 0.4 s
+Re-identification counts: 2 cases passed
+
+##### Run 2, src/audit.py: exit code 0, 51.0 s
+
+== B1_schemas
+category | column | name_2022 | name_2025 | type_2022 | type_2025 | status
+Yellow | cbd_congestion_fee |  | cbd_congestion_fee |  | DOUBLE | added or removed
+Yellow | airport_fee | airport_fee | Airport_fee | DOUBLE | DOUBLE | case changed
+Yellow | congestion_surcharge | congestion_surcharge | congestion_surcharge | DOUBLE | DOUBLE | same
+Yellow | extra | extra | extra | DOUBLE | DOUBLE | same
+Yellow | fare_amount | fare_amount | fare_amount | DOUBLE | DOUBLE | same
+Yellow | improvement_surcharge | improvement_surcharge | improvement_surcharge | DOUBLE | DOUBLE | same
+Yellow | mta_tax | mta_tax | mta_tax | DOUBLE | DOUBLE | same
+Yellow | payment_type | payment_type | payment_type | BIGINT | BIGINT | same
+Yellow | store_and_fwd_flag | store_and_fwd_flag | store_and_fwd_flag | VARCHAR | VARCHAR | same
+Yellow | tip_amount | tip_amount | tip_amount | DOUBLE | DOUBLE | same
+Yellow | tolls_amount | tolls_amount | tolls_amount | DOUBLE | DOUBLE | same
+Yellow | total_amount | total_amount | total_amount | DOUBLE | DOUBLE | same
+Yellow | tpep_dropoff_datetime | tpep_dropoff_datetime | tpep_dropoff_datetime | TIMESTAMP | TIMESTAMP | same
+Yellow | tpep_pickup_datetime | tpep_pickup_datetime | tpep_pickup_datetime | TIMESTAMP | TIMESTAMP | same
+Yellow | trip_distance | trip_distance | trip_distance | DOUBLE | DOUBLE | same
+Yellow | dolocationid | DOLocationID | DOLocationID | BIGINT | INTEGER | type changed
+Yellow | passenger_count | passenger_count | passenger_count | DOUBLE | BIGINT | type changed
+Yellow | pulocationid | PULocationID | PULocationID | BIGINT | INTEGER | type changed
+Yellow | ratecodeid | RatecodeID | RatecodeID | DOUBLE | BIGINT | type changed
+Yellow | vendorid | VendorID | VendorID | BIGINT | INTEGER | type changed
+HVFHV | cbd_congestion_fee |  | cbd_congestion_fee |  | DOUBLE | added or removed
+HVFHV | access_a_ride_flag | access_a_ride_flag | access_a_ride_flag | VARCHAR | VARCHAR | same
+HVFHV | airport_fee | airport_fee | airport_fee | DOUBLE | DOUBLE | same
+HVFHV | base_passenger_fare | base_passenger_fare | base_passenger_fare | DOUBLE | DOUBLE | same
+HVFHV | bcf | bcf | bcf | DOUBLE | DOUBLE | same
+HVFHV | congestion_surcharge | congestion_surcharge | congestion_surcharge | DOUBLE | DOUBLE | same
+HVFHV | dispatching_base_num | dispatching_base_num | dispatching_base_num | VARCHAR | VARCHAR | same
+HVFHV | driver_pay | driver_pay | driver_pay | DOUBLE | DOUBLE | same
+HVFHV | dropoff_datetime | dropoff_datetime | dropoff_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | hvfhs_license_num | hvfhs_license_num | hvfhs_license_num | VARCHAR | VARCHAR | same
+HVFHV | on_scene_datetime | on_scene_datetime | on_scene_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | originating_base_num | originating_base_num | originating_base_num | VARCHAR | VARCHAR | same
+HVFHV | pickup_datetime | pickup_datetime | pickup_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | request_datetime | request_datetime | request_datetime | TIMESTAMP | TIMESTAMP | same
+HVFHV | sales_tax | sales_tax | sales_tax | DOUBLE | DOUBLE | same
+HVFHV | shared_match_flag | shared_match_flag | shared_match_flag | VARCHAR | VARCHAR | same
+HVFHV | shared_request_flag | shared_request_flag | shared_request_flag | VARCHAR | VARCHAR | same
+HVFHV | tips | tips | tips | DOUBLE | DOUBLE | same
+HVFHV | tolls | tolls | tolls | DOUBLE | DOUBLE | same
+HVFHV | trip_miles | trip_miles | trip_miles | DOUBLE | DOUBLE | same
+HVFHV | trip_time | trip_time | trip_time | BIGINT | BIGINT | same
+HVFHV | wav_match_flag | wav_match_flag | wav_match_flag | VARCHAR | VARCHAR | same
+HVFHV | wav_request_flag | wav_request_flag | wav_request_flag | VARCHAR | VARCHAR | same
+HVFHV | dolocationid | DOLocationID | DOLocationID | BIGINT | INTEGER | type changed
+HVFHV | pulocationid | PULocationID | PULocationID | BIGINT | INTEGER | type changed
+
+== B2_missing
+category | column | missing_2022 | pct_2022 | missing_2025 | pct_2025
+Yellow | airport_fee | 117814 | 3.25 | 916663 | 22.11
+Yellow | congestion_surcharge | 117814 | 3.25 | 916663 | 22.11
+Yellow | passenger_count | 117814 | 3.25 | 916663 | 22.11
+Yellow | ratecodeid | 117814 | 3.25 | 916663 | 22.11
+Yellow | store_and_fwd_flag | 117814 | 3.25 | 916663 | 22.11
+Yellow | cbd_congestion_fee |  |  | 0 | 0.0
+Yellow | dolocationid | 0 | 0.0 | 0 | 0.0
+Yellow | extra | 0 | 0.0 | 0 | 0.0
+Yellow | fare_amount | 0 | 0.0 | 0 | 0.0
+Yellow | improvement_surcharge | 0 | 0.0 | 0 | 0.0
+Yellow | mta_tax | 0 | 0.0 | 0 | 0.0
+Yellow | payment_type | 0 | 0.0 | 0 | 0.0
+Yellow | pulocationid | 0 | 0.0 | 0 | 0.0
+Yellow | tip_amount | 0 | 0.0 | 0 | 0.0
+Yellow | tolls_amount | 0 | 0.0 | 0 | 0.0
+Yellow | total_amount | 0 | 0.0 | 0 | 0.0
+Yellow | tpep_dropoff_datetime | 0 | 0.0 | 0 | 0.0
+Yellow | tpep_pickup_datetime | 0 | 0.0 | 0 | 0.0
+Yellow | trip_distance | 0 | 0.0 | 0 | 0.0
+Yellow | vendorid | 0 | 0.0 | 0 | 0.0
+HVFHV | originating_base_num | 5311859 | 28.79 | 5973083 | 29.08
+HVFHV | on_scene_datetime | 5311794 | 28.78 | 928830 | 4.52
+HVFHV | access_a_ride_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | airport_fee | 0 | 0.0 | 0 | 0.0
+HVFHV | base_passenger_fare | 0 | 0.0 | 0 | 0.0
+HVFHV | bcf | 0 | 0.0 | 0 | 0.0
+HVFHV | cbd_congestion_fee |  |  | 0 | 0.0
+HVFHV | congestion_surcharge | 0 | 0.0 | 0 | 0.0
+HVFHV | dispatching_base_num | 0 | 0.0 | 0 | 0.0
+HVFHV | dolocationid | 0 | 0.0 | 0 | 0.0
+HVFHV | driver_pay | 0 | 0.0 | 0 | 0.0
+HVFHV | dropoff_datetime | 0 | 0.0 | 0 | 0.0
+HVFHV | hvfhs_license_num | 0 | 0.0 | 0 | 0.0
+HVFHV | pickup_datetime | 0 | 0.0 | 0 | 0.0
+HVFHV | pulocationid | 0 | 0.0 | 0 | 0.0
+HVFHV | request_datetime | 0 | 0.0 | 0 | 0.0
+HVFHV | sales_tax | 0 | 0.0 | 0 | 0.0
+HVFHV | shared_match_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | shared_request_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | tips | 0 | 0.0 | 0 | 0.0
+HVFHV | tolls | 0 | 0.0 | 0 | 0.0
+HVFHV | trip_miles | 0 | 0.0 | 0 | 0.0
+HVFHV | trip_time | 0 | 0.0 | 0 | 0.0
+HVFHV | wav_match_flag | 0 | 0.0 | 0 | 0.0
+HVFHV | wav_request_flag | 0 | 0.0 | 0 | 0.0
+
+== B2_yellow_hidden_missing
+year | rows | payment_type_0 | passenger_count_null | of_which_payment_type_0 | passenger_count_0 | ratecode_99
+2022 | 3627882 | 117814 | 117814 | 117814 | 74319 | 12878
+2025 | 4145257 | 916663 | 916663 | 916663 | 22715 | 43988
+
+== B2_hvfhv_hidden_missing
+year | license | rows | access_a_ride_blank | on_scene_null | originating_base_null
+2022 | HV0003 | 13136268 | 13136268 | 0 | 65
+2022 | HV0005 | 5317280 | 0 | 5311794 | 5311794
+2025 | HV0003 | 14547181 | 0 | 0 | 0
+2025 | HV0005 | 5989698 | 0 | 928830 | 5973083
+
+== B1_payment_codes
+payment_type | rows_2022 | rows_2025 | pct_2022 | pct_2025
+0 | 117814 | 916663 | 3.25 | 22.11
+1 | 2784966 | 2704166 | 76.77 | 65.24
+2 | 693883 | 405847 | 19.13 | 9.79
+3 | 15596 | 26924 | 0.43 | 0.65
+4 | 15622 | 91657 | 0.43 | 2.21
+5 | 1 | 0 | 0.0 | 0.0
+
+== B1_yellow_total_consistency
+year | vendor | kind | rows | pct_total_equals_sum | most_common_gap_usd
+2022 | 1 | flex fare | 25673 | 2.63 | 2.5
+2022 | 1 | metered | 1040869 | 5.17 | -2.5
+2022 | 2 | flex fare | 84036 | 6.9 | 2.5
+2022 | 2 | metered | 2469199 | 99.98 | 1.95
+2022 | 5 | flex fare | 12 | 41.67 | 2.5
+2022 | 6 | flex fare | 8093 | 99.58 | 0.75
+2025 | 1 | flex fare | 132175 | 22.02 | 2.5
+2025 | 1 | metered | 702219 | 8.78 | -3.25
+2025 | 2 | flex fare | 784154 | 20.1 | 2.5
+2025 | 2 | metered | 2504894 | 99.84 | 2.5
+2025 | 6 | flex fare | 334 | 0.0 | 12.3
+2025 | 7 | metered | 21481 | 55.49 | 1.0
+
+== B3_duplicates
+category | year | rows | groups | extra_rows | extra_pct | reversal_groups | identical_amount_groups
+Yellow | 2022 | 3627882 | 17505 | 17505 | 0.483 | 17495 | 4
+Yellow | 2025 | 4145257 | 61163 | 61163 | 1.475 | 61148 | 4
+HVFHV | 2022 | 18453548 | 23 | 23 | 0.0 | 0 | 1
+HVFHV | 2025 | 20536879 | 34 | 34 | 0.0 | 0 | 1
+
+== B3_cross_source
+year | yellow_trips | tested | matched_within_5s | per_10000
+2022 | metered (1/8 sample, chance level) | 438745 | 150 | 3.42
+2022 | payment_type 0 | 117814 | 22 | 1.87
+2025 | metered (1/8 sample, chance level) | 404419 | 128 | 3.17
+2025 | payment_type 0 | 916663 | 352 | 3.84
+   [b3_duplicates: 16.9 s]
+
+== B4_anomalies
+reason | yellow_2022 | yellow_2025 | hvfhv_2022 | hvfhv_2025 | pct_yellow_2022 | pct_yellow_2025 | pct_hvfhv_2022 | pct_hvfhv_2025
+fare_negative_amount_positive | 3 | 140444 | 18927 | 291 | 0.0001 | 3.3881 | 0.1026 | 0.0014
+distance_zero_fare_positive | 37958 | 86204 | 2809 | 2183 | 1.0463 | 2.0796 | 0.0152 | 0.0106
+amount_negative | 20025 | 68688 | 468 | 91 | 0.552 | 1.657 | 0.0025 | 0.0004
+duration_zero | 1404 | 22199 | 0 | 4 | 0.0387 | 0.5355 | 0.0 | 0.0
+duration_over_6h | 3881 | 1373 | 154 | 19 | 0.107 | 0.0331 | 0.0008 | 0.0001
+speed_over_80mph | 4471 | 1050 | 33 | 13 | 0.1232 | 0.0253 | 0.0002 | 0.0001
+duration_negative | 1783 | 81 | 0 | 0 | 0.0491 | 0.002 | 0.0 | 0.0
+pickup_outside_file_month | 89 | 33 | 0 | 0 | 0.0025 | 0.0008 | 0.0 | 0.0
+any_reason | 68392 | 319277 | 22371 | 2595 | 1.8852 | 7.7022 | 0.1212 | 0.0126
+
+== B4_speed_sensitivity
+category | year | over_65mph | over_80mph | over_100mph | median_mph | p99_mph | p999_mph
+Yellow | 2022 | 4829 | 4471 | 4263 | 10.3 | 36.9 | 198.9
+Yellow | 2025 | 1173 | 1050 | 961 | 9.7 | 34.2 | 45.9
+HVFHV | 2022 | 121 | 33 | 7 | 11.8 | 38.3 | 47.8
+HVFHV | 2025 | 59 | 13 | 9 | 11.6 | 37.8 | 47.3
+
+== B4_long_trips
+category | year | over_100_miles | with_plausible_speed | max_miles
+Yellow | 2022 | 117 | 21 | 286259.84
+Yellow | 2025 | 214 | 29 | 320136.29
+HVFHV | 2022 | 1691 | 1690 | 628.7
+HVFHV | 2025 | 1531 | 1531 | 403.24
+
+== B4_by_operator
+category | year | operator | rows | duration_zero | duration_negative | pct_not_positive
+Yellow | 2022 | 1 | 1066542 | 1146 | 3 | 0.108
+Yellow | 2022 | 2 | 2553235 | 210 | 0 | 0.008
+Yellow | 2022 | 5 | 12 | 0 | 0 | 0.0
+Yellow | 2022 | 6 | 8093 | 48 | 1780 | 22.587
+Yellow | 2025 | 1 | 834394 | 622 | 8 | 0.076
+Yellow | 2025 | 2 | 3289048 | 93 | 0 | 0.003
+Yellow | 2025 | 6 | 334 | 3 | 73 | 22.754
+Yellow | 2025 | 7 | 21481 | 21481 | 0 | 100.0
+HVFHV | 2022 | HV0003 | 13136268 | 0 | 0 | 0.0
+HVFHV | 2022 | HV0005 | 5317280 | 0 | 0 | 0.0
+HVFHV | 2025 | HV0003 | 14547181 | 4 | 0 | 0.0
+HVFHV | 2025 | HV0005 | 5989698 | 0 | 0 | 0.0
+   [b4_anomalies: 8.9 s]
+
+== B5_zones
+category | year | rows | pickup_264 | pickup_265 | dropoff_264 | dropoff_265 | either_unknown | pct_unknown | absent_from_table
+Yellow | 2022 | 3627882 | 37270 | 9886 | 28799 | 10995 | 65685 | 1.811 | 0
+Yellow | 2025 | 4145257 | 7687 | 1548 | 9987 | 14203 | 28415 | 0.685 | 0
+HVFHV | 2022 | 18453548 | 1 | 981 | 0 | 712676 | 713290 | 3.865 | 0
+HVFHV | 2025 | 20536879 | 0 | 805 | 0 | 907738 | 908216 | 4.422 | 0
+   [b5_zones: 0.7 s]
+
+== B6_format
+category | year | column | physical_type | logical_type
+Yellow | 2022 | tpep_dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+Yellow | 2022 | tpep_pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+Yellow | 2025 | tpep_dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+Yellow | 2025 | tpep_pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | on_scene_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2022 | request_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | dropoff_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | on_scene_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | pickup_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+HVFHV | 2025 | request_datetime | INT64 | TimestampType(isAdjustedToUTC=0, unit=TimeUnit(MILLIS=<null>, MICROS=MicroSeconds(), NANOS=<null>))
+
+== B6_clock_change
+category | year | pickups_in_missing_hour | trips_across_change | avg_min_across | avg_min_across_trip_time | avg_min_same_hour_next_week | trip_time_differs | of_which_one_hour
+Yellow | 2022 | 0 | 780 | 76.8 |  | 17.2 | 0 | 0
+Yellow | 2025 | 0 | 1385 | 76.1 |  | 17.3 | 0 | 0
+HVFHV | 2022 | 103 | 7163 | 80.9 | 20.9 | 22.2 | 8268 | 7166
+HVFHV | 2025 | 85 | 8491 | 83.0 | 23.0 | 24.0 | 10179 | 8491
+   [b6_timestamps: 0.9 s]
+
+== B6_missing_hour_requests
+year | request_hour | trips
+2022 | 1 | 102
+2022 | 3 | 1
+2025 | 1 | 85
+   [b6_missing_hour: 0.2 s]
+
+== B8_impact
+question | problem | metric | scope | raw | fixed | bias_pct
+Q1 | duplicates (reversals) | trips per day | Yellow 2025 | 133717.97 | 131744.97 | 1.5
+Q1 | duplicates (reversals) | trips per day | Yellow 2022 | 117028.45 | 116463.77 | 0.5
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | Yellow 2025 | 4279.2 | 5349.0 | -20.0
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | Yellow 2022 | 2688.25 | 3584.33 | -25.0
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | HVFHV 2025 | 19986.0 | 24961.25 | -19.9
+Q2 | clock change | mean pickups on a Sunday between 02:00 and 03:00 | HVFHV 2022 | 19354.5 | 25771.67 | -24.9
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | Yellow 2025 | 100.0 | 99.31 | 0.7
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | Yellow 2022 | 100.0 | 98.19 | 1.8
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | HVFHV 2025 | 100.0 | 95.58 | 4.6
+Q3 | dropoff outside NYC or unknown | % of trips with a usable origin and destination | HVFHV 2022 | 100.0 | 96.13 | 4.0
+Q4 | clock change | mean duration of trips across 02:00 (min) | Yellow 2025 | 76.13 | 16.13 | 371.9
+Q4 | clock change | mean duration of trips across 02:00 (min) | Yellow 2022 | 76.82 | 16.82 | 356.8
+Q4 | clock change | mean duration of trips across 02:00 (min) | HVFHV 2025 | 83.01 | 23.01 | 260.8
+Q4 | clock change | mean duration of trips across 02:00 (min) | HVFHV 2022 | 80.89 | 20.89 | 287.3
+Q4 | zero, negative or > 6 h durations | mean duration (min) | Yellow 2025 | 15.99 | 15.65 | 2.2
+Q4 | zero, negative or > 6 h durations | mean duration (min) | Yellow 2022 | 16.29 | 14.89 | 9.4
+Q4 | zero, negative or > 6 h durations | mean duration (min) | HVFHV 2025 | 19.23 | 19.23 | 0.0
+Q4 | zero, negative or > 6 h durations | mean duration (min) | HVFHV 2022 | 18.91 | 18.9 | 0.0
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | Yellow 2025 | 17.8 | 23.41 | -24.0
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | Yellow 2022 | 13.94 | 17.94 | -22.3
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | HVFHV 2025 | 27.61 | 33.42 | -17.4
+Q5 | fare field has a different meaning | mean charged amount (USD, raw = fare field) | HVFHV 2022 | 22.46 | 27.5 | -18.4
+Q5 | impossible distances | mean distance (miles) | Yellow 2025 | 6.58 | 3.26 | 102.0
+Q5 | impossible distances | mean distance (miles) | Yellow 2022 | 5.76 | 3.34 | 72.5
+Q5 | impossible distances | mean distance (miles) | HVFHV 2025 | 5.03 | 5.03 | 0.0
+Q5 | impossible distances | mean distance (miles) | HVFHV 2022 | 4.92 | 4.92 | 0.0
+Q5 | negative rows (reversals) | mean charged amount (USD) | Yellow 2025 | 23.41 | 24.28 | -3.6
+Q5 | negative rows (reversals) | mean charged amount (USD) | Yellow 2022 | 17.94 | 18.14 | -1.1
+Q6 | airport_fee missing or 0 | % of trips picked up at JFK or LGA (raw = airport_fee > 0) | Yellow 2025 | 6.27 | 6.52 | -3.9
+Q6 | airport_fee missing or 0 | % of trips picked up at JFK or LGA (raw = airport_fee > 0) | Yellow 2022 | 6.85 | 6.97 | -1.7
+   [b8_impact: 7.5 s]
+
+Audit finished in 46 s
+
+##### Run 2, src/transform.py: exit code 0, 79.8 s
+Model written in 68 s
+
+== C4_rule_effects
+rule | action | description | yellow_2022 | yellow_2025 | hvfhv_2022 | hvfhv_2025
+R1 | removed | Reversal row: negative total, a positive row has the same operator, pickup and origin | 19949 | 68668 | 0 | 0
+R2 | removed | Cancelled row replaced by another positive row of the same trip | 587 | 2587 | 0 | 0
+R3 | removed | Same key and same total as an earlier row | 2 | 2 | 0 | 1
+R4 | quarantined | Negative Yellow total without any positive row | 76 | 18 | 0 | 0
+R5 | quarantined | Pickup outside the month of the file | 88 | 33 | 0 | 0
+R6 | corrected | Trip across the clock change: Yellow duration minus 1 h, HVFHV uses trip_time | 877 | 1408 | 7166 | 8492
+R7 | corrected | HVFHV pickup in the hour that does not exist: moved back 1 h | 0 | 0 | 103 | 85
+R8 | set to null | Duration <= 0 or > 6 h | 7050 | 23643 | 154 | 22
+R9 | set to null | Distance equal to 0 | 38653 | 98577 | 3303 | 2185
+R10 | set to null | Speed > 80 mph (distance and duration), or > 100 miles without a valid duration (distance) | 4432 | 1043 | 87 | 21
+R11 | set to null | Amount of a cancelled trip that has no replacement row | 16571 | 57876 | 0 | 0
+R12 | set to null | Amount excluding tips <= 0 | 740 | 604 | 19036 | 59768
+R13 | set to null | Negative fare field | 3 | 140446 | 19395 | 382
+R14 | set to null | Yellow tip not paid by card, so not recorded reliably | 822302 | 1369839 | 0 | 0
+
+== C4_row_balance
+category | year | rows_in | removed | quarantined | rows_out
+Yellow | 2022 | 3627882 | 20538 | 164 | 3607180
+Yellow | 2025 | 4145257 | 71257 | 51 | 4073949
+HVFHV | 2022 | 18453548 | 0 | 0 | 18453548
+HVFHV | 2025 | 20536879 | 1 | 0 | 20536878
+
+== C6_geo_confidence
+category | year | geo_confidence | trips | pct
+Yellow | 2022 | high | 3542167 | 98.198
+Yellow | 2022 | low | 46068 | 1.277
+Yellow | 2022 | medium | 18945 | 0.525
+Yellow | 2025 | high | 4046457 | 99.325
+Yellow | 2025 | low | 13814 | 0.339
+Yellow | 2025 | medium | 13678 | 0.336
+HVFHV | 2022 | high | 17740258 | 96.135
+HVFHV | 2022 | low | 1 | 0.0
+HVFHV | 2022 | medium | 713289 | 3.865
+HVFHV | 2025 | high | 19628662 | 95.578
+HVFHV | 2025 | medium | 908216 | 4.422
+
+11 checks passed
+Transformation finished in 79 s
+
+##### Run 2, src/quality.py: exit code 0, 22.0 s
+
+== E4_quality
+metric | category | year | before_pct | after_pct | rows_before | failing_before | rows_after | failing_after
+completeness | Yellow | 2022 | 100.0 | 98.249 | 3627882 | 0 | 3607180 | 63156
+completeness | Yellow | 2025 | 100.0 | 95.671 | 4145257 | 0 | 4073949 | 176342
+completeness | HVFHV | 2022 | 100.0 | 99.881 | 18453548 | 0 | 18453548 | 22025
+completeness | HVFHV | 2025 | 100.0 | 99.698 | 20536879 | 0 | 20536878 | 61987
+uniqueness | Yellow | 2022 | 99.517 | 100.0 | 3627882 | 17505 | 3607180 | 8
+uniqueness | Yellow | 2025 | 98.525 | 100.0 | 4145257 | 61163 | 4073949 | 13
+uniqueness | HVFHV | 2022 | 100.0 | 100.0 | 18453548 | 23 | 18453548 | 23
+uniqueness | HVFHV | 2025 | 100.0 | 100.0 | 20536879 | 34 | 20536878 | 33
+validity | Yellow | 2022 | 98.073 | 100.0 | 3627882 | 69903 | 3607180 | 0
+validity | Yellow | 2025 | 95.344 | 100.0 | 4145257 | 193009 | 4073949 | 0
+validity | HVFHV | 2022 | 99.88 | 100.0 | 18453548 | 22128 | 18453548 | 0
+validity | HVFHV | 2025 | 99.698 | 100.0 | 20536879 | 62072 | 20536878 | 0
+price_coherence | Yellow | 2022 | 99.358 | 99.93 | 3627882 | 23286 | 3589866 | 2516
+price_coherence | Yellow | 2025 | 94.571 | 99.608 | 4145257 | 225062 | 3875026 | 15203
+price_coherence | HVFHV | 2022 | 99.886 | 100.0 | 18453548 | 20981 | 18432567 | 0
+price_coherence | HVFHV | 2025 | 99.708 | 100.0 | 20536879 | 59948 | 20476930 | 0
+referential_integrity | Yellow | 2022 | 100.0 | 100.0 | 3627882 | 0 | 3607180 | 0
+referential_integrity | Yellow | 2025 | 100.0 | 100.0 | 4145257 | 0 | 4073949 | 0
+referential_integrity | HVFHV | 2022 | 100.0 | 100.0 | 18453548 | 0 | 18453548 | 0
+referential_integrity | HVFHV | 2025 | 100.0 | 100.0 | 20536879 | 0 | 20536878 | 0
+usable_rows | Yellow | 2022 | 98.073 | 98.249 | 3627882 | 69903 | 3607180 | 63156
+usable_rows | Yellow | 2025 | 95.344 | 95.671 | 4145257 | 193009 | 4073949 | 176342
+usable_rows | HVFHV | 2022 | 99.88 | 99.881 | 18453548 | 22128 | 18453548 | 22025
+usable_rows | HVFHV | 2025 | 99.698 | 99.698 | 20536879 | 62072 | 20536878 | 61987
+
+== E3_rows_by_action
+category | year | rows_in | removed | quarantined | corrected | value_set_to_null | tip_set_to_null | unchanged | rows_out
+Yellow | 2022 | 3627882 | 20538 | 164 | 877 | 63158 | 822302 | 2757291 | 3607180
+Yellow | 2025 | 4145257 | 71257 | 51 | 1408 | 304793 | 1369839 | 2661970 | 4073949
+HVFHV | 2022 | 18453548 | 0 | 0 | 103 | 23956 | 0 | 18429489 | 18453548
+HVFHV | 2025 | 20536879 | 1 | 0 | 85 | 62164 | 0 | 20474629 | 20536878
+
+##### Run 2, src/questions.py: exit code 0, 8.5 s
+
+== E5_Q1_market_share
+category | year | mean_trips_per_day | share_pct | change_pct
+Yellow | 2022 | 115950 | 16.23 | 
+Yellow | 2025 | 131830 | 16.6 | 13.7
+HVFHV | 2022 | 598552 | 83.77 | 
+HVFHV | 2025 | 662136 | 83.4 | 10.62
+
+== E5_Q1_yellow_by_booking
+year | booking | trips_per_day | share_pct | median_miles | usd_per_mile_1_to_2_miles | mph_manhattan | airport_pct
+2022 | Flex Fare | 3798 | 3.26 | 2.97 | 8.43 | 10.59 | 6.68
+2022 | metered | 112563 | 96.74 | 1.83 | 8.24 | 9.69 | 9.22
+2025 | Flex Fare | 29569 | 22.5 | 2.45 | 10.94 | 10.06 | 1.16
+2025 | metered | 101848 | 77.5 | 1.7 | 11.59 | 8.88 | 10.2
+
+== E5_Q2_hourly_demand
+category | year | day_type | pickup_hour | mean_trips | rank
+Yellow | 2022 | weekday | 0 | 2163 | 18
+Yellow | 2022 | weekday | 1 | 1096 | 20
+Yellow | 2022 | weekday | 2 | 592 | 22
+Yellow | 2022 | weekday | 3 | 348 | 23
+Yellow | 2022 | weekday | 4 | 330 | 24
+Yellow | 2022 | weekday | 5 | 710 | 21
+Yellow | 2022 | weekday | 6 | 2112 | 19
+Yellow | 2022 | weekday | 7 | 4286 | 17
+Yellow | 2022 | weekday | 8 | 5580 | 15
+Yellow | 2022 | weekday | 9 | 5660 | 14
+Yellow | 2022 | weekday | 10 | 5735 | 13
+Yellow | 2022 | weekday | 11 | 5949 | 11
+Yellow | 2022 | weekday | 12 | 6325 | 10
+Yellow | 2022 | weekday | 13 | 6474 | 8
+Yellow | 2022 | weekday | 14 | 7143 | 6
+Yellow | 2022 | weekday | 15 | 7422 | 5
+Yellow | 2022 | weekday | 16 | 7475 | 4
+Yellow | 2022 | weekday | 17 | 8342 | 2
+Yellow | 2022 | weekday | 18 | 9000 | 1
+Yellow | 2022 | weekday | 19 | 8006 | 3
+Yellow | 2022 | weekday | 20 | 6751 | 7
+Yellow | 2022 | weekday | 21 | 6407 | 9
+Yellow | 2022 | weekday | 22 | 5827 | 12
+Yellow | 2022 | weekday | 23 | 4487 | 16
+Yellow | 2022 | weekend | 0 | 5400 | 12
+Yellow | 2022 | weekend | 1 | 4458 | 15
+Yellow | 2022 | weekend | 2 | 3495 | 17
+Yellow | 2022 | weekend | 3 | 2553 | 19
+Yellow | 2022 | weekend | 4 | 1410 | 21
+Yellow | 2022 | weekend | 5 | 651 | 24
+Yellow | 2022 | weekend | 6 | 948 | 23
+Yellow | 2022 | weekend | 7 | 1345 | 22
+Yellow | 2022 | weekend | 8 | 2093 | 20
+Yellow | 2022 | weekend | 9 | 3352 | 18
+Yellow | 2022 | weekend | 10 | 4673 | 14
+Yellow | 2022 | weekend | 11 | 5646 | 10
+Yellow | 2022 | weekend | 12 | 6356 | 8
+Yellow | 2022 | weekend | 13 | 6605 | 7
+Yellow | 2022 | weekend | 14 | 6741 | 5
+Yellow | 2022 | weekend | 15 | 6884 | 4
+Yellow | 2022 | weekend | 16 | 7075 | 3
+Yellow | 2022 | weekend | 17 | 7253 | 1
+Yellow | 2022 | weekend | 18 | 7250 | 2
+Yellow | 2022 | weekend | 19 | 6654 | 6
+Yellow | 2022 | weekend | 20 | 5723 | 9
+Yellow | 2022 | weekend | 21 | 5439 | 11
+Yellow | 2022 | weekend | 22 | 5075 | 13
+Yellow | 2022 | weekend | 23 | 4382 | 16
+Yellow | 2025 | weekday | 0 | 2178 | 19
+Yellow | 2025 | weekday | 1 | 1031 | 20
+Yellow | 2025 | weekday | 2 | 542 | 22
+Yellow | 2025 | weekday | 3 | 387 | 24
+Yellow | 2025 | weekday | 4 | 526 | 23
+Yellow | 2025 | weekday | 5 | 1003 | 21
+Yellow | 2025 | weekday | 6 | 2244 | 18
+Yellow | 2025 | weekday | 7 | 4550 | 17
+Yellow | 2025 | weekday | 8 | 6255 | 11
+Yellow | 2025 | weekday | 9 | 5949 | 13
+Yellow | 2025 | weekday | 10 | 5532 | 15
+Yellow | 2025 | weekday | 11 | 5684 | 14
+Yellow | 2025 | weekday | 12 | 6074 | 12
+Yellow | 2025 | weekday | 13 | 6406 | 10
+Yellow | 2025 | weekday | 14 | 6918 | 9
+Yellow | 2025 | weekday | 15 | 7312 | 8
+Yellow | 2025 | weekday | 16 | 7546 | 7
+Yellow | 2025 | weekday | 17 | 8805 | 5
+Yellow | 2025 | weekday | 18 | 9768 | 1
+Yellow | 2025 | weekday | 19 | 8895 | 4
+Yellow | 2025 | weekday | 20 | 8917 | 3
+Yellow | 2025 | weekday | 21 | 9007 | 2
+Yellow | 2025 | weekday | 22 | 7911 | 6
+Yellow | 2025 | weekday | 23 | 5398 | 16
+Yellow | 2025 | weekend | 0 | 8725 | 3
+Yellow | 2025 | weekend | 1 | 6528 | 13
+Yellow | 2025 | weekend | 2 | 4445 | 17
+Yellow | 2025 | weekend | 3 | 3253 | 19
+Yellow | 2025 | weekend | 4 | 2153 | 21
+Yellow | 2025 | weekend | 5 | 1159 | 24
+Yellow | 2025 | weekend | 6 | 1256 | 23
+Yellow | 2025 | weekend | 7 | 1652 | 22
+Yellow | 2025 | weekend | 8 | 2493 | 20
+Yellow | 2025 | weekend | 9 | 3736 | 18
+Yellow | 2025 | weekend | 10 | 4902 | 16
+Yellow | 2025 | weekend | 11 | 5749 | 15
+Yellow | 2025 | weekend | 12 | 6400 | 14
+Yellow | 2025 | weekend | 13 | 6818 | 12
+Yellow | 2025 | weekend | 14 | 7035 | 9
+Yellow | 2025 | weekend | 15 | 7014 | 10
+Yellow | 2025 | weekend | 16 | 7473 | 8
+Yellow | 2025 | weekend | 17 | 8192 | 4
+Yellow | 2025 | weekend | 18 | 9068 | 2
+Yellow | 2025 | weekend | 19 | 9141 | 1
+Yellow | 2025 | weekend | 20 | 8120 | 5
+Yellow | 2025 | weekend | 21 | 7518 | 6
+Yellow | 2025 | weekend | 22 | 7493 | 7
+Yellow | 2025 | weekend | 23 | 6954 | 11
+HVFHV | 2022 | weekday | 0 | 15965 | 19
+HVFHV | 2022 | weekday | 1 | 9287 | 21
+HVFHV | 2022 | weekday | 2 | 6067 | 23
+HVFHV | 2022 | weekday | 3 | 4875 | 24
+HVFHV | 2022 | weekday | 4 | 6152 | 22
+HVFHV | 2022 | weekday | 5 | 9851 | 20
+HVFHV | 2022 | weekday | 6 | 17633 | 18
+HVFHV | 2022 | weekday | 7 | 28241 | 11
+HVFHV | 2022 | weekday | 8 | 34979 | 3
+HVFHV | 2022 | weekday | 9 | 29860 | 8
+HVFHV | 2022 | weekday | 10 | 24932 | 14
+HVFHV | 2022 | weekday | 11 | 23423 | 17
+HVFHV | 2022 | weekday | 12 | 23497 | 16
+HVFHV | 2022 | weekday | 13 | 24636 | 15
+HVFHV | 2022 | weekday | 14 | 27611 | 12
+HVFHV | 2022 | weekday | 15 | 28426 | 10
+HVFHV | 2022 | weekday | 16 | 29289 | 9
+HVFHV | 2022 | weekday | 17 | 33219 | 4
+HVFHV | 2022 | weekday | 18 | 35207 | 2
+HVFHV | 2022 | weekday | 19 | 35586 | 1
+HVFHV | 2022 | weekday | 20 | 32745 | 5
+HVFHV | 2022 | weekday | 21 | 31209 | 7
+HVFHV | 2022 | weekday | 22 | 31221 | 6
+HVFHV | 2022 | weekday | 23 | 27488 | 13
+HVFHV | 2022 | weekend | 0 | 38503 | 2
+HVFHV | 2022 | weekend | 1 | 31371 | 11
+HVFHV | 2022 | weekend | 2 | 24267 | 17
+HVFHV | 2022 | weekend | 3 | 19370 | 19
+HVFHV | 2022 | weekend | 4 | 14715 | 21
+HVFHV | 2022 | weekend | 5 | 10775 | 24
+HVFHV | 2022 | weekend | 6 | 11941 | 23
+HVFHV | 2022 | weekend | 7 | 14005 | 22
+HVFHV | 2022 | weekend | 8 | 16967 | 20
+HVFHV | 2022 | weekend | 9 | 21594 | 18
+HVFHV | 2022 | weekend | 10 | 25823 | 16
+HVFHV | 2022 | weekend | 11 | 28654 | 15
+HVFHV | 2022 | weekend | 12 | 29735 | 14
+HVFHV | 2022 | weekend | 13 | 30317 | 13
+HVFHV | 2022 | weekend | 14 | 31244 | 12
+HVFHV | 2022 | weekend | 15 | 31766 | 10
+HVFHV | 2022 | weekend | 16 | 32995 | 9
+HVFHV | 2022 | weekend | 17 | 34858 | 7
+HVFHV | 2022 | weekend | 18 | 37408 | 3
+HVFHV | 2022 | weekend | 19 | 39017 | 1
+HVFHV | 2022 | weekend | 20 | 36899 | 4
+HVFHV | 2022 | weekend | 21 | 35455 | 6
+HVFHV | 2022 | weekend | 22 | 35520 | 5
+HVFHV | 2022 | weekend | 23 | 33758 | 8
+HVFHV | 2025 | weekday | 0 | 16893 | 19
+HVFHV | 2025 | weekday | 1 | 10040 | 21
+HVFHV | 2025 | weekday | 2 | 6610 | 23
+HVFHV | 2025 | weekday | 3 | 5679 | 24
+HVFHV | 2025 | weekday | 4 | 7881 | 22
+HVFHV | 2025 | weekday | 5 | 12002 | 20
+HVFHV | 2025 | weekday | 6 | 21322 | 18
+HVFHV | 2025 | weekday | 7 | 34397 | 7
+HVFHV | 2025 | weekday | 8 | 42031 | 1
+HVFHV | 2025 | weekday | 9 | 35180 | 6
+HVFHV | 2025 | weekday | 10 | 28935 | 13
+HVFHV | 2025 | weekday | 11 | 26892 | 17
+HVFHV | 2025 | weekday | 12 | 26921 | 16
+HVFHV | 2025 | weekday | 13 | 28184 | 15
+HVFHV | 2025 | weekday | 14 | 31646 | 12
+HVFHV | 2025 | weekday | 15 | 32079 | 11
+HVFHV | 2025 | weekday | 16 | 33528 | 10
+HVFHV | 2025 | weekday | 17 | 36484 | 3
+HVFHV | 2025 | weekday | 18 | 37412 | 2
+HVFHV | 2025 | weekday | 19 | 36229 | 4
+HVFHV | 2025 | weekday | 20 | 35197 | 5
+HVFHV | 2025 | weekday | 21 | 34268 | 8
+HVFHV | 2025 | weekday | 22 | 33634 | 9
+HVFHV | 2025 | weekday | 23 | 28543 | 14
+HVFHV | 2025 | weekend | 0 | 38358 | 2
+HVFHV | 2025 | weekend | 1 | 30255 | 15
+HVFHV | 2025 | weekend | 2 | 22754 | 18
+HVFHV | 2025 | weekend | 3 | 17897 | 20
+HVFHV | 2025 | weekend | 4 | 14086 | 23
+HVFHV | 2025 | weekend | 5 | 12280 | 24
+HVFHV | 2025 | weekend | 6 | 14275 | 22
+HVFHV | 2025 | weekend | 7 | 17570 | 21
+HVFHV | 2025 | weekend | 8 | 21512 | 19
+HVFHV | 2025 | weekend | 9 | 26412 | 17
+HVFHV | 2025 | weekend | 10 | 29964 | 16
+HVFHV | 2025 | weekend | 11 | 31736 | 14
+HVFHV | 2025 | weekend | 12 | 32601 | 13
+HVFHV | 2025 | weekend | 13 | 33369 | 12
+HVFHV | 2025 | weekend | 14 | 34749 | 11
+HVFHV | 2025 | weekend | 15 | 34811 | 10
+HVFHV | 2025 | weekend | 16 | 34825 | 9
+HVFHV | 2025 | weekend | 17 | 36071 | 7
+HVFHV | 2025 | weekend | 18 | 37053 | 6
+HVFHV | 2025 | weekend | 19 | 37921 | 3
+HVFHV | 2025 | weekend | 20 | 38692 | 1
+HVFHV | 2025 | weekend | 21 | 37680 | 5
+HVFHV | 2025 | weekend | 22 | 37902 | 4
+HVFHV | 2025 | weekend | 23 | 35018 | 8
+
+== E5_Q3_borough_flows
+category | year | pickup_borough | dropoff_borough | trips | share_pct | rank
+Yellow | 2022 | Manhattan | Manhattan | 3022178 | 84.87 | 1
+Yellow | 2022 | Queens | Manhattan | 169809 | 4.77 | 2
+Yellow | 2022 | Manhattan | Queens | 112102 | 3.15 | 3
+Yellow | 2022 | Manhattan | Brooklyn | 78387 | 2.2 | 4
+Yellow | 2022 | Queens | Queens | 61434 | 1.73 | 5
+Yellow | 2022 | Queens | Brooklyn | 42688 | 1.2 | 6
+Yellow | 2022 | Manhattan | Bronx | 12161 | 0.34 | 7
+Yellow | 2022 | Brooklyn | Brooklyn | 10859 | 0.3 | 8
+Yellow | 2022 | Brooklyn | Manhattan | 10106 | 0.28 | 9
+Yellow | 2022 | Manhattan | EWR | 7112 | 0.2 | 10
+Yellow | 2025 | Manhattan | Manhattan | 3327107 | 81.95 | 1
+Yellow | 2025 | Queens | Manhattan | 186005 | 4.58 | 2
+Yellow | 2025 | Queens | Queens | 108862 | 2.68 | 3
+Yellow | 2025 | Manhattan | Queens | 94493 | 2.33 | 4
+Yellow | 2025 | Brooklyn | Brooklyn | 88150 | 2.17 | 5
+Yellow | 2025 | Manhattan | Brooklyn | 72572 | 1.79 | 6
+Yellow | 2025 | Queens | Brooklyn | 53019 | 1.31 | 7
+Yellow | 2025 | Brooklyn | Manhattan | 35312 | 0.87 | 8
+Yellow | 2025 | Bronx | Bronx | 17711 | 0.44 | 9
+Yellow | 2025 | Brooklyn | Queens | 16333 | 0.4 | 10
+HVFHV | 2022 | Manhattan | Manhattan | 5545284 | 30.05 | 1
+HVFHV | 2022 | Brooklyn | Brooklyn | 3634273 | 19.69 | 2
+HVFHV | 2022 | Queens | Queens | 2221808 | 12.04 | 3
+HVFHV | 2022 | Bronx | Bronx | 1635106 | 8.86 | 4
+HVFHV | 2022 | Manhattan | Queens | 660195 | 3.58 | 5
+HVFHV | 2022 | Manhattan | Brooklyn | 656813 | 3.56 | 6
+HVFHV | 2022 | Brooklyn | Manhattan | 592437 | 3.21 | 7
+HVFHV | 2022 | Queens | Manhattan | 560413 | 3.04 | 8
+HVFHV | 2022 | Brooklyn | Queens | 465514 | 2.52 | 9
+HVFHV | 2022 | Queens | Brooklyn | 425197 | 2.3 | 10
+HVFHV | 2025 | Manhattan | Manhattan | 5153931 | 25.1 | 1
+HVFHV | 2025 | Brooklyn | Brooklyn | 4200086 | 20.45 | 2
+HVFHV | 2025 | Queens | Queens | 2824585 | 13.75 | 3
+HVFHV | 2025 | Bronx | Bronx | 1997992 | 9.73 | 4
+HVFHV | 2025 | Manhattan | Queens | 786843 | 3.83 | 5
+HVFHV | 2025 | Manhattan | Brooklyn | 685727 | 3.34 | 6
+HVFHV | 2025 | Queens | Manhattan | 642677 | 3.13 | 7
+HVFHV | 2025 | Brooklyn | Manhattan | 604422 | 2.94 | 8
+HVFHV | 2025 | Brooklyn | Queens | 568868 | 2.77 | 9
+HVFHV | 2025 | Queens | Brooklyn | 515512 | 2.51 | 10
+
+== E5_Q4_manhattan_speed
+category | pickup_hour | mph_2022 | mph_2025 | change_pct | trips_2022 | trips_2025
+Yellow | 0 | 12.9 | 10.86 | -15.8 | 68810 | 102092
+Yellow | 1 | 13.37 | 11.17 | -16.5 | 46468 | 68538
+Yellow | 2 | 13.88 | 11.81 | -14.9 | 29928 | 39641
+Yellow | 3 | 14.2 | 12.63 | -11.1 | 21769 | 29016
+Yellow | 4 | 15.08 | 13.69 | -9.2 | 12110 | 18372
+Yellow | 5 | 15.08 | 14.03 | -7.0 | 12525 | 17226
+Yellow | 6 | 13.86 | 12.77 | -7.9 | 41252 | 38960
+Yellow | 7 | 11.47 | 10.77 | -6.1 | 89873 | 83515
+Yellow | 8 | 9.45 | 9.15 | -3.2 | 124313 | 125734
+Yellow | 9 | 8.96 | 8.66 | -3.3 | 134560 | 133097
+Yellow | 10 | 8.71 | 8.37 | -3.9 | 144830 | 135584
+Yellow | 11 | 8.44 | 8.06 | -4.5 | 155719 | 147099
+Yellow | 12 | 8.47 | 7.99 | -5.7 | 167834 | 157974
+Yellow | 13 | 8.66 | 8.02 | -7.4 | 170358 | 165960
+Yellow | 14 | 8.5 | 7.87 | -7.4 | 182335 | 171449
+Yellow | 15 | 8.56 | 7.77 | -9.2 | 187830 | 178662
+Yellow | 16 | 8.8 | 8.01 | -9.0 | 190620 | 182356
+Yellow | 17 | 8.97 | 8.21 | -8.5 | 213735 | 212335
+Yellow | 18 | 9.34 | 8.68 | -7.1 | 230415 | 234138
+Yellow | 19 | 10.11 | 9.3 | -8.0 | 204126 | 217551
+Yellow | 20 | 10.88 | 9.87 | -9.3 | 168923 | 222313
+Yellow | 21 | 11.51 | 10.09 | -12.3 | 158029 | 218479
+Yellow | 22 | 11.82 | 10.18 | -13.9 | 139544 | 193946
+Yellow | 23 | 12.31 | 10.54 | -14.4 | 105371 | 141225
+Yellow | all | 9.71 | 9.1 | -6.3 | 3001277 | 3235262
+HVFHV | 0 | 11.67 | 11.02 | -5.6 | 195218 | 172962
+HVFHV | 1 | 12.05 | 11.53 | -4.3 | 138371 | 123999
+HVFHV | 2 | 12.52 | 12.06 | -3.7 | 88724 | 80193
+HVFHV | 3 | 13.01 | 12.61 | -3.1 | 65469 | 56461
+HVFHV | 4 | 13.99 | 13.41 | -4.1 | 42175 | 38631
+HVFHV | 5 | 14.48 | 13.67 | -5.6 | 45669 | 45533
+HVFHV | 6 | 13.27 | 12.42 | -6.4 | 102011 | 104212
+HVFHV | 7 | 10.82 | 10.45 | -3.4 | 185772 | 183197
+HVFHV | 8 | 9.11 | 9.11 | 0.0 | 266818 | 262012
+HVFHV | 9 | 8.84 | 8.91 | 0.8 | 266976 | 262669
+HVFHV | 10 | 8.9 | 8.86 | -0.4 | 235772 | 239031
+HVFHV | 11 | 8.66 | 8.55 | -1.3 | 238773 | 240128
+HVFHV | 12 | 8.6 | 8.39 | -2.4 | 243141 | 239621
+HVFHV | 13 | 8.65 | 8.35 | -3.5 | 243004 | 241519
+HVFHV | 14 | 8.42 | 8.16 | -3.1 | 247223 | 244084
+HVFHV | 15 | 8.29 | 8.07 | -2.7 | 254413 | 250304
+HVFHV | 16 | 8.42 | 8.14 | -3.3 | 277642 | 270715
+HVFHV | 17 | 8.57 | 8.23 | -4.0 | 341162 | 316851
+HVFHV | 18 | 8.79 | 8.61 | -2.0 | 395889 | 343842
+HVFHV | 19 | 9.3 | 9.16 | -1.5 | 399079 | 325553
+HVFHV | 20 | 9.95 | 9.54 | -4.1 | 350393 | 306409
+HVFHV | 21 | 10.53 | 9.81 | -6.8 | 328966 | 297277
+HVFHV | 22 | 10.82 | 10.06 | -7.0 | 319569 | 280648
+HVFHV | 23 | 11.19 | 10.52 | -6.0 | 271735 | 227299
+HVFHV | all | 9.58 | 9.26 | -3.3 | 5543964 | 5153150
+
+== E5_Q5_amount_per_mile
+category | miles_class | usd_per_mile_2022 | usd_per_mile_2025 | change_pct | usd_per_trip_2025 | miles_2025 | trips_2022 | trips_2025
+Yellow | 1: < 1 | 12.58 | 18.04 | 43.4 | 12.29 | 0.7 | 687322 | 816243
+Yellow | 2: 1 to 2 | 8.25 | 11.5 | 39.4 | 16.45 | 1.42 | 1194327 | 1280879
+Yellow | 3: 2 to 5 | 5.82 | 8.05 | 38.3 | 23.15 | 2.81 | 1083584 | 1155035
+Yellow | 4: 5 to 10 | 4.15 | 5.7 | 37.3 | 38.07 | 6.92 | 312054 | 390594
+Yellow | 5: 10 or more | 3.48 | 4.72 | 35.6 | 75.34 | 16.0 | 272516 | 277704
+Yellow | all | 7.12 | 9.92 | 39.3 | 18.65 | 1.85 | 3549803 | 3920455
+HVFHV | 1: < 1 | 14.0 | 15.39 | 9.9 | 10.9 | 0.77 | 1754765 | 2267339
+HVFHV | 2: 1 to 2 | 8.64 | 10.4 | 20.4 | 14.99 | 1.45 | 4562507 | 4980049
+HVFHV | 3: 2 to 5 | 6.6 | 7.71 | 16.8 | 24.16 | 3.1 | 6405441 | 6704871
+HVFHV | 4: 5 to 10 | 4.89 | 5.69 | 16.4 | 39.41 | 6.89 | 3417755 | 3821230
+HVFHV | 5: 10 or more | 3.97 | 4.8 | 20.9 | 73.13 | 14.6 | 2291150 | 2701416
+HVFHV | all | 6.71 | 8.0 | 19.2 | 24.69 | 2.95 | 18431618 | 20474905
+
+== E5_Q6_airport_share
+category | year | pickup_pct | dropoff_pct | either_pct | pickup_jfk_pct | pickup_lga_pct | dropoff_ewr_pct | airport_trips
+Yellow | 2022 | 7.03 | 2.44 | 9.14 | 4.22 | 2.79 | 0.23 | 325515
+Yellow | 2025 | 6.33 | 2.12 | 8.16 | 3.72 | 2.6 | 0.2 | 331354
+HVFHV | 2022 | 3.19 | 4.22 | 7.33 | 1.56 | 1.63 | 0.59 | 1353249
+HVFHV | 2025 | 3.75 | 4.95 | 8.62 | 1.79 | 1.96 | 0.76 | 1769596
+
+##### Run 2, src/official.py: exit code 0, 2.6 s
+
+== E6_official_comparison
+metric | category | year | official | raw | integrated | raw_gap_pct | integrated_gap_pct
+trips per day | Yellow | 2022 | 116628.0 | 117028.45 | 116360.65 | 0.343 | -0.229
+trips per day | Yellow | 2025 | 132177.0 | 133717.97 | 131417.71 | 1.166 | -0.574
+trips per day | HVFHV | 2022 | 595270.0 | 595275.74 | 595275.74 | 0.001 | 0.001
+trips per day | HVFHV | 2025 | 662479.0 | 662479.97 | 662479.94 | 0.0 | 0.0
+amount per day without tips (USD) | Yellow | 2022 | 2097319.0 | 2099960.5 | 2101550.42 | 0.126 | 0.202
+amount per day without tips (USD) | Yellow | 2025 | 3092309.0 | 3129942.09 | 3137061.11 | 1.217 | 1.447
+minutes per trip | Yellow | 2022 | 14.8 | 16.29 | 14.93 | 10.061 | 0.857
+minutes per trip | Yellow | 2025 | 15.3 | 15.99 | 15.65 | 4.504 | 2.302
+minutes per trip | HVFHV | 2022 | 18.0 | 18.89 | 18.88 | 4.917 | 4.897
+minutes per trip | HVFHV | 2025 | 19.0 | 19.21 | 19.21 | 1.082 | 1.08
+paid by card (%) | Yellow | 2022 | 79.0 | 76.77 | 77.2 | -2.828 | -2.274
+paid by card (%) | Yellow | 2025 | 87.0 | 65.24 | 66.38 | -25.017 | -23.706
+paid by card, without Flex Fare (%) | Yellow | 2022 | 79.0 | 79.34 | 79.81 | 0.433 | 1.024
+paid by card, without Flex Fare (%) | Yellow | 2025 | 87.0 | 83.76 | 85.65 | -3.728 | -1.556
+
+== E6_yellow_filters
+trips_kept | per_day_2022 | per_day_2025 | gap_pct_2022 | gap_pct_2025
+raw rows | 117028 | 133718 | 0.34 | 1.17
+total >= 0 | 116382 | 131502 | -0.21 | -0.51
+duration > 0 | 116926 | 132999 | 0.26 | 0.62
+distance > 0 | 115694 | 130372 | -0.8 | -1.37
+distinct trips (B3 key) | 116464 | 131745 | -0.14 | -0.33
+no dispute, no charge or void | 116021 | 129893 | -0.52 | -1.73
+metered only (no Flex Fare) | 113228 | 104148 | -2.92 | -21.21
+integrated model (R1 to R5) | 116361 | 131418 | -0.23 | -0.57
+
+##### Run 2, src/ai_impute.py: exit code 0, 47.9 s
+
+== F4_performance
+year | situation | trips | method | mae_min | median_error_min | bias_min | within_20_pct | gain_low_95 | gain_high_95
+2022 | hidden at random | 100000 | median of the file | 7.736 | 5.25 | -3.151 | 23.285 |  | 
+2022 | hidden at random | 100000 | median between the two zones | 4.24 | 2.625 | -1.326 | 43.277 |  | 
+2022 | hidden at random | 100000 | distance / median speed of the hour | 7.481 | 2.318 | 4.462 | 43.663 |  | 
+2022 | hidden at random | 100000 | gradient boosting | 1.181 | 0.5 | -0.17 | 93.814 | 3.029 | 3.089
+2022 | operator 1 never seen | 28714 | median of the file | 7.715 | 5.233 | -3.079 | 23.281 |  | 
+2022 | operator 1 never seen | 28714 | median between the two zones | 4.34 | 2.583 | -1.707 | 43.205 |  | 
+2022 | operator 1 never seen | 28714 | distance / median speed of the hour | 7.066 | 2.4 | 3.515 | 42.505 |  | 
+2022 | operator 1 never seen | 28714 | gradient boosting | 1.239 | 0.518 | -0.253 | 92.749 | 3.046 | 3.156
+2022 | operator 1 never seen | 28714 | gradient boosting, operator seen | 1.225 | 0.516 | -0.237 | 92.882 |  | 
+2022 | operator 2 never seen | 67988 | median of the file | 7.623 | 5.233 | -2.982 | 23.111 |  | 
+2022 | operator 2 never seen | 67988 | median between the two zones | 4.385 | 2.717 | -1.325 | 41.756 |  | 
+2022 | operator 2 never seen | 67988 | distance / median speed of the hour | 7.923 | 2.276 | 5.41 | 43.724 |  | 
+2022 | operator 2 never seen | 67988 | gradient boosting | 1.104 | 0.509 | -0.205 | 95.195 | 3.243 | 3.317
+2022 | operator 2 never seen | 67988 | gradient boosting, operator seen | 1.046 | 0.475 | -0.125 | 95.51 |  | 
+2025 | hidden at random | 100000 | median of the file | 8.041 | 5.417 | -3.279 | 23.765 |  | 
+2025 | hidden at random | 100000 | median between the two zones | 4.518 | 2.683 | -1.67 | 44.611 |  | 
+2025 | hidden at random | 100000 | distance / median speed of the hour | 8.31 | 2.647 | 4.911 | 40.967 |  | 
+2025 | hidden at random | 100000 | gradient boosting | 1.67 | 0.677 | -0.341 | 87.136 | 2.82 | 2.882
+2025 | operator 1 never seen | 17975 | median of the file | 9.451 | 5.567 | -4.716 | 22.643 |  | 
+2025 | operator 1 never seen | 17975 | median between the two zones | 6.101 | 2.758 | -3.77 | 42.559 |  | 
+2025 | operator 1 never seen | 17975 | distance / median speed of the hour | 7.97 | 2.736 | 3.276 | 39.822 |  | 
+2025 | operator 1 never seen | 17975 | gradient boosting | 3.374 | 1.225 | -2.739 | 76.033 | 2.65 | 2.807
+2025 | operator 1 never seen | 17975 | gradient boosting, operator seen | 2.561 | 1.117 | -1.524 | 81.14 |  | 
+2025 | operator 2 never seen | 62978 | median of the file | 8.104 | 5.683 | -2.507 | 22.54 |  | 
+2025 | operator 2 never seen | 62978 | median between the two zones | 4.429 | 2.792 | -1.013 | 42.099 |  | 
+2025 | operator 2 never seen | 62978 | distance / median speed of the hour | 9.42 | 2.546 | 6.755 | 40.378 |  | 
+2025 | operator 2 never seen | 62978 | gradient boosting | 1.682 | 0.908 | 1.004 | 84.269 | 2.71 | 2.788
+2025 | operator 2 never seen | 62978 | gradient boosting, operator seen | 1.153 | 0.482 | -0.002 | 94.458 |  | 
+
+== F4_by_segment
+segment | value | year | trips | mae_model_min | mae_baseline_min | bias_model_min
+distance | 0-1 mile | 2022 | 19559 | 0.46 | 2.248 | -0.088
+distance | 0-1 mile | 2025 | 21225 | 0.629 | 2.423 | -0.116
+distance | 1-3 miles | 2022 | 51292 | 0.619 | 3.16 | -0.059
+distance | 1-3 miles | 2025 | 49097 | 1.002 | 3.24 | -0.18
+distance | 10 miles and more | 2022 | 7555 | 5.457 | 12.734 | -1.153
+distance | 10 miles and more | 2025 | 7379 | 6.415 | 14.78 | -1.583
+distance | 3-10 miles | 2022 | 21594 | 1.673 | 5.638 | -0.165
+distance | 3-10 miles | 2025 | 22299 | 2.56 | 5.931 | -0.498
+operator | Creative Mobile Technologies | 2022 | 29406 | 1.234 | 4.269 | -0.261
+operator | Creative Mobile Technologies | 2025 | 21392 | 2.547 | 5.731 | -1.419
+operator | Curb Mobility | 2022 | 70458 | 1.13 | 4.179 | -0.111
+operator | Curb Mobility | 2025 | 78598 | 1.429 | 4.183 | -0.046
+operator | Myle Technologies | 2022 | 136 | 15.871 | 29.439 | -11.625
+operator | Myle Technologies | 2025 | 10 | 15.006 | 43.065 | -13.578
+payment | Flex Fare | 2022 | 3298 | 3.58 | 6.172 | -0.527
+payment | Flex Fare | 2025 | 19047 | 2.536 | 4.515 | -0.344
+payment | metered | 2022 | 96702 | 1.099 | 4.174 | -0.158
+payment | metered | 2025 | 80953 | 1.466 | 4.519 | -0.34
+rate_code | 99 (unknown) | 2022 | 291 | 14.201 | 31.482 | -6.379
+rate_code | 99 (unknown) | 2025 | 1086 | 15.411 | 37.571 | -10.558
+rate_code | known | 2022 | 96411 | 1.06 | 4.092 | -0.14
+rate_code | known | 2025 | 79867 | 1.276 | 4.07 | -0.201
+rate_code | missing | 2022 | 3298 | 3.58 | 6.172 | -0.527
+rate_code | missing | 2025 | 19047 | 2.536 | 4.515 | -0.344
+true_duration | 5 to 60 min | 2022 | 87383 | 1.098 | 4.098 | -0.022
+true_duration | 5 to 60 min | 2025 | 88758 | 1.544 | 4.202 | -0.144
+true_duration | 60 min and more | 2022 | 1067 | 16.605 | 34.452 | -15.545
+true_duration | 60 min and more | 2025 | 1442 | 17.281 | 36.683 | -16.451
+true_duration | less than 5 min | 2022 | 11550 | 0.384 | 2.524 | 0.13
+true_duration | less than 5 min | 2025 | 9800 | 0.513 | 2.652 | 0.248
+zones | airport | 2022 | 8916 | 4.191 | 8.978 | -0.606
+zones | airport | 2025 | 8560 | 4.559 | 8.801 | -0.872
+zones | other | 2022 | 91084 | 0.886 | 3.776 | -0.128
+zones | other | 2025 | 91440 | 1.399 | 4.117 | -0.291
+
+== F5_errors
+year | operator_name | payment_label | rate_code | pickup_ts | pickup_zone | dropoff_zone | miles | fare_usd | true_min | model_min | baseline_min | true_mph | source_file | source_row
+2022 | Curb Mobility | Credit card | 1 | 2022-03-06 18:17:55 | JFK Airport | Bedford | 11.71 | 38.5 | 342.1 | 40.6 | 37.5 | 2.1 | yellow_tripdata_2022-03.parquet | 664285
+2022 | Curb Mobility | Cash | 1 | 2022-03-24 08:25:30 | LaGuardia Airport | LaGuardia Airport | 6.23 | 22.5 | 239.3 | 25.3 | 3.8 | 1.6 | yellow_tripdata_2022-03.parquet | 2577821
+2022 | Curb Mobility | Credit card | 1 | 2022-03-21 11:27:55 | Maspeth | Maspeth | 0.88 | 27.0 | 227.4 | 18.6 | 11.8 | 0.2 | yellow_tripdata_2022-03.parquet | 2283235
+2022 | Curb Mobility | Cash | 1 | 2022-03-27 19:51:16 | Times Sq/Theatre District | Outside of NYC | 20.61 | 57.0 | 248.7 | 42.2 | 33.1 | 5.0 | yellow_tripdata_2022-03.parquet | 3016472
+2022 | Curb Mobility | Cash | 4 | 2022-03-25 14:22:36 | Jackson Heights | Outside of NYC | 28.43 | 288.5 | 240.7 | 68.5 | 11.8 | 7.1 | yellow_tripdata_2022-03.parquet | 2737009
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-10 11:50:55 | Bay Ridge | Jackson Heights | 12.8 | 55.2 | 229.0 | 57.6 | 11.8 | 3.4 | yellow_tripdata_2022-03.parquet | 1046149
+2022 | Curb Mobility | Credit card | 1 | 2022-03-29 10:08:34 | Manhattanville | Central Harlem | 48.43 | 127.0 | 186.7 | 66.2 | 7.8 | 15.6 | yellow_tripdata_2022-03.parquet | 3165855
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-02 07:31:09 | Arden Heights | Hammels/Arverne | 20.9 | 67.2 | 169.7 | 57.8 | 11.8 | 7.4 | yellow_tripdata_2022-03.parquet | 121470
+2022 | Curb Mobility | Cash | 1 | 2022-03-26 10:54:36 | East Village | UN/Turtle Bay South | 19.41 | 96.0 | 156.3 | 45.6 | 8.7 | 7.5 | yellow_tripdata_2022-03.parquet | 2836633
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-15 11:58:26 | Arden Heights | Hammels/Arverne | 20.9 | 67.2 | 153.5 | 54.5 | 11.8 | 8.2 | yellow_tripdata_2022-03.parquet | 1596425
+2022 | Curb Mobility | Credit card | 5 | 2022-03-10 14:50:52 | Midtown South | World Trade Center | 0.4 | 68.0 | 95.6 | 1.4 | 19.9 | 0.3 | yellow_tripdata_2022-03.parquet | 1081408
+2022 | Curb Mobility | Cash | 1 | 2022-03-27 22:30:37 | Clinton East | Bedford Park | 12.28 | 76.0 | 118.6 | 38.0 | 11.8 | 6.2 | yellow_tripdata_2022-03.parquet | 3029236
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-29 10:39:16 | Saint Albans | Spuyten Duyvil/Kingsbridge | 17.5 | 59.2 | 131.8 | 52.9 | 11.8 | 8.0 | yellow_tripdata_2022-03.parquet | 3170616
+2022 | Myle Technologies | Flex Fare |  | 2022-03-29 07:03:24 | Outside of NYC | Financial District North | 8.8 | 44.2 | 119.9 | 42.0 | 11.8 | 4.4 | yellow_tripdata_2022-03.parquet | 3616758
+2022 | Curb Mobility | Cash | 1 | 2022-03-03 06:48:52 | JFK Airport | East Concourse/Concourse Village | 19.68 | 69.0 | 119.2 | 42.8 | 39.2 | 9.9 | yellow_tripdata_2022-03.parquet | 232830
+2022 | Curb Mobility | Cash | 1 | 2022-03-18 11:18:46 | LaGuardia Airport | Central Park | 10.35 | 32.5 | 106.3 | 31.6 | 29.5 | 5.8 | yellow_tripdata_2022-03.parquet | 1934412
+2022 | Curb Mobility | Credit card | 5 | 2022-03-04 10:06:31 | JFK Airport | Outside of NYC | 110.92 | 400.0 | 124.6 | 54.1 | 32.5 | 53.4 | yellow_tripdata_2022-03.parquet | 380322
+2022 | Curb Mobility | Credit card | 1 | 2022-03-18 16:24:57 | LaGuardia Airport | Hudson Sq | 13.77 | 83.5 | 131.8 | 62.6 | 38.1 | 6.3 | yellow_tripdata_2022-03.parquet | 1966097
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-28 15:26:06 | Midtown Center | Flatlands | 4.6 | 48.2 | 97.5 | 29.0 | 11.8 | 2.8 | yellow_tripdata_2022-03.parquet | 3093326
+2022 | Curb Mobility | Credit card | 3 | 2022-03-31 15:11:27 | JFK Airport | Newark Airport | 39.56 | 128.0 | 144.4 | 76.8 | 63.9 | 16.4 | yellow_tripdata_2022-03.parquet | 3449689
+2022 | Creative Mobile Technologies | Cash | 5 | 2022-03-25 21:23:37 | Midtown South | West Farms/Bronx River | 13.5 | 0.01 | 70.0 | 2.5 | 11.8 | 11.6 | yellow_tripdata_2022-03.parquet | 2792061
+2022 | Curb Mobility | Credit card | 5 | 2022-03-06 18:20:27 | Murray Hill | East Harlem South | 0.01 | 105.0 | 67.5 | 0.4 | 15.6 | 0.0 | yellow_tripdata_2022-03.parquet | 668454
+2022 | Curb Mobility | Cash | 2 | 2022-03-20 21:05:53 | JFK Airport | Upper West Side North | 20.46 | 52.0 | 103.5 | 37.0 | 42.8 | 11.9 | yellow_tripdata_2022-03.parquet | 2232769
+2022 | Curb Mobility | Credit card | 3 | 2022-03-11 15:10:27 | JFK Airport | Newark Airport | 31.38 | 133.0 | 148.4 | 83.1 | 63.9 | 12.7 | yellow_tripdata_2022-03.parquet | 1191349
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-19 14:17:46 | Morrisania/Melrose | Arden Heights | 0.3 | 67.2 | 66.4 | 1.2 | 11.8 | 0.3 | yellow_tripdata_2022-03.parquet | 2080752
+2022 | Myle Technologies | Flex Fare |  | 2022-03-15 18:03:01 | Outside of NYC | Cypress Hills | 10.6 | 70.2 | 120.5 | 56.2 | 11.8 | 5.3 | yellow_tripdata_2022-03.parquet | 3566881
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-20 17:04:40 | Boerum Hill | Canarsie | 5.2 | 40.2 | 105.5 | 41.3 | 11.8 | 3.0 | yellow_tripdata_2022-03.parquet | 2209657
+2022 | Myle Technologies | Flex Fare |  | 2022-03-04 09:03:33 | Outside of NYC | Midtown East | 15.79 | 53.38 | 120.4 | 56.8 | 11.8 | 7.9 | yellow_tripdata_2022-03.parquet | 3522040
+2022 | Creative Mobile Technologies | Cash | 2 | 2022-03-17 07:42:32 | JFK Airport | Midtown Center | 18.5 | 52.0 | 117.1 | 53.8 | 47.1 | 9.5 | yellow_tripdata_2022-03.parquet | 1802549
+2022 | Creative Mobile Technologies | Credit card | 1 | 2022-03-17 13:49:33 | Times Sq/Theatre District | LaGuardia Airport | 11.7 | 63.5 | 98.8 | 36.5 | 31.2 | 7.1 | yellow_tripdata_2022-03.parquet | 1829621
+2022 | Curb Mobility | Cash | 1 | 2022-03-17 12:44:03 | LaGuardia Airport | Clinton East | 17.65 | 74.5 | 103.3 | 41.1 | 34.7 | 10.2 | yellow_tripdata_2022-03.parquet | 1825149
+2022 | Myle Technologies | Flex Fare |  | 2022-03-15 13:03:36 | Outside of NYC | Sheepshead Bay | 23.24 | 63.88 | 119.7 | 58.7 | 11.8 | 11.7 | yellow_tripdata_2022-03.parquet | 3566018
+2022 | Curb Mobility | Cash | 5 | 2022-03-24 01:46:24 | Outside of NYC | Unknown | 3.01 | 40.0 | 85.8 | 25.0 | 11.8 | 2.1 | yellow_tripdata_2022-03.parquet | 2568825
+2022 | Creative Mobile Technologies | Credit card | 2 | 2022-03-18 16:25:09 | JFK Airport | World Trade Center | 22.5 | 52.0 | 135.2 | 74.4 | 50.4 | 10.0 | yellow_tripdata_2022-03.parquet | 1965858
+2022 | Creative Mobile Technologies | Credit card | 1 | 2022-03-30 12:42:37 | Midtown North | JFK Airport | 21.6 | 87.0 | 114.2 | 54.7 | 51.0 | 11.3 | yellow_tripdata_2022-03.parquet | 3301514
+2022 | Curb Mobility | Credit card | 1 | 2022-03-02 16:16:03 | West Village | Sutton Place/Turtle Bay North | 3.58 | 14.5 | 76.9 | 18.1 | 17.8 | 2.8 | yellow_tripdata_2022-03.parquet | 187696
+2022 | Curb Mobility | Cash | 2 | 2022-03-13 12:41:18 | Midtown Center | Unknown | 20.78 | 52.0 | 104.8 | 46.7 | 11.2 | 11.9 | yellow_tripdata_2022-03.parquet | 1404678
+2022 | Myle Technologies | Flex Fare |  | 2022-03-18 14:03:48 | Outside of NYC | Richmond Hill | 9.89 | 38.85 | 120.0 | 63.0 | 60.1 | 4.9 | yellow_tripdata_2022-03.parquet | 3577572
+2022 | Creative Mobile Technologies | Credit card | 2 | 2022-03-21 03:40:19 | JFK Airport | East Village | 17.4 | 52.0 | 82.7 | 26.6 | 41.8 | 12.6 | yellow_tripdata_2022-03.parquet | 2242893
+2022 | Creative Mobile Technologies | Credit card | 1 | 2022-03-18 16:43:40 | LaGuardia Airport | Times Sq/Theatre District | 9.0 | 66.5 | 108.9 | 53.7 | 33.6 | 5.0 | yellow_tripdata_2022-03.parquet | 1966717
+2022 | Curb Mobility | Cash | 2 | 2022-03-18 16:29:53 | JFK Airport | Murray Hill | 16.57 | 52.0 | 113.8 | 59.3 | 38.0 | 8.7 | yellow_tripdata_2022-03.parquet | 1969152
+2022 | Creative Mobile Technologies | Credit card | 4 | 2022-03-18 12:47:07 | Midtown North | Outside of NYC | 30.1 | 93.5 | 105.5 | 51.1 | 34.9 | 17.1 | yellow_tripdata_2022-03.parquet | 1939726
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-14 14:24:31 | Crown Heights North | Old Astoria | 0.1 | 45.2 | 55.0 | 0.7 | 11.8 | 0.1 | yellow_tripdata_2022-03.parquet | 1511718
+2022 | Myle Technologies | Flex Fare |  | 2022-03-15 16:03:47 | Outside of NYC | Ocean Hill | 8.43 | 46.65 | 119.6 | 65.9 | 59.9 | 4.2 | yellow_tripdata_2022-03.parquet | 3566420
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-30 16:05:58 | Richmond Hill | Melrose South | 0.1 | 43.2 | 54.3 | 0.8 | 11.8 | 0.1 | yellow_tripdata_2022-03.parquet | 3330443
+2022 | Curb Mobility | Cash | 2 | 2022-03-22 08:59:11 | JFK Airport | Murray Hill | 16.44 | 52.0 | 103.1 | 50.3 | 38.0 | 9.6 | yellow_tripdata_2022-03.parquet | 2347398
+2022 | Myle Technologies | Flex Fare |  | 2022-03-14 15:03:43 | Outside of NYC | Rosedale | 22.88 | 94.57 | 119.4 | 66.8 | 11.8 | 11.5 | yellow_tripdata_2022-03.parquet | 3563397
+2022 | Myle Technologies | Flex Fare |  | 2022-03-11 16:03:25 | Outside of NYC | Soundview/Bruckner | 10.73 | 83.2 | 120.0 | 68.3 | 11.8 | 5.4 | yellow_tripdata_2022-03.parquet | 3550384
+2022 | Myle Technologies | Flex Fare |  | 2022-03-14 15:03:18 | Outside of NYC | Forest Hills | 10.84 | 58.2 | 119.7 | 68.2 | 59.9 | 5.4 | yellow_tripdata_2022-03.parquet | 3563374
+2022 | Creative Mobile Technologies | Credit card | 99 | 2022-03-08 16:28:49 | Melrose South | Central Harlem North | 1.1 | 17.2 | 67.2 | 17.4 | 11.8 | 1.0 | yellow_tripdata_2022-03.parquet | 845821
+2025 | Curb Mobility | Credit card | 1 | 2025-03-14 19:51:56 | Yorkville West | UN/Turtle Bay South | 1.84 | 11.4 | 248.1 | 9.2 | 11.0 | 0.4 | yellow_tripdata_2025-03.parquet | 1452886
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-25 14:15:18 | Crown Heights North | Flatlands | 6.5 | 22.5 | 195.2 | 29.4 | 23.0 | 2.0 | yellow_tripdata_2025-03.parquet | 2537785
+2025 | Curb Mobility | Cash | 1 | 2025-03-09 14:18:06 | JFK Airport | Schuylerville/Edgewater Park | 19.82 | 73.7 | 162.0 | 39.3 | 35.1 | 7.3 | yellow_tripdata_2025-03.parquet | 891810
+2025 | Curb Mobility | Flex Fare |  | 2025-03-06 05:47:06 | West Village | Garment District | 4.57 | 14.44 | 120.7 | 12.2 | 10.7 | 2.3 | yellow_tripdata_2025-03.parquet | 3392289
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-04 06:53:16 | Far Rockaway | Lincoln Square East | 0.5 | 61.5 | 112.0 | 14.9 | 12.5 | 0.3 | yellow_tripdata_2025-03.parquet | 306824
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-27 07:31:07 | Co-Op City | Garment District | 13.6 | 52.5 | 145.9 | 53.0 | 12.5 | 5.6 | yellow_tripdata_2025-03.parquet | 2714064
+2025 | Curb Mobility | Cash | 1 | 2025-03-28 18:50:23 | Midtown Center | Murray Hill | 1.21 | 12.8 | 105.1 | 13.7 | 8.4 | 0.7 | yellow_tripdata_2025-03.parquet | 2888218
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-19 11:45:20 | Prospect-Lefferts Gardens | Co-Op City | 3.9 | 56.5 | 121.9 | 35.9 | 12.5 | 1.9 | yellow_tripdata_2025-03.parquet | 1902607
+2025 | Curb Mobility | Credit card | 4 | 2025-03-18 10:23:23 | JFK Airport | Outside of NYC | 95.2 | 490.9 | 142.0 | 57.6 | 35.1 | 40.2 | yellow_tripdata_2025-03.parquet | 1796272
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-06 17:47:22 | Midtown Center | Jamaica Estates | 0.1 | 41.5 | 84.5 | 2.3 | 12.5 | 0.1 | yellow_tripdata_2025-03.parquet | 587900
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-06 10:27:27 | Coney Island | Woodlawn/Wakefield | 30.3 | 89.5 | 145.4 | 63.8 | 12.5 | 12.5 | yellow_tripdata_2025-03.parquet | 540510
+2025 | Curb Mobility | Credit card | 5 | 2025-03-20 08:42:36 | Upper West Side South | Steinway | 0.38 | 70.0 | 85.9 | 7.0 | 12.5 | 0.3 | yellow_tripdata_2025-03.parquet | 2004068
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-13 08:15:06 | Coney Island | Lincoln Square East | 12.2 | 51.5 | 121.6 | 43.1 | 12.5 | 6.0 | yellow_tripdata_2025-03.parquet | 1259334
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-14 13:26:30 | Park Slope | Hammels/Arverne | 3.2 | 60.5 | 104.0 | 26.1 | 12.5 | 1.8 | yellow_tripdata_2025-03.parquet | 1411556
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-06 15:54:07 | Downtown Brooklyn/MetroTech | Claremont/Bathgate | 0.1 | 48.5 | 79.4 | 2.1 | 12.5 | 0.1 | yellow_tripdata_2025-03.parquet | 570671
+2025 | Creative Mobile Technologies | Dispute | 1 | 2025-03-06 23:37:46 | JFK Airport | JFK Airport | 11.7 | 44.3 | 106.8 | 29.7 | 2.4 | 6.6 | yellow_tripdata_2025-03.parquet | 631342
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-16 16:50:44 | Crown Heights North | Outside of NYC | 14.8 | 37.5 | 139.0 | 62.7 | 12.5 | 6.4 | yellow_tripdata_2025-03.parquet | 1652685
+2025 | Curb Mobility | Credit card | 1 | 2025-03-17 09:05:33 | Penn Station/Madison Sq West | UN/Turtle Bay South | 2.59 | 66.7 | 90.3 | 14.3 | 13.9 | 1.7 | yellow_tripdata_2025-03.parquet | 1697876
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-05 16:58:22 | Seaport | Washington Heights South | 8.3 | 42.5 | 118.9 | 46.7 | 12.5 | 4.2 | yellow_tripdata_2025-03.parquet | 468694
+2025 | Curb Mobility | Credit card | 1 | 2025-03-28 14:53:35 | Murray Hill | Midtown East | 8.75 | 98.2 | 123.6 | 53.4 | 6.3 | 4.2 | yellow_tripdata_2025-03.parquet | 2865744
+2025 | Curb Mobility | Credit card | 5 | 2025-03-24 15:17:03 | JFK Airport | Outside of NYC | 26.53 | 189.0 | 137.7 | 68.9 | 35.1 | 11.6 | yellow_tripdata_2025-03.parquet | 2453808
+2025 | Curb Mobility | Credit card | 2 | 2025-03-24 16:31:12 | JFK Airport | East Harlem South | 18.4 | 70.0 | 122.5 | 54.3 | 41.9 | 9.0 | yellow_tripdata_2025-03.parquet | 2456532
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-05 07:57:10 | Flatbush/Ditmas Park | East Harlem South | 3.0 | 45.5 | 109.2 | 42.4 | 12.5 | 1.6 | yellow_tripdata_2025-03.parquet | 413295
+2025 | Curb Mobility | Credit card | 1 | 2025-03-17 15:13:11 | Times Sq/Theatre District | Sutton Place/Turtle Bay North | 6.85 | 85.6 | 111.3 | 44.7 | 10.2 | 3.7 | yellow_tripdata_2025-03.parquet | 1728284
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-20 10:01:03 | East Flatbush/Farragut | Lenox Hill East | 13.7 | 43.5 | 117.0 | 50.4 | 12.5 | 7.0 | yellow_tripdata_2025-03.parquet | 2005141
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-11 13:30:43 | Co-Op City | Bedford | 4.2 | 54.5 | 114.5 | 48.2 | 12.5 | 2.2 | yellow_tripdata_2025-03.parquet | 1064228
+2025 | Curb Mobility | Credit card | 2 | 2025-03-24 15:36:27 | JFK Airport | East Harlem South | 17.13 | 70.0 | 121.7 | 55.5 | 41.9 | 8.4 | yellow_tripdata_2025-03.parquet | 2456312
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-25 06:51:26 | Starrett City | Lincoln Square East | 13.4 | 49.5 | 120.4 | 54.5 | 12.5 | 6.7 | yellow_tripdata_2025-03.parquet | 2499035
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-26 14:36:59 | Financial District North | Saint Albans | 17.2 | 52.5 | 144.3 | 80.1 | 12.5 | 7.2 | yellow_tripdata_2025-03.parquet | 2643548
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-10 10:19:21 | East Harlem South | Flatlands | 18.5 | 70.5 | 129.3 | 66.1 | 12.5 | 8.6 | yellow_tripdata_2025-03.parquet | 957094
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-19 07:38:46 | East New York | Boerum Hill | 8.3 | 31.5 | 107.6 | 44.5 | 45.5 | 4.6 | yellow_tripdata_2025-03.parquet | 1882724
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-08 13:35:25 | Clinton East | Far Rockaway | 11.2 | 60.5 | 114.0 | 51.3 | 12.5 | 5.9 | yellow_tripdata_2025-03.parquet | 781961
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-01 13:53:38 | East New York | Clinton East | 14.0 | 53.5 | 102.0 | 40.2 | 12.5 | 8.2 | yellow_tripdata_2025-03.parquet | 42874
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-21 05:10:38 | Cambria Heights | Lincoln Square East | 20.2 | 65.5 | 112.5 | 50.9 | 12.5 | 10.8 | yellow_tripdata_2025-03.parquet | 2104698
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-31 05:57:05 | Coney Island | East Concourse/Concourse Village | 23.8 | 66.5 | 134.9 | 73.4 | 12.5 | 10.6 | yellow_tripdata_2025-03.parquet | 3140603
+2025 | Curb Mobility | Credit card | 3 | 2025-03-19 16:47:29 | Murray Hill | Newark Airport | 15.46 | 127.3 | 111.5 | 51.1 | 38.5 | 8.3 | yellow_tripdata_2025-03.parquet | 1929777
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-21 16:29:42 | Morningside Heights | East New York | 3.5 | 53.5 | 99.0 | 38.8 | 12.5 | 2.1 | yellow_tripdata_2025-03.parquet | 2156323
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-18 10:14:57 | Flatbush/Ditmas Park | Lenox Hill East | 11.3 | 41.5 | 106.6 | 47.6 | 12.5 | 6.4 | yellow_tripdata_2025-03.parquet | 1796367
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-08 11:40:34 | East New York | Highbridge | 7.8 | 58.5 | 103.4 | 44.4 | 12.5 | 4.5 | yellow_tripdata_2025-03.parquet | 770476
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-24 09:09:40 | Upper East Side North | Crown Heights South | 11.1 | 39.5 | 100.4 | 42.0 | 12.5 | 6.6 | yellow_tripdata_2025-03.parquet | 2421349
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-18 05:35:46 | Madison | East Harlem South | 36.1 | 65.5 | 120.1 | 61.9 | 12.5 | 18.0 | yellow_tripdata_2025-03.parquet | 1776310
+2025 | Curb Mobility | Flex Fare |  | 2025-03-02 19:45:09 | Manhattanville | East Harlem South | 2.26 | 18.12 | 73.0 | 15.1 | 15.9 | 1.9 | yellow_tripdata_2025-03.parquet | 3303946
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-10 16:24:31 | Lenox Hill East | Fort Greene | 8.1 | 33.5 | 105.5 | 47.7 | 12.5 | 4.6 | yellow_tripdata_2025-03.parquet | 988770
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-29 18:28:18 | Spuyten Duyvil/Kingsbridge | Hammels/Arverne | 21.3 | 76.5 | 112.6 | 55.7 | 12.5 | 11.3 | yellow_tripdata_2025-03.parquet | 3008216
+2025 | Curb Mobility | Credit card | 5 | 2025-03-12 09:29:31 | Clinton East | Battery Park City | 0.04 | 45.0 | 63.4 | 6.7 | 19.2 | 0.0 | yellow_tripdata_2025-03.parquet | 1152994
+2025 | Curb Mobility | Cash | 1 | 2025-03-19 22:46:16 | Lenox Hill East | Briarwood/Jamaica Hills | 2.28 | 14.9 | 69.4 | 13.0 | 12.5 | 2.0 | yellow_tripdata_2025-03.parquet | 1973631
+2025 | Curb Mobility | Credit card | 1 | 2025-03-11 17:01:39 | LaGuardia Airport | Upper East Side North | 8.77 | 76.5 | 90.9 | 34.5 | 21.3 | 5.8 | yellow_tripdata_2025-03.parquet | 1089304
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-13 07:44:32 | Long Island City/Hunters Point | East New York | 8.4 | 39.5 | 98.7 | 42.7 | 12.5 | 5.1 | yellow_tripdata_2025-03.parquet | 1253800
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-08 21:16:09 | Cypress Hills | Lincoln Square West | 12.6 | 68.5 | 98.8 | 42.9 | 12.5 | 7.6 | yellow_tripdata_2025-03.parquet | 835876
+2025 | Creative Mobile Technologies | Credit card | 99 | 2025-03-27 06:55:42 | Co-Op City | Prospect Heights | 7.2 | 56.5 | 116.3 | 60.8 | 12.5 | 3.7 | yellow_tripdata_2025-03.parquet | 2711118
+
+== F4_estimates
+year | operators | trips | missing | estimated | median_estimate_min | median_known_min | median_estimate_mph | median_known_mph | above_65_mph
+2022 | other operators | 3607180 | 11481 | 5783 | 21.0 | 11.8 | 9.82 | 10.37 | 4
+2025 | Helix | 21481 | 21481 | 21376 | 10.7 |  | 9.92 |  | 9
+2025 | other operators | 4052468 | 3196 | 1475 | 14.8 | 12.6 | 10.0 | 9.79 | 2
+
+##### Run 2, src/discussion.py: exit code 0, 31.3 s
+
+== G2_risk_by_level
+position | known | combinations | below_5 | below_5_pct | trips | trips_below_5 | trips_below_5_pct | unique_trips | unique_trips_pct
+1 | two zones, second | 46617032 | 46617032 | 100.0 | 46671555 | 46671555 | 100.0 | 46562740 | 99.77
+2 | two zones, minute | 43940109 | 43922584 | 99.96 | 46671555 | 46575092 | 99.79 | 41574833 | 89.08
+3 | pickup zone only, minute | 17082836 | 14362680 | 84.08 | 46671555 | 27779756 | 59.52 | 6502008 | 13.93
+4 | two zones, date and hour | 16763149 | 14254918 | 85.04 | 46671555 | 22907897 | 49.08 | 8922780 | 19.12
+5 | two zones, hour of the day | 2126221 | 1161648 | 54.63 | 46671555 | 2123341 | 4.55 | 600418 | 1.29
+6 | two zones, time slot and weekend | 1124599 | 535360 | 47.6 | 46671555 | 1018417 | 2.18 | 258408 | 0.55
+7 | two boroughs, date and hour | 90358 | 23464 | 25.97 | 46671555 | 45396 | 0.1 | 11168 | 0.02
+8 | two boroughs, hour of the day | 4105 | 640 | 15.59 | 46671555 | 1314 | 0.0 | 275 | 0.0
+
+== G2_risk_by_source
+category | year | combinations | below_5 | below_5_pct | trips | trips_below_5 | trips_below_5_pct | unique_trips | unique_trips_pct
+Yellow | 2022 | 1311378 | 1108399 | 84.52 | 3607180 | 1829425 | 50.72 | 670062 | 18.58
+Yellow | 2025 | 1534185 | 1311844 | 85.51 | 4073949 | 2061646 | 50.61 | 852921 | 20.94
+HVFHV | 2022 | 6768580 | 5782535 | 85.43 | 18453548 | 9277872 | 50.28 | 3623257 | 19.63
+HVFHV | 2025 | 7149006 | 6052140 | 84.66 | 20536878 | 9738954 | 47.42 | 3776540 | 18.39
+
+== G3_public_table
+category | year | rows | trips | trips_kept_pct | smallest_group
+Yellow | 2022 | 42746 | 3515065 | 97.45 | 5
+Yellow | 2025 | 55518 | 3888464 | 95.45 | 5
+HVFHV | 2022 | 237600 | 18084727 | 98.0 | 5
+HVFHV | 2025 | 253375 | 20164882 | 98.19 | 5
+
+Public table: 1.9 MiB
+
+== G4_sampling
+indicator | all_trips | sample_25_pct | gap_pct
+trips | 46671555.0 | 11667891.0 | -75.0
+hvfhv_share_2025 | 83.447 | 83.447 | 0.0
+yellow_manhattan_mph_2025 | 9.098 | 9.101 | 0.03
+yellow_usd_per_mile_2025 | 9.92 | 9.918 | -0.013
+yellow_airport_pct_2025 | 8.145 | 8.158 | 0.158
+zone_pair_date_hour_combinations | 16763149.0 | 7191707.0 | -57.098
+combinations_below_5_pct | 85.037 | 96.215 | 13.145

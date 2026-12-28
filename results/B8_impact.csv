@@ -1,0 +1,31 @@
+question,problem,metric,scope,raw,fixed,bias_pct
+Q1,duplicates (reversals),trips per day,Yellow 2025,133717.97,131744.97,1.5
+Q1,duplicates (reversals),trips per day,Yellow 2022,117028.45,116463.77,0.5
+Q2,clock change,mean pickups on a Sunday between 02:00 and 03:00,Yellow 2025,4279.2,5349.0,-20.0
+Q2,clock change,mean pickups on a Sunday between 02:00 and 03:00,Yellow 2022,2688.25,3584.33,-25.0
+Q2,clock change,mean pickups on a Sunday between 02:00 and 03:00,HVFHV 2025,19986.0,24961.25,-19.9
+Q2,clock change,mean pickups on a Sunday between 02:00 and 03:00,HVFHV 2022,19354.5,25771.67,-24.9
+Q3,dropoff outside NYC or unknown,% of trips with a usable origin and destination,Yellow 2025,100.0,99.31,0.7
+Q3,dropoff outside NYC or unknown,% of trips with a usable origin and destination,Yellow 2022,100.0,98.19,1.8
+Q3,dropoff outside NYC or unknown,% of trips with a usable origin and destination,HVFHV 2025,100.0,95.58,4.6
+Q3,dropoff outside NYC or unknown,% of trips with a usable origin and destination,HVFHV 2022,100.0,96.13,4.0
+Q4,clock change,mean duration of trips across 02:00 (min),Yellow 2025,76.13,16.13,371.9
+Q4,clock change,mean duration of trips across 02:00 (min),Yellow 2022,76.82,16.82,356.8
+Q4,clock change,mean duration of trips across 02:00 (min),HVFHV 2025,83.01,23.01,260.8
+Q4,clock change,mean duration of trips across 02:00 (min),HVFHV 2022,80.89,20.89,287.3
+Q4,"zero, negative or > 6 h durations",mean duration (min),Yellow 2025,15.99,15.65,2.2
+Q4,"zero, negative or > 6 h durations",mean duration (min),Yellow 2022,16.29,14.89,9.4
+Q4,"zero, negative or > 6 h durations",mean duration (min),HVFHV 2025,19.23,19.23,0.0
+Q4,"zero, negative or > 6 h durations",mean duration (min),HVFHV 2022,18.91,18.9,0.0
+Q5,fare field has a different meaning,"mean charged amount (USD, raw = fare field)",Yellow 2025,17.8,23.41,-24.0
+Q5,fare field has a different meaning,"mean charged amount (USD, raw = fare field)",Yellow 2022,13.94,17.94,-22.3
+Q5,fare field has a different meaning,"mean charged amount (USD, raw = fare field)",HVFHV 2025,27.61,33.42,-17.4
+Q5,fare field has a different meaning,"mean charged amount (USD, raw = fare field)",HVFHV 2022,22.46,27.5,-18.4
+Q5,impossible distances,mean distance (miles),Yellow 2025,6.58,3.26,102.0
+Q5,impossible distances,mean distance (miles),Yellow 2022,5.76,3.34,72.5
+Q5,impossible distances,mean distance (miles),HVFHV 2025,5.03,5.03,0.0
+Q5,impossible distances,mean distance (miles),HVFHV 2022,4.92,4.92,0.0
+Q5,negative rows (reversals),mean charged amount (USD),Yellow 2025,23.41,24.28,-3.6
+Q5,negative rows (reversals),mean charged amount (USD),Yellow 2022,17.94,18.14,-1.1
+Q6,airport_fee missing or 0,% of trips picked up at JFK or LGA (raw = airport_fee > 0),Yellow 2025,6.27,6.52,-3.9
+Q6,airport_fee missing or 0,% of trips picked up at JFK or LGA (raw = airport_fee > 0),Yellow 2022,6.85,6.97,-1.7

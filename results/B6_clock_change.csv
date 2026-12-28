@@ -1,0 +1,5 @@
+category,year,pickups_in_missing_hour,trips_across_change,avg_min_across,avg_min_across_trip_time,avg_min_same_hour_next_week,trip_time_differs,of_which_one_hour
+Yellow,2022,0,780,76.8,,17.2,0,0
+Yellow,2025,0,1385,76.1,,17.3,0,0
+HVFHV,2022,103,7163,80.9,20.9,22.2,8268,7166
+HVFHV,2025,85,8491,83.0,23.0,24.0,10179,8491

@@ -1,0 +1,15 @@
+rule,action,description,yellow_2022,yellow_2025,hvfhv_2022,hvfhv_2025
+R1,removed,"Reversal row: negative total, a positive row has the same operator, pickup and origin",19949,68668,0,0
+R2,removed,Cancelled row replaced by another positive row of the same trip,587,2587,0,0
+R3,removed,Same key and same total as an earlier row,2,2,0,1
+R4,quarantined,Negative Yellow total without any positive row,76,18,0,0
+R5,quarantined,Pickup outside the month of the file,88,33,0,0
+R6,corrected,"Trip across the clock change: Yellow duration minus 1 h, HVFHV uses trip_time",877,1408,7166,8492
+R7,corrected,HVFHV pickup in the hour that does not exist: moved back 1 h,0,0,103,85
+R8,set to null,Duration <= 0 or > 6 h,7050,23643,154,22
+R9,set to null,Distance equal to 0,38653,98577,3303,2185
+R10,set to null,"Speed > 80 mph (distance and duration), or > 100 miles without a valid duration (distance)",4432,1043,87,21
+R11,set to null,Amount of a cancelled trip that has no replacement row,16571,57876,0,0
+R12,set to null,Amount excluding tips <= 0,740,604,19036,59768
+R13,set to null,Negative fare field,3,140446,19395,382
+R14,set to null,"Yellow tip not paid by card, so not recorded reliably",822302,1369839,0,0

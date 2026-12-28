@@ -1,0 +1,4 @@
+query,duckdb_s,spark_s,same_result
+Q1 trips per weekday,0.25,3.25,True
+Q4 median speed in Manhattan,0.46,13.6,True
+Q5 median amount per mile,0.8,55.59,True

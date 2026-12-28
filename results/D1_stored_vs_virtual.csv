@@ -1,0 +1,4 @@
+query,stored_s,virtual_s,ratio
+Q1 trips per weekday,0.34,12.43,37.0
+Q4 median speed in Manhattan,0.53,9.78,19.0
+Q5 median amount per mile,1.08,17.55,16.0

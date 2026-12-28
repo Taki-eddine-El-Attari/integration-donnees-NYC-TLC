@@ -1,0 +1,12 @@
+category,year,geo_confidence,trips,pct
+Yellow,2022,high,3542167,98.198
+Yellow,2022,low,46068,1.277
+Yellow,2022,medium,18945,0.525
+Yellow,2025,high,4046457,99.325
+Yellow,2025,low,13814,0.339
+Yellow,2025,medium,13678,0.336
+HVFHV,2022,high,17740258,96.135
+HVFHV,2022,low,1,0.0
+HVFHV,2022,medium,713289,3.865
+HVFHV,2025,high,19628662,95.578
+HVFHV,2025,medium,908216,4.422

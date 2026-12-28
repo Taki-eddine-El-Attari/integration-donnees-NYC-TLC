@@ -1,0 +1,8 @@
+indicator,all_trips,sample_25_pct,gap_pct
+trips,46671555.0,11667891.0,-75.0
+hvfhv_share_2025,83.447,83.447,0.0
+yellow_manhattan_mph_2025,9.098,9.101,0.03
+yellow_usd_per_mile_2025,9.92,9.918,-0.013
+yellow_airport_pct_2025,8.145,8.158,0.158
+zone_pair_date_hour_combinations,16763149.0,7191707.0,-57.098
+combinations_below_5_pct,85.037,96.215,13.145

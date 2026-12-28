@@ -1,0 +1,46 @@
+category,column,name_2022,name_2025,type_2022,type_2025,status
+Yellow,cbd_congestion_fee,,cbd_congestion_fee,,DOUBLE,added or removed
+Yellow,airport_fee,airport_fee,Airport_fee,DOUBLE,DOUBLE,case changed
+Yellow,congestion_surcharge,congestion_surcharge,congestion_surcharge,DOUBLE,DOUBLE,same
+Yellow,extra,extra,extra,DOUBLE,DOUBLE,same
+Yellow,fare_amount,fare_amount,fare_amount,DOUBLE,DOUBLE,same
+Yellow,improvement_surcharge,improvement_surcharge,improvement_surcharge,DOUBLE,DOUBLE,same
+Yellow,mta_tax,mta_tax,mta_tax,DOUBLE,DOUBLE,same
+Yellow,payment_type,payment_type,payment_type,BIGINT,BIGINT,same
+Yellow,store_and_fwd_flag,store_and_fwd_flag,store_and_fwd_flag,VARCHAR,VARCHAR,same
+Yellow,tip_amount,tip_amount,tip_amount,DOUBLE,DOUBLE,same
+Yellow,tolls_amount,tolls_amount,tolls_amount,DOUBLE,DOUBLE,same
+Yellow,total_amount,total_amount,total_amount,DOUBLE,DOUBLE,same
+Yellow,tpep_dropoff_datetime,tpep_dropoff_datetime,tpep_dropoff_datetime,TIMESTAMP,TIMESTAMP,same
+Yellow,tpep_pickup_datetime,tpep_pickup_datetime,tpep_pickup_datetime,TIMESTAMP,TIMESTAMP,same
+Yellow,trip_distance,trip_distance,trip_distance,DOUBLE,DOUBLE,same
+Yellow,dolocationid,DOLocationID,DOLocationID,BIGINT,INTEGER,type changed
+Yellow,passenger_count,passenger_count,passenger_count,DOUBLE,BIGINT,type changed
+Yellow,pulocationid,PULocationID,PULocationID,BIGINT,INTEGER,type changed
+Yellow,ratecodeid,RatecodeID,RatecodeID,DOUBLE,BIGINT,type changed
+Yellow,vendorid,VendorID,VendorID,BIGINT,INTEGER,type changed
+HVFHV,cbd_congestion_fee,,cbd_congestion_fee,,DOUBLE,added or removed
+HVFHV,access_a_ride_flag,access_a_ride_flag,access_a_ride_flag,VARCHAR,VARCHAR,same
+HVFHV,airport_fee,airport_fee,airport_fee,DOUBLE,DOUBLE,same
+HVFHV,base_passenger_fare,base_passenger_fare,base_passenger_fare,DOUBLE,DOUBLE,same
+HVFHV,bcf,bcf,bcf,DOUBLE,DOUBLE,same
+HVFHV,congestion_surcharge,congestion_surcharge,congestion_surcharge,DOUBLE,DOUBLE,same
+HVFHV,dispatching_base_num,dispatching_base_num,dispatching_base_num,VARCHAR,VARCHAR,same
+HVFHV,driver_pay,driver_pay,driver_pay,DOUBLE,DOUBLE,same
+HVFHV,dropoff_datetime,dropoff_datetime,dropoff_datetime,TIMESTAMP,TIMESTAMP,same
+HVFHV,hvfhs_license_num,hvfhs_license_num,hvfhs_license_num,VARCHAR,VARCHAR,same
+HVFHV,on_scene_datetime,on_scene_datetime,on_scene_datetime,TIMESTAMP,TIMESTAMP,same
+HVFHV,originating_base_num,originating_base_num,originating_base_num,VARCHAR,VARCHAR,same
+HVFHV,pickup_datetime,pickup_datetime,pickup_datetime,TIMESTAMP,TIMESTAMP,same
+HVFHV,request_datetime,request_datetime,request_datetime,TIMESTAMP,TIMESTAMP,same
+HVFHV,sales_tax,sales_tax,sales_tax,DOUBLE,DOUBLE,same
+HVFHV,shared_match_flag,shared_match_flag,shared_match_flag,VARCHAR,VARCHAR,same
+HVFHV,shared_request_flag,shared_request_flag,shared_request_flag,VARCHAR,VARCHAR,same
+HVFHV,tips,tips,tips,DOUBLE,DOUBLE,same
+HVFHV,tolls,tolls,tolls,DOUBLE,DOUBLE,same
+HVFHV,trip_miles,trip_miles,trip_miles,DOUBLE,DOUBLE,same
+HVFHV,trip_time,trip_time,trip_time,BIGINT,BIGINT,same
+HVFHV,wav_match_flag,wav_match_flag,wav_match_flag,VARCHAR,VARCHAR,same
+HVFHV,wav_request_flag,wav_request_flag,wav_request_flag,VARCHAR,VARCHAR,same
+HVFHV,dolocationid,DOLocationID,DOLocationID,BIGINT,INTEGER,type changed
+HVFHV,pulocationid,PULocationID,PULocationID,BIGINT,INTEGER,type changed

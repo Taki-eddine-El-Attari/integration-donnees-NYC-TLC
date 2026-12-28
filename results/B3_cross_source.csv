@@ -1,0 +1,5 @@
+year,yellow_trips,tested,matched_within_5s,per_10000
+2022,"metered (1/8 sample, chance level)",438745,150,3.42
+2022,payment_type 0,117814,22,1.87
+2025,"metered (1/8 sample, chance level)",404419,128,3.17
+2025,payment_type 0,916663,352,3.84

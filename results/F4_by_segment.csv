@@ -1,0 +1,35 @@
+segment,value,year,trips,mae_model_min,mae_baseline_min,bias_model_min
+distance,0-1 mile,2022,19559,0.46,2.248,-0.088
+distance,0-1 mile,2025,21225,0.629,2.423,-0.116
+distance,1-3 miles,2022,51292,0.619,3.16,-0.059
+distance,1-3 miles,2025,49097,1.002,3.24,-0.18
+distance,10 miles and more,2022,7555,5.457,12.734,-1.153
+distance,10 miles and more,2025,7379,6.415,14.78,-1.583
+distance,3-10 miles,2022,21594,1.673,5.638,-0.165
+distance,3-10 miles,2025,22299,2.56,5.931,-0.498
+operator,Creative Mobile Technologies,2022,29406,1.234,4.269,-0.261
+operator,Creative Mobile Technologies,2025,21392,2.547,5.731,-1.419
+operator,Curb Mobility,2022,70458,1.13,4.179,-0.111
+operator,Curb Mobility,2025,78598,1.429,4.183,-0.046
+operator,Myle Technologies,2022,136,15.871,29.439,-11.625
+operator,Myle Technologies,2025,10,15.006,43.065,-13.578
+payment,Flex Fare,2022,3298,3.58,6.172,-0.527
+payment,Flex Fare,2025,19047,2.536,4.515,-0.344
+payment,metered,2022,96702,1.099,4.174,-0.158
+payment,metered,2025,80953,1.466,4.519,-0.34
+rate_code,99 (unknown),2022,291,14.201,31.482,-6.379
+rate_code,99 (unknown),2025,1086,15.411,37.571,-10.558
+rate_code,known,2022,96411,1.06,4.092,-0.14
+rate_code,known,2025,79867,1.276,4.07,-0.201
+rate_code,missing,2022,3298,3.58,6.172,-0.527
+rate_code,missing,2025,19047,2.536,4.515,-0.344
+true_duration,5 to 60 min,2022,87383,1.098,4.098,-0.022
+true_duration,5 to 60 min,2025,88758,1.544,4.202,-0.144
+true_duration,60 min and more,2022,1067,16.605,34.452,-15.545
+true_duration,60 min and more,2025,1442,17.281,36.683,-16.451
+true_duration,less than 5 min,2022,11550,0.384,2.524,0.13
+true_duration,less than 5 min,2025,9800,0.513,2.652,0.248
+zones,airport,2022,8916,4.191,8.978,-0.606
+zones,airport,2025,8560,4.559,8.801,-0.872
+zones,other,2022,91084,0.886,3.776,-0.128
+zones,other,2025,91440,1.399,4.117,-0.291

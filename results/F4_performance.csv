@@ -1,0 +1,29 @@
+year,situation,trips,method,mae_min,median_error_min,bias_min,within_20_pct,gain_low_95,gain_high_95
+2022,hidden at random,100000,median of the file,7.736,5.25,-3.151,23.285,,
+2022,hidden at random,100000,median between the two zones,4.24,2.625,-1.326,43.277,,
+2022,hidden at random,100000,distance / median speed of the hour,7.481,2.318,4.462,43.663,,
+2022,hidden at random,100000,gradient boosting,1.181,0.5,-0.17,93.814,3.029,3.089
+2022,operator 1 never seen,28714,median of the file,7.715,5.233,-3.079,23.281,,
+2022,operator 1 never seen,28714,median between the two zones,4.34,2.583,-1.707,43.205,,
+2022,operator 1 never seen,28714,distance / median speed of the hour,7.066,2.4,3.515,42.505,,
+2022,operator 1 never seen,28714,gradient boosting,1.239,0.518,-0.253,92.749,3.046,3.156
+2022,operator 1 never seen,28714,"gradient boosting, operator seen",1.225,0.516,-0.237,92.882,,
+2022,operator 2 never seen,67988,median of the file,7.623,5.233,-2.982,23.111,,
+2022,operator 2 never seen,67988,median between the two zones,4.385,2.717,-1.325,41.756,,
+2022,operator 2 never seen,67988,distance / median speed of the hour,7.923,2.276,5.41,43.724,,
+2022,operator 2 never seen,67988,gradient boosting,1.104,0.509,-0.205,95.195,3.243,3.317
+2022,operator 2 never seen,67988,"gradient boosting, operator seen",1.046,0.475,-0.125,95.51,,
+2025,hidden at random,100000,median of the file,8.041,5.417,-3.279,23.765,,
+2025,hidden at random,100000,median between the two zones,4.518,2.683,-1.67,44.611,,
+2025,hidden at random,100000,distance / median speed of the hour,8.31,2.647,4.911,40.967,,
+2025,hidden at random,100000,gradient boosting,1.67,0.677,-0.341,87.136,2.82,2.882
+2025,operator 1 never seen,17975,median of the file,9.451,5.567,-4.716,22.643,,
+2025,operator 1 never seen,17975,median between the two zones,6.101,2.758,-3.77,42.559,,
+2025,operator 1 never seen,17975,distance / median speed of the hour,7.97,2.736,3.276,39.822,,
+2025,operator 1 never seen,17975,gradient boosting,3.374,1.225,-2.739,76.033,2.65,2.807
+2025,operator 1 never seen,17975,"gradient boosting, operator seen",2.561,1.117,-1.524,81.14,,
+2025,operator 2 never seen,62978,median of the file,8.104,5.683,-2.507,22.54,,
+2025,operator 2 never seen,62978,median between the two zones,4.429,2.792,-1.013,42.099,,
+2025,operator 2 never seen,62978,distance / median speed of the hour,9.42,2.546,6.755,40.378,,
+2025,operator 2 never seen,62978,gradient boosting,1.682,0.908,1.004,84.269,2.71,2.788
+2025,operator 2 never seen,62978,"gradient boosting, operator seen",1.153,0.482,-0.002,94.458,,

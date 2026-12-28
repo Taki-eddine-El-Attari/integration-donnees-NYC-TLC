@@ -1,0 +1,13 @@
+year,vendor,kind,rows,pct_total_equals_sum,most_common_gap_usd
+2022,1,flex fare,25673,2.63,2.5
+2022,1,metered,1040869,5.17,-2.5
+2022,2,flex fare,84036,6.9,2.5
+2022,2,metered,2469199,99.98,1.95
+2022,5,flex fare,12,41.67,2.5
+2022,6,flex fare,8093,99.58,0.75
+2025,1,flex fare,132175,22.02,2.5
+2025,1,metered,702219,8.78,-3.25
+2025,2,flex fare,784154,20.1,2.5
+2025,2,metered,2504894,99.84,2.5
+2025,6,flex fare,334,0.0,12.3
+2025,7,metered,21481,55.49,1.0

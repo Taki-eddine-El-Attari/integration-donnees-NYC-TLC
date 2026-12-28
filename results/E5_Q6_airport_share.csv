@@ -1,0 +1,5 @@
+category,year,pickup_pct,dropoff_pct,either_pct,pickup_jfk_pct,pickup_lga_pct,dropoff_ewr_pct,airport_trips
+Yellow,2022,7.03,2.44,9.14,4.22,2.79,0.23,325515
+Yellow,2025,6.33,2.12,8.16,3.72,2.6,0.2,331354
+HVFHV,2022,3.19,4.22,7.33,1.56,1.63,0.59,1353249
+HVFHV,2025,3.75,4.95,8.62,1.79,1.96,0.76,1769596

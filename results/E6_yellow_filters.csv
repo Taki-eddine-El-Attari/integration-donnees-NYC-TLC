@@ -1,0 +1,9 @@
+trips_kept,per_day_2022,per_day_2025,gap_pct_2022,gap_pct_2025
+raw rows,117028,133718,0.34,1.17
+total >= 0,116382,131502,-0.21,-0.51
+duration > 0,116926,132999,0.26,0.62
+distance > 0,115694,130372,-0.8,-1.37
+distinct trips (B3 key),116464,131745,-0.14,-0.33
+"no dispute, no charge or void",116021,129893,-0.52,-1.73
+metered only (no Flex Fare),113228,104148,-2.92,-21.21
+integrated model (R1 to R5),116361,131418,-0.23,-0.57

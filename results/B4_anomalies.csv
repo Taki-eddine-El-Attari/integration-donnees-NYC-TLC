@@ -1,0 +1,10 @@
+reason,yellow_2022,yellow_2025,hvfhv_2022,hvfhv_2025,pct_yellow_2022,pct_yellow_2025,pct_hvfhv_2022,pct_hvfhv_2025
+fare_negative_amount_positive,3,140444,18927,291,0.0001,3.3881,0.1026,0.0014
+distance_zero_fare_positive,37958,86204,2809,2183,1.0463,2.0796,0.0152,0.0106
+amount_negative,20025,68688,468,91,0.552,1.657,0.0025,0.0004
+duration_zero,1404,22199,0,4,0.0387,0.5355,0.0,0.0
+duration_over_6h,3881,1373,154,19,0.107,0.0331,0.0008,0.0001
+speed_over_80mph,4471,1050,33,13,0.1232,0.0253,0.0002,0.0001
+duration_negative,1783,81,0,0,0.0491,0.002,0.0,0.0
+pickup_outside_file_month,89,33,0,0,0.0025,0.0008,0.0,0.0
+any_reason,68392,319277,22371,2595,1.8852,7.7022,0.1212,0.0126

@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+data/
+CLAUDE.md
+AGENTS.md
+.claude/
+
+# Hors dépôt : rapport, notes de rédaction et énoncé
+rapport/
+reponses_*.md
+Infos_questions_TP.md
+*.pdf

@@ -1,0 +1,4 @@
+year,operators,trips,missing,estimated,median_estimate_min,median_known_min,median_estimate_mph,median_known_mph,above_65_mph
+2022,other operators,3607180,11481,5783,21.0,11.8,9.82,10.37,4
+2025,Helix,21481,21481,21376,10.7,,9.92,,9
+2025,other operators,4052468,3196,1475,14.8,12.6,10.0,9.79,2

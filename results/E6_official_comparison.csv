@@ -1,0 +1,15 @@
+metric,category,year,official,raw,integrated,raw_gap_pct,integrated_gap_pct
+trips per day,Yellow,2022,116628.0,117028.45,116360.65,0.343,-0.229
+trips per day,Yellow,2025,132177.0,133717.97,131417.71,1.166,-0.574
+trips per day,HVFHV,2022,595270.0,595275.74,595275.74,0.001,0.001
+trips per day,HVFHV,2025,662479.0,662479.97,662479.94,0.0,0.0
+amount per day without tips (USD),Yellow,2022,2097319.0,2099960.5,2101550.42,0.126,0.202
+amount per day without tips (USD),Yellow,2025,3092309.0,3129942.09,3137061.11,1.217,1.447
+minutes per trip,Yellow,2022,14.8,16.29,14.93,10.061,0.857
+minutes per trip,Yellow,2025,15.3,15.99,15.65,4.504,2.302
+minutes per trip,HVFHV,2022,18.0,18.89,18.88,4.917,4.897
+minutes per trip,HVFHV,2025,19.0,19.21,19.21,1.082,1.08
+paid by card (%),Yellow,2022,79.0,76.77,77.2,-2.828,-2.274
+paid by card (%),Yellow,2025,87.0,65.24,66.38,-25.017,-23.706
+"paid by card, without Flex Fare (%)",Yellow,2022,79.0,79.34,79.81,0.433,1.024
+"paid by card, without Flex Fare (%)",Yellow,2025,87.0,83.76,85.65,-3.728,-1.556

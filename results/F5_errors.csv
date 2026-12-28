@@ -1,0 +1,101 @@
+year,operator_name,payment_label,rate_code,pickup_ts,pickup_zone,dropoff_zone,miles,fare_usd,true_min,model_min,baseline_min,true_mph,source_file,source_row
+2022,Curb Mobility,Credit card,1,2022-03-06 18:17:55,JFK Airport,Bedford,11.71,38.5,342.1,40.6,37.5,2.1,yellow_tripdata_2022-03.parquet,664285
+2022,Curb Mobility,Cash,1,2022-03-24 08:25:30,LaGuardia Airport,LaGuardia Airport,6.23,22.5,239.3,25.3,3.8,1.6,yellow_tripdata_2022-03.parquet,2577821
+2022,Curb Mobility,Credit card,1,2022-03-21 11:27:55,Maspeth,Maspeth,0.88,27.0,227.4,18.6,11.8,0.2,yellow_tripdata_2022-03.parquet,2283235
+2022,Curb Mobility,Cash,1,2022-03-27 19:51:16,Times Sq/Theatre District,Outside of NYC,20.61,57.0,248.7,42.2,33.1,5.0,yellow_tripdata_2022-03.parquet,3016472
+2022,Curb Mobility,Cash,4,2022-03-25 14:22:36,Jackson Heights,Outside of NYC,28.43,288.5,240.7,68.5,11.8,7.1,yellow_tripdata_2022-03.parquet,2737009
+2022,Creative Mobile Technologies,Credit card,99,2022-03-10 11:50:55,Bay Ridge,Jackson Heights,12.8,55.2,229.0,57.6,11.8,3.4,yellow_tripdata_2022-03.parquet,1046149
+2022,Curb Mobility,Credit card,1,2022-03-29 10:08:34,Manhattanville,Central Harlem,48.43,127.0,186.7,66.2,7.8,15.6,yellow_tripdata_2022-03.parquet,3165855
+2022,Creative Mobile Technologies,Credit card,99,2022-03-02 07:31:09,Arden Heights,Hammels/Arverne,20.9,67.2,169.7,57.8,11.8,7.4,yellow_tripdata_2022-03.parquet,121470
+2022,Curb Mobility,Cash,1,2022-03-26 10:54:36,East Village,UN/Turtle Bay South,19.41,96.0,156.3,45.6,8.7,7.5,yellow_tripdata_2022-03.parquet,2836633
+2022,Creative Mobile Technologies,Credit card,99,2022-03-15 11:58:26,Arden Heights,Hammels/Arverne,20.9,67.2,153.5,54.5,11.8,8.2,yellow_tripdata_2022-03.parquet,1596425
+2022,Curb Mobility,Credit card,5,2022-03-10 14:50:52,Midtown South,World Trade Center,0.4,68.0,95.6,1.4,19.9,0.3,yellow_tripdata_2022-03.parquet,1081408
+2022,Curb Mobility,Cash,1,2022-03-27 22:30:37,Clinton East,Bedford Park,12.28,76.0,118.6,38.0,11.8,6.2,yellow_tripdata_2022-03.parquet,3029236
+2022,Creative Mobile Technologies,Credit card,99,2022-03-29 10:39:16,Saint Albans,Spuyten Duyvil/Kingsbridge,17.5,59.2,131.8,52.9,11.8,8.0,yellow_tripdata_2022-03.parquet,3170616
+2022,Myle Technologies,Flex Fare,,2022-03-29 07:03:24,Outside of NYC,Financial District North,8.8,44.2,119.9,42.0,11.8,4.4,yellow_tripdata_2022-03.parquet,3616758
+2022,Curb Mobility,Cash,1,2022-03-03 06:48:52,JFK Airport,East Concourse/Concourse Village,19.68,69.0,119.2,42.8,39.2,9.9,yellow_tripdata_2022-03.parquet,232830
+2022,Curb Mobility,Cash,1,2022-03-18 11:18:46,LaGuardia Airport,Central Park,10.35,32.5,106.3,31.6,29.5,5.8,yellow_tripdata_2022-03.parquet,1934412
+2022,Curb Mobility,Credit card,5,2022-03-04 10:06:31,JFK Airport,Outside of NYC,110.92,400.0,124.6,54.1,32.5,53.4,yellow_tripdata_2022-03.parquet,380322
+2022,Curb Mobility,Credit card,1,2022-03-18 16:24:57,LaGuardia Airport,Hudson Sq,13.77,83.5,131.8,62.6,38.1,6.3,yellow_tripdata_2022-03.parquet,1966097
+2022,Creative Mobile Technologies,Credit card,99,2022-03-28 15:26:06,Midtown Center,Flatlands,4.6,48.2,97.5,29.0,11.8,2.8,yellow_tripdata_2022-03.parquet,3093326
+2022,Curb Mobility,Credit card,3,2022-03-31 15:11:27,JFK Airport,Newark Airport,39.56,128.0,144.4,76.8,63.9,16.4,yellow_tripdata_2022-03.parquet,3449689
+2022,Creative Mobile Technologies,Cash,5,2022-03-25 21:23:37,Midtown South,West Farms/Bronx River,13.5,0.01,70.0,2.5,11.8,11.6,yellow_tripdata_2022-03.parquet,2792061
+2022,Curb Mobility,Credit card,5,2022-03-06 18:20:27,Murray Hill,East Harlem South,0.01,105.0,67.5,0.4,15.6,0.0,yellow_tripdata_2022-03.parquet,668454
+2022,Curb Mobility,Cash,2,2022-03-20 21:05:53,JFK Airport,Upper West Side North,20.46,52.0,103.5,37.0,42.8,11.9,yellow_tripdata_2022-03.parquet,2232769
+2022,Curb Mobility,Credit card,3,2022-03-11 15:10:27,JFK Airport,Newark Airport,31.38,133.0,148.4,83.1,63.9,12.7,yellow_tripdata_2022-03.parquet,1191349
+2022,Creative Mobile Technologies,Credit card,99,2022-03-19 14:17:46,Morrisania/Melrose,Arden Heights,0.3,67.2,66.4,1.2,11.8,0.3,yellow_tripdata_2022-03.parquet,2080752
+2022,Myle Technologies,Flex Fare,,2022-03-15 18:03:01,Outside of NYC,Cypress Hills,10.6,70.2,120.5,56.2,11.8,5.3,yellow_tripdata_2022-03.parquet,3566881
+2022,Creative Mobile Technologies,Credit card,99,2022-03-20 17:04:40,Boerum Hill,Canarsie,5.2,40.2,105.5,41.3,11.8,3.0,yellow_tripdata_2022-03.parquet,2209657
+2022,Myle Technologies,Flex Fare,,2022-03-04 09:03:33,Outside of NYC,Midtown East,15.79,53.38,120.4,56.8,11.8,7.9,yellow_tripdata_2022-03.parquet,3522040
+2022,Creative Mobile Technologies,Cash,2,2022-03-17 07:42:32,JFK Airport,Midtown Center,18.5,52.0,117.1,53.8,47.1,9.5,yellow_tripdata_2022-03.parquet,1802549
+2022,Creative Mobile Technologies,Credit card,1,2022-03-17 13:49:33,Times Sq/Theatre District,LaGuardia Airport,11.7,63.5,98.8,36.5,31.2,7.1,yellow_tripdata_2022-03.parquet,1829621
+2022,Curb Mobility,Cash,1,2022-03-17 12:44:03,LaGuardia Airport,Clinton East,17.65,74.5,103.3,41.1,34.7,10.2,yellow_tripdata_2022-03.parquet,1825149
+2022,Myle Technologies,Flex Fare,,2022-03-15 13:03:36,Outside of NYC,Sheepshead Bay,23.24,63.88,119.7,58.7,11.8,11.7,yellow_tripdata_2022-03.parquet,3566018
+2022,Curb Mobility,Cash,5,2022-03-24 01:46:24,Outside of NYC,Unknown,3.01,40.0,85.8,25.0,11.8,2.1,yellow_tripdata_2022-03.parquet,2568825
+2022,Creative Mobile Technologies,Credit card,2,2022-03-18 16:25:09,JFK Airport,World Trade Center,22.5,52.0,135.2,74.4,50.4,10.0,yellow_tripdata_2022-03.parquet,1965858
+2022,Creative Mobile Technologies,Credit card,1,2022-03-30 12:42:37,Midtown North,JFK Airport,21.6,87.0,114.2,54.7,51.0,11.3,yellow_tripdata_2022-03.parquet,3301514
+2022,Curb Mobility,Credit card,1,2022-03-02 16:16:03,West Village,Sutton Place/Turtle Bay North,3.58,14.5,76.9,18.1,17.8,2.8,yellow_tripdata_2022-03.parquet,187696
+2022,Curb Mobility,Cash,2,2022-03-13 12:41:18,Midtown Center,Unknown,20.78,52.0,104.8,46.7,11.2,11.9,yellow_tripdata_2022-03.parquet,1404678
+2022,Myle Technologies,Flex Fare,,2022-03-18 14:03:48,Outside of NYC,Richmond Hill,9.89,38.85,120.0,63.0,60.1,4.9,yellow_tripdata_2022-03.parquet,3577572
+2022,Creative Mobile Technologies,Credit card,2,2022-03-21 03:40:19,JFK Airport,East Village,17.4,52.0,82.7,26.6,41.8,12.6,yellow_tripdata_2022-03.parquet,2242893
+2022,Creative Mobile Technologies,Credit card,1,2022-03-18 16:43:40,LaGuardia Airport,Times Sq/Theatre District,9.0,66.5,108.9,53.7,33.6,5.0,yellow_tripdata_2022-03.parquet,1966717
+2022,Curb Mobility,Cash,2,2022-03-18 16:29:53,JFK Airport,Murray Hill,16.57,52.0,113.8,59.3,38.0,8.7,yellow_tripdata_2022-03.parquet,1969152
+2022,Creative Mobile Technologies,Credit card,4,2022-03-18 12:47:07,Midtown North,Outside of NYC,30.1,93.5,105.5,51.1,34.9,17.1,yellow_tripdata_2022-03.parquet,1939726
+2022,Creative Mobile Technologies,Credit card,99,2022-03-14 14:24:31,Crown Heights North,Old Astoria,0.1,45.2,55.0,0.7,11.8,0.1,yellow_tripdata_2022-03.parquet,1511718
+2022,Myle Technologies,Flex Fare,,2022-03-15 16:03:47,Outside of NYC,Ocean Hill,8.43,46.65,119.6,65.9,59.9,4.2,yellow_tripdata_2022-03.parquet,3566420
+2022,Creative Mobile Technologies,Credit card,99,2022-03-30 16:05:58,Richmond Hill,Melrose South,0.1,43.2,54.3,0.8,11.8,0.1,yellow_tripdata_2022-03.parquet,3330443
+2022,Curb Mobility,Cash,2,2022-03-22 08:59:11,JFK Airport,Murray Hill,16.44,52.0,103.1,50.3,38.0,9.6,yellow_tripdata_2022-03.parquet,2347398
+2022,Myle Technologies,Flex Fare,,2022-03-14 15:03:43,Outside of NYC,Rosedale,22.88,94.57,119.4,66.8,11.8,11.5,yellow_tripdata_2022-03.parquet,3563397
+2022,Myle Technologies,Flex Fare,,2022-03-11 16:03:25,Outside of NYC,Soundview/Bruckner,10.73,83.2,120.0,68.3,11.8,5.4,yellow_tripdata_2022-03.parquet,3550384
+2022,Myle Technologies,Flex Fare,,2022-03-14 15:03:18,Outside of NYC,Forest Hills,10.84,58.2,119.7,68.2,59.9,5.4,yellow_tripdata_2022-03.parquet,3563374
+2022,Creative Mobile Technologies,Credit card,99,2022-03-08 16:28:49,Melrose South,Central Harlem North,1.1,17.2,67.2,17.4,11.8,1.0,yellow_tripdata_2022-03.parquet,845821
+2025,Curb Mobility,Credit card,1,2025-03-14 19:51:56,Yorkville West,UN/Turtle Bay South,1.84,11.4,248.1,9.2,11.0,0.4,yellow_tripdata_2025-03.parquet,1452886
+2025,Creative Mobile Technologies,Credit card,99,2025-03-25 14:15:18,Crown Heights North,Flatlands,6.5,22.5,195.2,29.4,23.0,2.0,yellow_tripdata_2025-03.parquet,2537785
+2025,Curb Mobility,Cash,1,2025-03-09 14:18:06,JFK Airport,Schuylerville/Edgewater Park,19.82,73.7,162.0,39.3,35.1,7.3,yellow_tripdata_2025-03.parquet,891810
+2025,Curb Mobility,Flex Fare,,2025-03-06 05:47:06,West Village,Garment District,4.57,14.44,120.7,12.2,10.7,2.3,yellow_tripdata_2025-03.parquet,3392289
+2025,Creative Mobile Technologies,Credit card,99,2025-03-04 06:53:16,Far Rockaway,Lincoln Square East,0.5,61.5,112.0,14.9,12.5,0.3,yellow_tripdata_2025-03.parquet,306824
+2025,Creative Mobile Technologies,Credit card,99,2025-03-27 07:31:07,Co-Op City,Garment District,13.6,52.5,145.9,53.0,12.5,5.6,yellow_tripdata_2025-03.parquet,2714064
+2025,Curb Mobility,Cash,1,2025-03-28 18:50:23,Midtown Center,Murray Hill,1.21,12.8,105.1,13.7,8.4,0.7,yellow_tripdata_2025-03.parquet,2888218
+2025,Creative Mobile Technologies,Credit card,99,2025-03-19 11:45:20,Prospect-Lefferts Gardens,Co-Op City,3.9,56.5,121.9,35.9,12.5,1.9,yellow_tripdata_2025-03.parquet,1902607
+2025,Curb Mobility,Credit card,4,2025-03-18 10:23:23,JFK Airport,Outside of NYC,95.2,490.9,142.0,57.6,35.1,40.2,yellow_tripdata_2025-03.parquet,1796272
+2025,Creative Mobile Technologies,Credit card,99,2025-03-06 17:47:22,Midtown Center,Jamaica Estates,0.1,41.5,84.5,2.3,12.5,0.1,yellow_tripdata_2025-03.parquet,587900
+2025,Creative Mobile Technologies,Credit card,99,2025-03-06 10:27:27,Coney Island,Woodlawn/Wakefield,30.3,89.5,145.4,63.8,12.5,12.5,yellow_tripdata_2025-03.parquet,540510
+2025,Curb Mobility,Credit card,5,2025-03-20 08:42:36,Upper West Side South,Steinway,0.38,70.0,85.9,7.0,12.5,0.3,yellow_tripdata_2025-03.parquet,2004068
+2025,Creative Mobile Technologies,Credit card,99,2025-03-13 08:15:06,Coney Island,Lincoln Square East,12.2,51.5,121.6,43.1,12.5,6.0,yellow_tripdata_2025-03.parquet,1259334
+2025,Creative Mobile Technologies,Credit card,99,2025-03-14 13:26:30,Park Slope,Hammels/Arverne,3.2,60.5,104.0,26.1,12.5,1.8,yellow_tripdata_2025-03.parquet,1411556
+2025,Creative Mobile Technologies,Credit card,99,2025-03-06 15:54:07,Downtown Brooklyn/MetroTech,Claremont/Bathgate,0.1,48.5,79.4,2.1,12.5,0.1,yellow_tripdata_2025-03.parquet,570671
+2025,Creative Mobile Technologies,Dispute,1,2025-03-06 23:37:46,JFK Airport,JFK Airport,11.7,44.3,106.8,29.7,2.4,6.6,yellow_tripdata_2025-03.parquet,631342
+2025,Creative Mobile Technologies,Credit card,99,2025-03-16 16:50:44,Crown Heights North,Outside of NYC,14.8,37.5,139.0,62.7,12.5,6.4,yellow_tripdata_2025-03.parquet,1652685
+2025,Curb Mobility,Credit card,1,2025-03-17 09:05:33,Penn Station/Madison Sq West,UN/Turtle Bay South,2.59,66.7,90.3,14.3,13.9,1.7,yellow_tripdata_2025-03.parquet,1697876
+2025,Creative Mobile Technologies,Credit card,99,2025-03-05 16:58:22,Seaport,Washington Heights South,8.3,42.5,118.9,46.7,12.5,4.2,yellow_tripdata_2025-03.parquet,468694
+2025,Curb Mobility,Credit card,1,2025-03-28 14:53:35,Murray Hill,Midtown East,8.75,98.2,123.6,53.4,6.3,4.2,yellow_tripdata_2025-03.parquet,2865744
+2025,Curb Mobility,Credit card,5,2025-03-24 15:17:03,JFK Airport,Outside of NYC,26.53,189.0,137.7,68.9,35.1,11.6,yellow_tripdata_2025-03.parquet,2453808
+2025,Curb Mobility,Credit card,2,2025-03-24 16:31:12,JFK Airport,East Harlem South,18.4,70.0,122.5,54.3,41.9,9.0,yellow_tripdata_2025-03.parquet,2456532
+2025,Creative Mobile Technologies,Credit card,99,2025-03-05 07:57:10,Flatbush/Ditmas Park,East Harlem South,3.0,45.5,109.2,42.4,12.5,1.6,yellow_tripdata_2025-03.parquet,413295
+2025,Curb Mobility,Credit card,1,2025-03-17 15:13:11,Times Sq/Theatre District,Sutton Place/Turtle Bay North,6.85,85.6,111.3,44.7,10.2,3.7,yellow_tripdata_2025-03.parquet,1728284
+2025,Creative Mobile Technologies,Credit card,99,2025-03-20 10:01:03,East Flatbush/Farragut,Lenox Hill East,13.7,43.5,117.0,50.4,12.5,7.0,yellow_tripdata_2025-03.parquet,2005141
+2025,Creative Mobile Technologies,Credit card,99,2025-03-11 13:30:43,Co-Op City,Bedford,4.2,54.5,114.5,48.2,12.5,2.2,yellow_tripdata_2025-03.parquet,1064228
+2025,Curb Mobility,Credit card,2,2025-03-24 15:36:27,JFK Airport,East Harlem South,17.13,70.0,121.7,55.5,41.9,8.4,yellow_tripdata_2025-03.parquet,2456312
+2025,Creative Mobile Technologies,Credit card,99,2025-03-25 06:51:26,Starrett City,Lincoln Square East,13.4,49.5,120.4,54.5,12.5,6.7,yellow_tripdata_2025-03.parquet,2499035
+2025,Creative Mobile Technologies,Credit card,99,2025-03-26 14:36:59,Financial District North,Saint Albans,17.2,52.5,144.3,80.1,12.5,7.2,yellow_tripdata_2025-03.parquet,2643548
+2025,Creative Mobile Technologies,Credit card,99,2025-03-10 10:19:21,East Harlem South,Flatlands,18.5,70.5,129.3,66.1,12.5,8.6,yellow_tripdata_2025-03.parquet,957094
+2025,Creative Mobile Technologies,Credit card,99,2025-03-19 07:38:46,East New York,Boerum Hill,8.3,31.5,107.6,44.5,45.5,4.6,yellow_tripdata_2025-03.parquet,1882724
+2025,Creative Mobile Technologies,Credit card,99,2025-03-08 13:35:25,Clinton East,Far Rockaway,11.2,60.5,114.0,51.3,12.5,5.9,yellow_tripdata_2025-03.parquet,781961
+2025,Creative Mobile Technologies,Credit card,99,2025-03-01 13:53:38,East New York,Clinton East,14.0,53.5,102.0,40.2,12.5,8.2,yellow_tripdata_2025-03.parquet,42874
+2025,Creative Mobile Technologies,Credit card,99,2025-03-21 05:10:38,Cambria Heights,Lincoln Square East,20.2,65.5,112.5,50.9,12.5,10.8,yellow_tripdata_2025-03.parquet,2104698
+2025,Creative Mobile Technologies,Credit card,99,2025-03-31 05:57:05,Coney Island,East Concourse/Concourse Village,23.8,66.5,134.9,73.4,12.5,10.6,yellow_tripdata_2025-03.parquet,3140603
+2025,Curb Mobility,Credit card,3,2025-03-19 16:47:29,Murray Hill,Newark Airport,15.46,127.3,111.5,51.1,38.5,8.3,yellow_tripdata_2025-03.parquet,1929777
+2025,Creative Mobile Technologies,Credit card,99,2025-03-21 16:29:42,Morningside Heights,East New York,3.5,53.5,99.0,38.8,12.5,2.1,yellow_tripdata_2025-03.parquet,2156323
+2025,Creative Mobile Technologies,Credit card,99,2025-03-18 10:14:57,Flatbush/Ditmas Park,Lenox Hill East,11.3,41.5,106.6,47.6,12.5,6.4,yellow_tripdata_2025-03.parquet,1796367
+2025,Creative Mobile Technologies,Credit card,99,2025-03-08 11:40:34,East New York,Highbridge,7.8,58.5,103.4,44.4,12.5,4.5,yellow_tripdata_2025-03.parquet,770476
+2025,Creative Mobile Technologies,Credit card,99,2025-03-24 09:09:40,Upper East Side North,Crown Heights South,11.1,39.5,100.4,42.0,12.5,6.6,yellow_tripdata_2025-03.parquet,2421349
+2025,Creative Mobile Technologies,Credit card,99,2025-03-18 05:35:46,Madison,East Harlem South,36.1,65.5,120.1,61.9,12.5,18.0,yellow_tripdata_2025-03.parquet,1776310
+2025,Curb Mobility,Flex Fare,,2025-03-02 19:45:09,Manhattanville,East Harlem South,2.26,18.12,73.0,15.1,15.9,1.9,yellow_tripdata_2025-03.parquet,3303946
+2025,Creative Mobile Technologies,Credit card,99,2025-03-10 16:24:31,Lenox Hill East,Fort Greene,8.1,33.5,105.5,47.7,12.5,4.6,yellow_tripdata_2025-03.parquet,988770
+2025,Creative Mobile Technologies,Credit card,99,2025-03-29 18:28:18,Spuyten Duyvil/Kingsbridge,Hammels/Arverne,21.3,76.5,112.6,55.7,12.5,11.3,yellow_tripdata_2025-03.parquet,3008216
+2025,Curb Mobility,Credit card,5,2025-03-12 09:29:31,Clinton East,Battery Park City,0.04,45.0,63.4,6.7,19.2,0.0,yellow_tripdata_2025-03.parquet,1152994
+2025,Curb Mobility,Cash,1,2025-03-19 22:46:16,Lenox Hill East,Briarwood/Jamaica Hills,2.28,14.9,69.4,13.0,12.5,2.0,yellow_tripdata_2025-03.parquet,1973631
+2025,Curb Mobility,Credit card,1,2025-03-11 17:01:39,LaGuardia Airport,Upper East Side North,8.77,76.5,90.9,34.5,21.3,5.8,yellow_tripdata_2025-03.parquet,1089304
+2025,Creative Mobile Technologies,Credit card,99,2025-03-13 07:44:32,Long Island City/Hunters Point,East New York,8.4,39.5,98.7,42.7,12.5,5.1,yellow_tripdata_2025-03.parquet,1253800
+2025,Creative Mobile Technologies,Credit card,99,2025-03-08 21:16:09,Cypress Hills,Lincoln Square West,12.6,68.5,98.8,42.9,12.5,7.6,yellow_tripdata_2025-03.parquet,835876
+2025,Creative Mobile Technologies,Credit card,99,2025-03-27 06:55:42,Co-Op City,Prospect Heights,7.2,56.5,116.3,60.8,12.5,3.7,yellow_tripdata_2025-03.parquet,2711118
